@@ -1,0 +1,65 @@
+{
+  "name": "elora-skin-ecommerce-template",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "optimize:images": "node scripts/optimize-images.mjs",
+    "apply:optimized": "node scripts/apply-optimized-images.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/playfair-display": "^5.3.1",
+    "@hookform/resolvers": "^7.0.15",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "sharp": "^0.35.6",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "description": "Free premium single-brand skincare eCommerce template built with React, TypeScript and vanilla CSS. Storefront, customer account and admin dashboard included.",
+  "homepage": "https://jawadiftikhar-dev.github.io/elora-skin-ecommerce-template/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template/issues"
+  },
+  "author": {
+    "name": "Jawad Iftikhar",
+    "url": "https://www.jawadiftikhar.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "free-ecommerce-template",
+    "ecommerce-website",
+    "react",
+    "typescript",
+    "react-router",
+    "skincare",
+    "admin-dashboard",
+    "github-pages",
+    "open-source"
+  ]
+}
