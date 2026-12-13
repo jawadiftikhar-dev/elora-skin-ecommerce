@@ -3852,7 +3852,22 @@
 
 /* ============================================================ TEMPLATE PAGE */
 .template-page {
-  overflow: hidden;
+  overflow-x: clip;
+}
+
+.template-start > div,
+.template-start > aside {
+  min-width: 0;
+}
+
+.template-code {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.template-code pre {
+  max-width: 100%;
 }
 
 .template-hero {

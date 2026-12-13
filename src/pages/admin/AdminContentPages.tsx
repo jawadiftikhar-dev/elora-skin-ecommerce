@@ -138,29 +138,29 @@ export const AdminBannersPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit banner' : 'Create banner'} eyebrow="Campaign copy & placement" size="lg">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Internal name" htmlFor="banner-name" required><input id="banner-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></FormField>
-            <FormField label="Image path" htmlFor="banner-image" required><input id="banner-image" list="banner-images" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })} /><datalist id="banner-images">{bannerImages.map((image) => <option key={image} value={image} />)}</datalist></FormField>
+            <FormField label="Internal name" htmlFor="banner-name" required><input id="banner-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="The Monsoon Reset ? seasonal campaign"/></FormField>
+            <FormField label="Image path" htmlFor="banner-image" required><input id="banner-image" list="banner-images" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/campaign/monsoon-skin.webp"/><datalist id="banner-images">{bannerImages.map((image) => <option key={image} value={image} />)}</datalist></FormField>
           </div>
-          <FormField label="Image alt text" htmlFor="banner-alt" required><input id="banner-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })} /></FormField>
+          <FormField label="Image alt text" htmlFor="banner-alt" required><input id="banner-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })}  placeholder="Frosted cleanser on wet green slate"/></FormField>
           <div className="field-row">
-            <FormField label="Eyebrow" htmlFor="banner-eyebrow"><input id="banner-eyebrow" value={form.eyebrow} onChange={(event) => setForm({ ...form, eyebrow: event.target.value })} /></FormField>
+            <FormField label="Eyebrow" htmlFor="banner-eyebrow"><input id="banner-eyebrow" value={form.eyebrow} onChange={(event) => setForm({ ...form, eyebrow: event.target.value })}  placeholder="Seasonal edit ? Humidity"/></FormField>
             <FormField label="Tone" htmlFor="banner-tone"><select id="banner-tone" value={form.tone} onChange={(event) => setForm({ ...form, tone: event.target.value as Banner['tone'] })}><option value="light">Light copy</option><option value="dark">Dark (light text)</option></select></FormField>
           </div>
           <div className="field-row">
-            <FormField label="Title" htmlFor="banner-title" required><input id="banner-title" value={form.title} onChange={(event) => setForm({ ...form, title: event.target.value })} /></FormField>
-            <FormField label="Italic word(s)" htmlFor="banner-italic" optional><input id="banner-italic" value={form.italicWord} onChange={(event) => setForm({ ...form, italicWord: event.target.value })} /></FormField>
+            <FormField label="Title" htmlFor="banner-title" required><input id="banner-title" value={form.title} onChange={(event) => setForm({ ...form, title: event.target.value })}  placeholder="When the air changes,"/></FormField>
+            <FormField label="Italic word(s)" htmlFor="banner-italic" optional><input id="banner-italic" value={form.italicWord} onChange={(event) => setForm({ ...form, italicWord: event.target.value })}  placeholder="so does skin."/></FormField>
           </div>
-          <FormField label="Body copy" htmlFor="banner-body" required><textarea id="banner-body" rows={3} value={form.body} onChange={(event) => setForm({ ...form, body: event.target.value })} /></FormField>
+          <FormField label="Body copy" htmlFor="banner-body" required><textarea id="banner-body" rows={3} value={form.body} onChange={(event) => setForm({ ...form, body: event.target.value })}  placeholder="A lighter cleanse, a gel-textured cream and a weekly clay pause for humid months." /></FormField>
           <div className="field-row">
-            <FormField label="Primary CTA label" htmlFor="banner-cta-label" required><input id="banner-cta-label" value={form.primaryLabel} onChange={(event) => setForm({ ...form, primaryLabel: event.target.value })} /></FormField>
-            <FormField label="Primary CTA href" htmlFor="banner-cta-href" required><input id="banner-cta-href" value={form.primaryHref} onChange={(event) => setForm({ ...form, primaryHref: event.target.value })} /></FormField>
-          </div>
-          <div className="field-row">
-            <FormField label="Secondary CTA label" htmlFor="banner-secondary-label" optional><input id="banner-secondary-label" value={form.secondaryLabel} onChange={(event) => setForm({ ...form, secondaryLabel: event.target.value })} /></FormField>
-            <FormField label="Secondary CTA href" htmlFor="banner-secondary-href" optional><input id="banner-secondary-href" value={form.secondaryHref} onChange={(event) => setForm({ ...form, secondaryHref: event.target.value })} /></FormField>
+            <FormField label="Primary CTA label" htmlFor="banner-cta-label" required><input id="banner-cta-label" value={form.primaryLabel} onChange={(event) => setForm({ ...form, primaryLabel: event.target.value })}  placeholder="Shop the reset"/></FormField>
+            <FormField label="Primary CTA href" htmlFor="banner-cta-href" required><input id="banner-cta-href" value={form.primaryHref} onChange={(event) => setForm({ ...form, primaryHref: event.target.value })}  placeholder="/collections/monsoon-reset"/></FormField>
           </div>
           <div className="field-row">
-            <FormField label="Placement" htmlFor="banner-placements" hint="home-hero, home-feature, category, guides…"><input id="banner-placements" value={form.placements} onChange={(event) => setForm({ ...form, placements: event.target.value })} /></FormField>
+            <FormField label="Secondary CTA label" htmlFor="banner-secondary-label" optional><input id="banner-secondary-label" value={form.secondaryLabel} onChange={(event) => setForm({ ...form, secondaryLabel: event.target.value })}  placeholder="Read the guide"/></FormField>
+            <FormField label="Secondary CTA href" htmlFor="banner-secondary-href" optional><input id="banner-secondary-href" value={form.secondaryHref} onChange={(event) => setForm({ ...form, secondaryHref: event.target.value })}  placeholder="/skincare-guides/pakistani-summer-skincare"/></FormField>
+          </div>
+          <div className="field-row">
+            <FormField label="Placement" htmlFor="banner-placements" hint="home-hero, home-feature, category, guides…"><input id="banner-placements" value={form.placements} onChange={(event) => setForm({ ...form, placements: event.target.value })}  placeholder="home-campaign, category"/></FormField>
             <FormField label="Ratio" htmlFor="banner-ratio"><select id="banner-ratio" value={form.ratio} onChange={(event) => setForm({ ...form, ratio: event.target.value as Banner['ratio'] })}><option value="wide">Wide 16:9</option><option value="portrait">Portrait 4:5</option><option value="landscape">Landscape 3:2</option></select></FormField>
           </div>
           <div className="field-row">
@@ -273,14 +273,14 @@ export const AdminCollectionsPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit collection' : 'Create collection'} eyebrow="Curated edit" size="xl">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Name" htmlFor="collection-name" required><input id="collection-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></FormField>
-            <FormField label="Slug" htmlFor="collection-slug" required><input id="collection-slug" value={form.slug} onChange={(event) => setForm({ ...form, slug: slugify(event.target.value) })} /></FormField>
+            <FormField label="Name" htmlFor="collection-name" required><input id="collection-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="The Barrier Ritual"/></FormField>
+            <FormField label="Slug" htmlFor="collection-slug" required><input id="collection-slug" value={form.slug} onChange={(event) => setForm({ ...form, slug: slugify(event.target.value) })}  placeholder="the-barrier-ritual"/></FormField>
           </div>
-          <FormField label="Tagline" htmlFor="collection-tagline" required><input id="collection-tagline" value={form.tagline} onChange={(event) => setForm({ ...form, tagline: event.target.value })} /></FormField>
-          <FormField label="Description" htmlFor="collection-description" required><textarea id="collection-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} /></FormField>
-          <FormField label="Editorial note" htmlFor="collection-editorial" required><textarea id="collection-editorial" rows={4} value={form.editorial} onChange={(event) => setForm({ ...form, editorial: event.target.value })} /></FormField>
+          <FormField label="Tagline" htmlFor="collection-tagline" required><input id="collection-tagline" value={form.tagline} onChange={(event) => setForm({ ...form, tagline: event.target.value })}  placeholder="A quiet foundation for skin that feels too much"/></FormField>
+          <FormField label="Description" htmlFor="collection-description" required><textarea id="collection-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })}  placeholder="A short edit of formulas designed to cleanse gently, hydrate and seal the barrier." /></FormField>
+          <FormField label="Editorial note" htmlFor="collection-editorial" required><textarea id="collection-editorial" rows={4} value={form.editorial} onChange={(event) => setForm({ ...form, editorial: event.target.value })}  placeholder="Start with the amino-acid cleanser, press in the hyaluronic serum, then seal with the ceramide cream." /></FormField>
           <div className="field-row">
-            <FormField label="Image path" htmlFor="collection-image" required><input id="collection-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })} /></FormField>
+            <FormField label="Image path" htmlFor="collection-image" required><input id="collection-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/campaign/barrier-ritual.webp"/></FormField>
             <FormField label="Linked banner" htmlFor="collection-banner"><select id="collection-banner" value={form.bannerId} onChange={(event) => setForm({ ...form, bannerId: event.target.value })}>{banners.map((banner) => <option key={banner.id} value={banner.id}>{banner.name}</option>)}</select></FormField>
           </div>
           <div>
@@ -446,23 +446,23 @@ export const AdminGuidesPage = () => {
 
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit guide' : 'Create guide'} eyebrow="Educational content" size="xl">
         <form onSubmit={submit} className="form-grid">
-          <FormField label="Title" htmlFor="guide-title" required><input id="guide-title" value={form.title} onChange={(event) => setForm({ ...form, title: event.target.value })} /></FormField>
+          <FormField label="Title" htmlFor="guide-title" required><input id="guide-title" value={form.title} onChange={(event) => setForm({ ...form, title: event.target.value })}  placeholder="Understanding Your Skin Type"/></FormField>
           <div className="field-row">
-            <FormField label="Subtitle" htmlFor="guide-subtitle" required><input id="guide-subtitle" value={form.subtitle} onChange={(event) => setForm({ ...form, subtitle: event.target.value })} /></FormField>
+            <FormField label="Subtitle" htmlFor="guide-subtitle" required><input id="guide-subtitle" value={form.subtitle} onChange={(event) => setForm({ ...form, subtitle: event.target.value })}  placeholder="A practical way to read what your skin is asking for"/></FormField>
             <FormField label="Topic" htmlFor="guide-topic" required><input id="guide-topic" value={form.topic} onChange={(event) => setForm({ ...form, topic: event.target.value })} placeholder="Foundations, Routines, Ingredients…" /></FormField>
           </div>
           <div className="field-row">
-            <FormField label="Read time (minutes)" htmlFor="guide-read" required><input id="guide-read" type="number" min={1} max={30} value={form.readTime} onChange={(event) => setForm({ ...form, readTime: Number(event.target.value) })} /></FormField>
-            <FormField label="Image path" htmlFor="guide-image" required><input id="guide-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })} /></FormField>
+            <FormField label="Read time (minutes)" htmlFor="guide-read" required><input id="guide-read" type="number" min={1} max={30} value={form.readTime} onChange={(event) => setForm({ ...form, readTime: Number(event.target.value) })}  placeholder="6"/></FormField>
+            <FormField label="Image path" htmlFor="guide-image" required><input id="guide-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/guides/understanding-your-skin-type.webp"/></FormField>
           </div>
-          <FormField label="Image alt" htmlFor="guide-alt" required><input id="guide-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })} /></FormField>
-          <FormField label="Introduction" htmlFor="guide-intro" required><textarea id="guide-intro" rows={3} value={form.intro} onChange={(event) => setForm({ ...form, intro: event.target.value })} /></FormField>
+          <FormField label="Image alt" htmlFor="guide-alt" required><input id="guide-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })}  placeholder="Four dishes of different skincare textures on ivory linen"/></FormField>
+          <FormField label="Introduction" htmlFor="guide-intro" required><textarea id="guide-intro" rows={3} value={form.intro} onChange={(event) => setForm({ ...form, intro: event.target.value })}  placeholder="Skin type is a description of how your skin behaves in a particular climate, season and routine." /></FormField>
           <FormField label="Content" htmlFor="guide-body" required hint="Use ## Heading; blank line between paragraphs; prefix bullets with -.">
             <textarea id="guide-body" rows={12} value={form.body} onChange={(event) => setForm({ ...form, body: event.target.value })} placeholder={'## Start with a clean slate\nWrite a paragraph of guidance.\n\n- A practical bullet\n- Another practical bullet\n\n## Next section\nMore content.'} />
           </FormField>
           <div className="field-row">
-            <FormField label="SEO title" htmlFor="guide-seo-title" required><input id="guide-seo-title" value={form.seoTitle} onChange={(event) => setForm({ ...form, seoTitle: event.target.value })} /></FormField>
-            <FormField label="SEO description" htmlFor="guide-seo-description" required><textarea id="guide-seo-description" rows={2} value={form.seoDescription} onChange={(event) => setForm({ ...form, seoDescription: event.target.value })} /></FormField>
+            <FormField label="SEO title" htmlFor="guide-seo-title" required><input id="guide-seo-title" value={form.seoTitle} onChange={(event) => setForm({ ...form, seoTitle: event.target.value })}  placeholder="Understanding Your Skin Type | ?lora Skin Studies"/></FormField>
+            <FormField label="SEO description" htmlFor="guide-seo-description" required><textarea id="guide-seo-description" rows={2} value={form.seoDescription} onChange={(event) => setForm({ ...form, seoDescription: event.target.value })}  placeholder="A practical guide to observing dry, oily, combination and sensitive skin, choosing textures and re-evaluating your routine each season." /></FormField>
           </div>
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'end', gap: '1rem', marginBottom: '0.5rem' }}>

@@ -118,6 +118,16 @@ export const AccountLayout = () => {
           </aside>
 
           <div className="account-main">
+            <div className="account-mobile-identity">
+              <div>
+                <span className="account-avatar">{initials(customer?.name ?? session.name)}</span>
+                <div>
+                  <strong>{customer?.name ?? session.name}</strong>
+                  <span>{session.email}</span>
+                </div>
+              </div>
+              <button type="button" className="text-link" onClick={() => { logout(); navigate('/'); }}>Sign out</button>
+            </div>
             <nav className="account-mobile-nav" aria-label="Account navigation">
               {nav.map((item) => <NavLink key={item.to} to={item.to} end={item.end} className={({ isActive }) => (isActive ? 'is-active' : '')}>{item.label}</NavLink>)}
             </nav>

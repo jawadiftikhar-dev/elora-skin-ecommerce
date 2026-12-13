@@ -4,14 +4,14 @@
 
 A complete, premium, single-brand skincare eCommerce frontend — built as a real product, not a homepage mockup. Free to download, fork and customise.
 
-[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/actions/workflows/deploy.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-20302a.svg)](LICENSE)
 [![React](https://img.shields.io/badge/React-19-a6b49c.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-252725.svg)](https://www.typescriptlang.org/)
 
-**Live demo:** https://jawadiftikhar-dev.github.io/elora-skin-ecommerce-template/  
-**Template guide:** https://jawadiftikhar-dev.github.io/elora-skin-ecommerce-template/free-ecommerce-website-template  
-**Download ZIP:** https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template/archive/refs/heads/main.zip
+**Live demo:** https://jawadiftikhar-dev.github.io/elora-skin-ecommerce/  
+**Template guide:** https://jawadiftikhar-dev.github.io/elora-skin-ecommerce/free-ecommerce-website-template/  
+**Download ZIP:** https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/archive/refs/heads/main.zip
 
 ![Élora Skin storefront](public/images/template/storefront-home.webp)
 
@@ -86,8 +86,8 @@ No Tailwind, Bootstrap, Material UI, Chakra UI or utility-first framework is use
 ## Quick start
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template.git
-cd elora-skin-ecommerce-template
+git clone https://github.com/jawadiftikhar-dev/elora-skin-ecommerce.git
+cd elora-skin-ecommerce
 npm install
 npm run dev
 ```

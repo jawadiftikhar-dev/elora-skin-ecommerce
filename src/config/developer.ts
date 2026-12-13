@@ -15,14 +15,14 @@ export const developer = {
 
 export const templateConfig = {
   name: 'Élora Skin eCommerce Template',
-  repoName: 'elora-skin-ecommerce-template',
-  repoUrl: `https://github.com/${developer.githubUser}/elora-skin-ecommerce-template`,
-  liveUrl: `https://${developer.githubUser}.github.io/elora-skin-ecommerce-template`,
-  downloadUrl: `https://github.com/${developer.githubUser}/elora-skin-ecommerce-template/archive/refs/heads/main.zip`,
+  repoName: 'elora-skin-ecommerce',
+  repoUrl: `https://github.com/${developer.githubUser}/elora-skin-ecommerce`,
+  liveUrl: `https://${developer.githubUser}.github.io/elora-skin-ecommerce`,
+  downloadUrl: `https://github.com/${developer.githubUser}/elora-skin-ecommerce/archive/refs/heads/main.zip`,
   license: 'MIT',
   licenseUrl: 'https://opensource.org/licenses/MIT',
-  installCommands: `git clone https://github.com/${developer.githubUser}/elora-skin-ecommerce-template.git
-cd elora-skin-ecommerce-template
+  installCommands: `git clone https://github.com/${developer.githubUser}/elora-skin-ecommerce.git
+cd elora-skin-ecommerce
 npm install
 npm run dev`,
 } as const;

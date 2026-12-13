@@ -137,24 +137,24 @@ export const AddressesPage = () => {
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
             <FormField label="Label" htmlFor="address-label" required error={errors.label?.message}><input id="address-label" placeholder="Home, Office, Studio…" {...register('label')} /></FormField>
-            <FormField label="Full name" htmlFor="address-name" required error={errors.fullName?.message}><input id="address-name" autoComplete="name" {...register('fullName')} /></FormField>
+            <FormField label="Full name" htmlFor="address-name" required error={errors.fullName?.message}><input id="address-name" autoComplete="name" {...register('fullName')}  placeholder="Ayesha Khan"/></FormField>
           </div>
-          <FormField label="Phone" htmlFor="address-phone" required error={errors.phone?.message} hint="Pakistani mobile, e.g. 0300 1234567"><input id="address-phone" type="tel" autoComplete="tel" {...register('phone')} /></FormField>
+          <FormField label="Phone" htmlFor="address-phone" required error={errors.phone?.message} hint="Pakistani mobile, e.g. 0300 1234567"><input id="address-phone" type="tel" autoComplete="tel" {...register('phone')}  placeholder="0300 1234567"/></FormField>
           <div className="field-row">
             <FormField label="City" htmlFor="address-city" required error={errors.city?.message}>
               <select id="address-city" {...register('city')}>{CITIES.map((entry) => <option key={entry.name}>{entry.name}</option>)}</select>
             </FormField>
             <FormField label="Area / sector" htmlFor="address-area" required error={errors.area?.message}>
-              <input id="address-area" list="address-areas" {...register('area')} />
+              <input id="address-area" list="address-areas" {...register('area')}  placeholder="F-7"/>
               <datalist id="address-areas">{areas.map((area) => <option key={area} value={area} />)}</datalist>
             </FormField>
           </div>
-          <FormField label="Street address" htmlFor="address-street" required error={errors.street?.message}><input id="address-street" autoComplete="street-address" {...register('street')} /></FormField>
+          <FormField label="Street address" htmlFor="address-street" required error={errors.street?.message}><input id="address-street" autoComplete="street-address" {...register('street')}  placeholder="Street 18, House 24"/></FormField>
           <div className="field-row">
-            <FormField label="Building / apartment" htmlFor="address-building" optional error={errors.building?.message}><input id="address-building" {...register('building')} /></FormField>
-            <FormField label="Postal code" htmlFor="address-postal" optional error={errors.postalCode?.message}><input id="address-postal" inputMode="numeric" {...register('postalCode')} /></FormField>
+            <FormField label="Building / apartment" htmlFor="address-building" optional error={errors.building?.message}><input id="address-building" {...register('building')}  placeholder="Ground floor, apartment 3B"/></FormField>
+            <FormField label="Postal code" htmlFor="address-postal" optional error={errors.postalCode?.message}><input id="address-postal" inputMode="numeric" {...register('postalCode')}  placeholder="44000"/></FormField>
           </div>
-          <FormField label="Delivery instructions" htmlFor="address-instructions" optional error={errors.instructions?.message}><textarea id="address-instructions" rows={2} {...register('instructions')} /></FormField>
+          <FormField label="Delivery instructions" htmlFor="address-instructions" optional error={errors.instructions?.message}><textarea id="address-instructions" rows={2} {...register('instructions')} placeholder="Gate code, landmark, preferred delivery time?" /></FormField>
           <label className="check-row"><input type="checkbox" {...register('isDefault')} /><span className="check-row__mark" aria-hidden="true" /><span>Use as my default address</span></label>
           <div className="form-actions">
             <button type="button" className="btn btn--outline" onClick={() => setModalOpen(false)}>Cancel</button>
@@ -351,10 +351,10 @@ export const AccountProfilePage = () => {
         <section className="account-card">
           <div className="account-card__head"><div><p className="eyebrow">Profile</p><h2>Edit your details.</h2></div></div>
           <form onSubmit={submit} className="form-grid" noValidate>
-            <FormField label="Full name" htmlFor="profile-name" required error={errors.name?.message}><input id="profile-name" autoComplete="name" {...register('name')} /></FormField>
-            <FormField label="Email address" htmlFor="profile-email" required error={errors.email?.message}><input id="profile-email" type="email" autoComplete="email" {...register('email')} /></FormField>
+            <FormField label="Full name" htmlFor="profile-name" required error={errors.name?.message}><input id="profile-name" autoComplete="name" {...register('name')}  placeholder="Your full name"/></FormField>
+            <FormField label="Email address" htmlFor="profile-email" required error={errors.email?.message}><input id="profile-email" type="email" autoComplete="email" {...register('email')}  placeholder="you@example.com"/></FormField>
             <div className="field-row">
-              <FormField label="Mobile number" htmlFor="profile-phone" required error={errors.phone?.message}><input id="profile-phone" type="tel" autoComplete="tel" {...register('phone')} /></FormField>
+              <FormField label="Mobile number" htmlFor="profile-phone" required error={errors.phone?.message}><input id="profile-phone" type="tel" autoComplete="tel" {...register('phone')}  placeholder="0300 1234567"/></FormField>
               <FormField label="City" htmlFor="profile-city" required error={errors.city?.message}>
                 <select id="profile-city" {...register('city')}>{CITIES.map((entry) => <option key={entry.name}>{entry.name}</option>)}</select>
               </FormField>
@@ -420,10 +420,10 @@ export const AccountSecurityPage = () => {
             <p>Password changes are intentionally disabled. A production flow requires a secure backend, email verification and a session invalidation strategy.</p>
           </div>
           <form onSubmit={submit} className="form-grid" noValidate>
-            <FormField label="Current password" htmlFor="security-current" required error={errors.current?.message}><input id="security-current" type="password" autoComplete="current-password" {...register('current')} /></FormField>
+            <FormField label="Current password" htmlFor="security-current" required error={errors.current?.message}><input id="security-current" type="password" autoComplete="current-password" {...register('current')}  placeholder="Current demo password"/></FormField>
             <div className="field-row">
-              <FormField label="New password" htmlFor="security-new" required error={errors.next?.message}><input id="security-new" type="password" autoComplete="new-password" {...register('next')} /></FormField>
-              <FormField label="Confirm new password" htmlFor="security-confirm" required error={errors.confirm?.message}><input id="security-confirm" type="password" autoComplete="new-password" {...register('confirm')} /></FormField>
+              <FormField label="New password" htmlFor="security-new" required error={errors.next?.message}><input id="security-new" type="password" autoComplete="new-password" {...register('next')}  placeholder="At least 8 characters"/></FormField>
+              <FormField label="Confirm new password" htmlFor="security-confirm" required error={errors.confirm?.message}><input id="security-confirm" type="password" autoComplete="new-password" {...register('confirm')}  placeholder="Repeat the new password"/></FormField>
             </div>
             {message && <p className="field__error" style={{ color: 'var(--ink-3)' }} role="status">{message}</p>}
             <div className="form-actions"><button type="submit" className="btn btn--solid">Update password (demo)</button></div>

@@ -372,6 +372,8 @@
 
 .admin-note {
   display: flex;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
   gap: 0.5rem;
   align-items: flex-start;
   border: 1px solid var(--line);
@@ -390,6 +392,11 @@
 .admin-note--sage {
   border-color: color-mix(in srgb, var(--sage) 45%, var(--line));
   background: color-mix(in srgb, var(--sage-soft) 30%, var(--surface));
+}
+
+.admin-note code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .admin-note svg {

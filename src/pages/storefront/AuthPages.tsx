@@ -107,10 +107,10 @@ export const LoginPage = () => {
 
         <form onSubmit={submit} noValidate className="form-grid">
           <FormField label="Email address" htmlFor="login-email" required error={errors.email?.message}>
-            <input id="login-email" type="email" autoComplete="email" {...register('email')} />
+            <input id="login-email" type="email" autoComplete="email" {...register('email')}  placeholder="customer@elora.example"/>
           </FormField>
           <FormField label="Password" htmlFor="login-password" required error={errors.password?.message}>
-            <input id="login-password" type="password" autoComplete="current-password" {...register('password')} />
+            <input id="login-password" type="password" autoComplete="current-password" {...register('password')}  placeholder="demo1234"/>
           </FormField>
           {error && <p className="field__error" role="alert">{error}</p>}
           <div className="auth-card__row">
@@ -175,10 +175,10 @@ export const RegisterPage = () => {
         <h1>Create a <em>demo account.</em></h1>
         <p className="auth-card__intro">This creates a local customer record and signs you in. It is not a production account and no password is stored.</p>
         <form onSubmit={submit} noValidate className="form-grid">
-          <FormField label="Full name" htmlFor="register-name" required error={errors.name?.message}><input id="register-name" autoComplete="name" {...register('name')} /></FormField>
-          <FormField label="Email address" htmlFor="register-email" required error={errors.email?.message}><input id="register-email" type="email" autoComplete="email" {...register('email')} /></FormField>
+          <FormField label="Full name" htmlFor="register-name" required error={errors.name?.message}><input id="register-name" autoComplete="name" {...register('name')}  placeholder="Ayesha Khan"/></FormField>
+          <FormField label="Email address" htmlFor="register-email" required error={errors.email?.message}><input id="register-email" type="email" autoComplete="email" {...register('email')}  placeholder="you@example.com"/></FormField>
           <div className="field-row">
-            <FormField label="Mobile number" htmlFor="register-phone" required error={errors.phone?.message}><input id="register-phone" type="tel" autoComplete="tel" {...register('phone')} /></FormField>
+            <FormField label="Mobile number" htmlFor="register-phone" required error={errors.phone?.message}><input id="register-phone" type="tel" autoComplete="tel" {...register('phone')}  placeholder="0300 1234567"/></FormField>
             <FormField label="City" htmlFor="register-city" required error={errors.city?.message}>
               <select id="register-city" {...register('city')}>
                 <option>Islamabad</option><option>Rawalpindi</option><option>Lahore</option><option>Karachi</option><option>Faisalabad</option><option>Multan</option><option>Peshawar</option><option>Sialkot</option><option>Gujranwala</option><option>Other city</option>
@@ -186,8 +186,8 @@ export const RegisterPage = () => {
             </FormField>
           </div>
           <div className="field-row">
-            <FormField label="Password" htmlFor="register-password" required error={errors.password?.message} hint="Demo only — not stored"><input id="register-password" type="password" autoComplete="new-password" {...register('password')} /></FormField>
-            <FormField label="Confirm password" htmlFor="register-confirm" required error={errors.confirm?.message}><input id="register-confirm" type="password" autoComplete="new-password" {...register('confirm')} /></FormField>
+            <FormField label="Password" htmlFor="register-password" required error={errors.password?.message} hint="Demo only — not stored"><input id="register-password" type="password" autoComplete="new-password" {...register('password')}  placeholder="At least 8 characters"/></FormField>
+            <FormField label="Confirm password" htmlFor="register-confirm" required error={errors.confirm?.message}><input id="register-confirm" type="password" autoComplete="new-password" {...register('confirm')}  placeholder="Repeat your password"/></FormField>
           </div>
           <CheckboxField
             label="I understand this is a demonstration account."

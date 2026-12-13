@@ -109,17 +109,17 @@ export const AdminCouponsPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit coupon' : 'Create coupon'} eyebrow="Demonstration discount" size="md">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Code" htmlFor="coupon-code" required><input id="coupon-code" value={form.code} onChange={(event) => setForm({ ...form, code: event.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, '') })} /></FormField>
+            <FormField label="Code" htmlFor="coupon-code" required><input id="coupon-code" value={form.code} onChange={(event) => setForm({ ...form, code: event.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, '') })}  placeholder="ELORA10"/></FormField>
             <FormField label="Type" htmlFor="coupon-type" required><select id="coupon-type" value={form.type} onChange={(event) => setForm({ ...form, type: event.target.value as Coupon['type'] })}><option value="percent">Percentage</option><option value="fixed">Fixed amount</option><option value="shipping">Free delivery</option></select></FormField>
           </div>
           <FormField label="Description" htmlFor="coupon-description" required><input id="coupon-description" value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} placeholder="10% off your order" /></FormField>
           <div className="field-row">
-            <FormField label={form.type === 'percent' ? 'Percentage' : form.type === 'fixed' ? 'Amount (PKR)' : 'Value'} htmlFor="coupon-value" required hint={form.type === 'shipping' ? 'Ignored for free delivery' : undefined}><input id="coupon-value" type="number" min={0} value={form.value} disabled={form.type === 'shipping'} onChange={(event) => setForm({ ...form, value: Number(event.target.value) })} /></FormField>
-            <FormField label="Minimum subtotal" htmlFor="coupon-min" required><input id="coupon-min" type="number" min={0} value={form.minimumSubtotal} onChange={(event) => setForm({ ...form, minimumSubtotal: Number(event.target.value) })} /></FormField>
+            <FormField label={form.type === 'percent' ? 'Percentage' : form.type === 'fixed' ? 'Amount (PKR)' : 'Value'} htmlFor="coupon-value" required hint={form.type === 'shipping' ? 'Ignored for free delivery' : undefined}><input id="coupon-value" type="number" min={0} value={form.value} disabled={form.type === 'shipping'} onChange={(event) => setForm({ ...form, value: Number(event.target.value) })}  placeholder="10"/></FormField>
+            <FormField label="Minimum subtotal" htmlFor="coupon-min" required><input id="coupon-min" type="number" min={0} value={form.minimumSubtotal} onChange={(event) => setForm({ ...form, minimumSubtotal: Number(event.target.value) })}  placeholder="12000"/></FormField>
           </div>
           <div className="field-row">
-            <FormField label="Expiry date" htmlFor="coupon-expiry" required><input id="coupon-expiry" type="date" value={form.expiresAt} onChange={(event) => setForm({ ...form, expiresAt: event.target.value })} /></FormField>
-            <FormField label="Usage limit" htmlFor="coupon-limit" required><input id="coupon-limit" type="number" min={1} value={form.usageLimit} onChange={(event) => setForm({ ...form, usageLimit: Number(event.target.value) })} /></FormField>
+            <FormField label="Expiry date" htmlFor="coupon-expiry" required><input id="coupon-expiry" type="date" value={form.expiresAt} onChange={(event) => setForm({ ...form, expiresAt: event.target.value })}  placeholder="2027-12-31"/></FormField>
+            <FormField label="Usage limit" htmlFor="coupon-limit" required><input id="coupon-limit" type="number" min={1} value={form.usageLimit} onChange={(event) => setForm({ ...form, usageLimit: Number(event.target.value) })}  placeholder="500"/></FormField>
           </div>
           <label className="check-row"><input type="checkbox" checked={form.active} onChange={(event) => setForm({ ...form, active: event.target.checked })} /><span className="check-row__mark" aria-hidden="true" /><span>Active</span></label>
           {error && <p className="field__error" role="alert">{error}</p>}
@@ -208,15 +208,15 @@ export const AdminDiscountsPage = () => {
 
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit discount' : 'Create discount'} eyebrow="Promotion rule" size="md">
         <form onSubmit={submit} className="form-grid">
-          <FormField label="Name" htmlFor="discount-name" required><input id="discount-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></FormField>
+          <FormField label="Name" htmlFor="discount-name" required><input id="discount-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="The New Edit launch"/></FormField>
           <div className="field-row">
             <FormField label="Scope" htmlFor="discount-type" required><select id="discount-type" value={form.type} onChange={(event) => setForm({ ...form, type: event.target.value as Discount['type'], target: '' })}><option value="category">Category</option><option value="brand">Brand</option><option value="collection">Collection</option><option value="product">Product</option></select></FormField>
             <FormField label="Target" htmlFor="discount-target" required><select id="discount-target" value={form.target} onChange={(event) => setForm({ ...form, target: event.target.value })}><option value="">Choose a target</option>{targets.map((target) => <option key={target} value={target}>{target}</option>)}</select></FormField>
           </div>
-          <FormField label="Percentage off" htmlFor="discount-percent" required><input id="discount-percent" type="number" min={1} max={90} value={form.percentage} onChange={(event) => setForm({ ...form, percentage: Number(event.target.value) })} /></FormField>
+          <FormField label="Percentage off" htmlFor="discount-percent" required><input id="discount-percent" type="number" min={1} max={90} value={form.percentage} onChange={(event) => setForm({ ...form, percentage: Number(event.target.value) })}  placeholder="10"/></FormField>
           <div className="field-row">
-            <FormField label="Starts" htmlFor="discount-start" required><input id="discount-start" type="date" value={form.startsAt} onChange={(event) => setForm({ ...form, startsAt: event.target.value })} /></FormField>
-            <FormField label="Ends" htmlFor="discount-end" required><input id="discount-end" type="date" value={form.endsAt} onChange={(event) => setForm({ ...form, endsAt: event.target.value })} /></FormField>
+            <FormField label="Starts" htmlFor="discount-start" required><input id="discount-start" type="date" value={form.startsAt} onChange={(event) => setForm({ ...form, startsAt: event.target.value })}  placeholder="2026-12-01"/></FormField>
+            <FormField label="Ends" htmlFor="discount-end" required><input id="discount-end" type="date" value={form.endsAt} onChange={(event) => setForm({ ...form, endsAt: event.target.value })}  placeholder="2026-12-31"/></FormField>
           </div>
           <label className="check-row"><input type="checkbox" checked={form.active} onChange={(event) => setForm({ ...form, active: event.target.checked })} /><span className="check-row__mark" aria-hidden="true" /><span>Active</span></label>
           {error && <p className="field__error" role="alert">{error}</p>}

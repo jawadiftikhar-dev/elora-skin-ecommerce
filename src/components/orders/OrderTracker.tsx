@@ -54,7 +54,7 @@ export const OrderTracker = () => {
               <input id="track-ref" value={reference} onChange={(event) => setReference(event.target.value)} placeholder="ELR-261209-4821" autoComplete="off" />
             </FormField>
             <FormField label="Email used on the order" htmlFor="track-email" required>
-              <input id="track-email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" />
+              <input id="track-email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email"  placeholder="customer@elora.example"/>
             </FormField>
             {error && <p className="field__error" role="alert">{error}</p>}
             <button type="submit" className="btn btn--solid">Track demonstration order <ArrowRight size={15} /></button>

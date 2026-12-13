@@ -219,11 +219,11 @@ export const ContactPage = () => {
               <form onSubmit={onSubmit} noValidate>
                 <div className="form-grid">
                   <div className="field-row">
-                    <FormField label="Your name" htmlFor="contact-name" required error={errors.name?.message}><input id="contact-name" autoComplete="name" {...register('name')} /></FormField>
-                    <FormField label="Email" htmlFor="contact-email" required error={errors.email?.message}><input id="contact-email" type="email" autoComplete="email" {...register('email')} /></FormField>
+                    <FormField label="Your name" htmlFor="contact-name" required error={errors.name?.message}><input id="contact-name" autoComplete="name" {...register('name')}  placeholder="Your full name"/></FormField>
+                    <FormField label="Email" htmlFor="contact-email" required error={errors.email?.message}><input id="contact-email" type="email" autoComplete="email" {...register('email')}  placeholder="you@example.com"/></FormField>
                   </div>
                   <div className="field-row">
-                    <FormField label="Mobile (optional)" htmlFor="contact-phone" error={errors.phone?.message}><input id="contact-phone" type="tel" autoComplete="tel" {...register('phone')} /></FormField>
+                    <FormField label="Mobile (optional)" htmlFor="contact-phone" error={errors.phone?.message}><input id="contact-phone" type="tel" autoComplete="tel" {...register('phone')}  placeholder="0300 1234567"/></FormField>
                     <FormField label="Reference (optional)" htmlFor="contact-order" error={errors.order?.message}><input id="contact-order" placeholder="ELR-…" {...register('order')} /></FormField>
                   </div>
                   <FormField label="Subject" htmlFor="contact-subject" required error={errors.subject?.message}>
@@ -237,7 +237,7 @@ export const ContactPage = () => {
                     </select>
                   </FormField>
                   <FormField label="Message" htmlFor="contact-message" required error={errors.message?.message}>
-                    <textarea id="contact-message" rows={6} {...register('message')} />
+                    <textarea id="contact-message" rows={6} {...register('message')} placeholder="Tell us what you need, which product or order it relates to, and how we can help?" />
                   </FormField>
                   <button type="submit" className="btn btn--solid" disabled={isSubmitting}>{isSubmitting ? 'Sending…' : 'Send message'} <ArrowRight size={15} /></button>
                   <p style={{ fontSize: '0.6rem', color: 'var(--ink-3)', lineHeight: 1.55 }}>Demonstration form. No data is transmitted or stored by a backend. Do not include sensitive personal or payment information.</p>

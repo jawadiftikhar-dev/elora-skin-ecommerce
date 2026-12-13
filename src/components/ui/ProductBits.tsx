@@ -89,6 +89,7 @@ export const QuantityStepper = ({
       max={max}
       value={value}
       aria-label={label}
+      placeholder="1"
       onChange={(event) => {
         const next = Number(event.target.value);
         if (Number.isFinite(next)) onChange(Math.min(max, Math.max(min, next)));

@@ -52,7 +52,7 @@ export const SHIPPING_METHODS = [
 
 export const SITE_URL =
   import.meta.env.VITE_SITE_URL ||
-  'https://jawadiftikhar-dev.github.io/elora-skin-ecommerce-template';
+  'https://jawadiftikhar-dev.github.io/elora-skin-ecommerce';
 
 export const NAV_LINKS = [
   { label: 'Shop', to: '/shop', hasMenu: true },

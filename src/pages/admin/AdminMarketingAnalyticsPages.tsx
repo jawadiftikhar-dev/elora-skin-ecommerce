@@ -65,7 +65,7 @@ export const AdminMarketingPage = () => {
       <div className="admin-grid admin-grid--dashboard">
         <AdminCard title="Announcement bar" subtitle="Rotates in the storefront masthead" action={<AdminChip>{settings.announcementMessages.length} live</AdminChip>}>
           <div className="admin-announcement-preview">{settings.announcementMessages[0]}</div>
-          <FormField label="Messages" htmlFor="marketing-messages" hint="One per line"><textarea id="marketing-messages" rows={5} value={messages} onChange={(event) => setMessages(event.target.value)} /></FormField>
+          <FormField label="Messages" htmlFor="marketing-messages" hint="One per line"><textarea id="marketing-messages" rows={5} value={messages} onChange={(event) => setMessages(event.target.value)}  placeholder="Add one announcement per line ? delivery, campaign or offer copy." /></FormField>
           <button type="button" className="admin-btn admin-btn--primary" style={{ marginTop: '0.7rem' }} onClick={saveAnnouncements}><Save size={14} /> Save announcements</button>
           <p className="admin-note">Copy is real HTML text, so it remains selectable, responsive and accessible.</p>
         </AdminCard>

@@ -1,5 +1,5 @@
 {
-  "name": "elora-skin-ecommerce-template",
+  "name": "elora-skin-ecommerce",
   "private": false,
   "version": "1.0.0",
   "type": "module",
@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "optimize:images": "node scripts/optimize-images.mjs",
     "apply:optimized": "node scripts/apply-optimized-images.mjs",
-    "sitemap": "node scripts/generate-sitemap.mjs"
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "postbuild": "node scripts/generate-static-routes.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",
@@ -38,13 +39,13 @@
     "vite": "^8.4.0"
   },
   "description": "Free premium single-brand skincare eCommerce template built with React, TypeScript and vanilla CSS. Storefront, customer account and admin dashboard included.",
-  "homepage": "https://jawadiftikhar-dev.github.io/elora-skin-ecommerce-template/",
+  "homepage": "https://jawadiftikhar-dev.github.io/elora-skin-ecommerce/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template.git"
+    "url": "git+https://github.com/jawadiftikhar-dev/elora-skin-ecommerce.git"
   },
   "bugs": {
-    "url": "https://github.com/jawadiftikhar-dev/elora-skin-ecommerce-template/issues"
+    "url": "https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/issues"
   },
   "author": {
     "name": "Jawad Iftikhar",

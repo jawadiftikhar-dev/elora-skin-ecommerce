@@ -367,9 +367,9 @@ export const AdminProductFormPage = () => {
           <AdminCard title="Price, size and inventory" subtitle="All monetary values in PKR">
             <div className="admin-form-grid">
               <div className="admin-form-row">
-                <FormField label="Price (PKR)" htmlFor="product-price" required error={errors.price?.message}><input id="product-price" type="number" min={0} step={100} {...register('price', { valueAsNumber: true })} /></FormField>
-                <FormField label="Compare-at price" htmlFor="product-compare" optional error={errors.compareAtPrice?.message} hint="For sale display"><input id="product-compare" type="number" min={0} step={100} {...register('compareAtPrice', { setValueAs: (value) => value === '' || value === null ? undefined : Number(value) })} /></FormField>
-                <FormField label="Inventory" htmlFor="product-inventory" required error={errors.inventory?.message}><input id="product-inventory" type="number" min={0} step={1} {...register('inventory', { valueAsNumber: true })} /></FormField>
+                <FormField label="Price (PKR)" htmlFor="product-price" required error={errors.price?.message}><input id="product-price" type="number" min={0} step={100} {...register('price', { valueAsNumber: true })}  placeholder="6200"/></FormField>
+                <FormField label="Compare-at price" htmlFor="product-compare" optional error={errors.compareAtPrice?.message} hint="For sale display"><input id="product-compare" type="number" min={0} step={100} {...register('compareAtPrice', { setValueAs: (value) => value === '' || value === null ? undefined : Number(value) })}  placeholder="6800"/></FormField>
+                <FormField label="Inventory" htmlFor="product-inventory" required error={errors.inventory?.message}><input id="product-inventory" type="number" min={0} step={1} {...register('inventory', { valueAsNumber: true })}  placeholder="50"/></FormField>
               </div>
               <div className="admin-form-row">
                 <FormField label="Size / volume" htmlFor="product-size" required error={errors.size?.message}><input id="product-size" {...register('size')} placeholder="50 ml" /></FormField>
@@ -396,18 +396,18 @@ export const AdminProductFormPage = () => {
             <div className="admin-form-grid">
               <FormField label="Key benefits" htmlFor="product-benefits" required error={errors.benefitsText?.message} hint="One per line"><textarea id="product-benefits" rows={4} {...register('benefitsText')} placeholder={'Supports a comfortable barrier\nLayers without pilling'} /></FormField>
               <FormField label="Key ingredients" htmlFor="product-ingredients" required error={errors.ingredientsText?.message} hint="Comma or line separated"><textarea id="product-ingredients" rows={3} {...register('ingredientsText')} placeholder="Aqua, Glycerin, Squalane, Ceramide NP…" /></FormField>
-              <FormField label="How to use" htmlFor="product-how-to-use" required error={errors.howToUse?.message}><textarea id="product-how-to-use" rows={3} {...register('howToUse')} /></FormField>
+              <FormField label="How to use" htmlFor="product-how-to-use" required error={errors.howToUse?.message}><textarea id="product-how-to-use" rows={3} {...register('howToUse')} placeholder="Apply two to three drops to clean skin. Follow with moisturiser and SPF in the morning." /></FormField>
             </div>
           </AdminCard>
 
           <AdminCard title="Images" subtitle="Use generated asset paths or a valid URL">
             <div className="admin-form-grid">
               <FormField label="Primary packshot" htmlFor="product-image1" required error={errors.image1?.message}>
-                <input id="product-image1" list="generated-product-images" {...register('image1')} />
+                <input id="product-image1" list="generated-product-images" {...register('image1')}  placeholder="/images/products/serum-01.webp"/>
                 <datalist id="generated-product-images">{Array.from(new Set(existingImages)).map((src) => <option key={src} value={src} />)}</datalist>
               </FormField>
               <FormField label="Gallery detail image" htmlFor="product-image2" optional error={errors.image2?.message}>
-                <input id="product-image2" list="generated-product-images-2" {...register('image2')} />
+                <input id="product-image2" list="generated-product-images-2" {...register('image2')}  placeholder="/images/products/serum-02.webp"/>
                 <datalist id="generated-product-images-2">{Array.from(new Set(existingImages)).map((src) => <option key={src} value={src} />)}</datalist>
               </FormField>
               <p className="admin-note">In this demo, image paths are stored as strings. A production CMS should use object storage, image optimisation and explicit alt text fields.</p>
@@ -416,8 +416,8 @@ export const AdminProductFormPage = () => {
 
           <AdminCard title="Search metadata" subtitle="Unique page title and description">
             <div className="admin-form-grid">
-              <FormField label="SEO title" htmlFor="product-seo-title" required error={errors.seoTitle?.message} hint={`${watch('seoTitle')?.length ?? 0}/70`}><input id="product-seo-title" {...register('seoTitle')} /></FormField>
-              <FormField label="Meta description" htmlFor="product-seo-description" required error={errors.seoDescription?.message} hint={`${watch('seoDescription')?.length ?? 0}/180`}><textarea id="product-seo-description" rows={3} {...register('seoDescription')} /></FormField>
+              <FormField label="SEO title" htmlFor="product-seo-title" required error={errors.seoTitle?.message} hint={`${watch('seoTitle')?.length ?? 0}/70`}><input id="product-seo-title" {...register('seoTitle')}  placeholder="Product Name | ?lora Skin"/></FormField>
+              <FormField label="Meta description" htmlFor="product-seo-description" required error={errors.seoDescription?.message} hint={`${watch('seoDescription')?.length ?? 0}/180`}><textarea id="product-seo-description" rows={3} {...register('seoDescription')} placeholder="A specific description of the product, its intended use and what makes it useful in a routine." /></FormField>
             </div>
           </AdminCard>
         </div>

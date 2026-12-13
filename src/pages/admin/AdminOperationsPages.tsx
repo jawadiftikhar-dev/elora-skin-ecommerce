@@ -106,14 +106,14 @@ export const AdminCustomersPage = () => {
             <div className="admin-customer-columns">
               <form onSubmit={submit} className="form-grid">
                 <h3 className="admin-subheading">Contact details</h3>
-                <FormField label="Name" htmlFor="customer-name"><input id="customer-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></FormField>
-                <FormField label="Email" htmlFor="customer-email"><input id="customer-email" type="email" value={form.email} onChange={(event) => setForm({ ...form, email: event.target.value })} /></FormField>
+                <FormField label="Name" htmlFor="customer-name"><input id="customer-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="Ayesha Khan"/></FormField>
+                <FormField label="Email" htmlFor="customer-email"><input id="customer-email" type="email" value={form.email} onChange={(event) => setForm({ ...form, email: event.target.value })}  placeholder="customer@example.com"/></FormField>
                 <div className="field-row">
-                  <FormField label="Phone" htmlFor="customer-phone"><input id="customer-phone" value={form.phone} onChange={(event) => setForm({ ...form, phone: event.target.value })} /></FormField>
-                  <FormField label="City" htmlFor="customer-city"><input id="customer-city" value={form.city} onChange={(event) => setForm({ ...form, city: event.target.value })} /></FormField>
+                  <FormField label="Phone" htmlFor="customer-phone"><input id="customer-phone" value={form.phone} onChange={(event) => setForm({ ...form, phone: event.target.value })}  placeholder="0300 1234567"/></FormField>
+                  <FormField label="City" htmlFor="customer-city"><input id="customer-city" value={form.city} onChange={(event) => setForm({ ...form, city: event.target.value })}  placeholder="Islamabad"/></FormField>
                 </div>
                 <FormField label="Status" htmlFor="customer-status"><select id="customer-status" value={form.status} onChange={(event) => setForm({ ...form, status: event.target.value as Customer['status'] })}><option value="active">Active</option><option value="inactive">Inactive</option></select></FormField>
-                <FormField label="Internal note" htmlFor="customer-notes" hint="Visible in admin only"><textarea id="customer-notes" rows={2} value={form.notes} onChange={(event) => setForm({ ...form, notes: event.target.value })} /></FormField>
+                <FormField label="Internal note" htmlFor="customer-notes" hint="Visible in admin only"><textarea id="customer-notes" rows={2} value={form.notes} onChange={(event) => setForm({ ...form, notes: event.target.value })}  placeholder="VIP customer, preferred delivery time, support context?" /></FormField>
                 {error && <p className="field__error" role="alert">{error}</p>}
                 <div className="form-actions"><button type="button" className="btn btn--outline" onClick={() => setSelectedId(null)}>Close</button><button type="submit" className="btn btn--solid"><Save size={14} /> Save customer</button></div>
               </form>
@@ -217,7 +217,7 @@ export const AdminInventoryPage = () => {
                     <td>
                       <div className="admin-stock-editor">
                         <button type="button" className="admin-icon-btn" onClick={() => setValues({ ...values, [product.id]: Math.max(0, value - 1) })} aria-label={`Decrease stock for ${product.name}`}><Minus size={12} /></button>
-                        <input type="number" min={0} value={value} aria-label={`Stock for ${product.name}`} onChange={(event) => setValues({ ...values, [product.id]: Math.max(0, Number(event.target.value) || 0) })} />
+                        <input type="number" min={0} value={value} placeholder="0" aria-label={`Stock for ${product.name}`} onChange={(event) => setValues({ ...values, [product.id]: Math.max(0, Number(event.target.value) || 0) })} />
                         <button type="button" className="admin-icon-btn" onClick={() => setValues({ ...values, [product.id]: value + 1 })} aria-label={`Increase stock for ${product.name}`}><Plus size={12} /></button>
                         {isDirty && <button type="button" className="admin-icon-btn is-save" onClick={() => { updateStock(product.id, value); addToast({ tone: 'success', title: 'Stock saved', description: `${product.name} → ${value}` }); }} aria-label={`Save stock for ${product.name}`}><Check size={12} /></button>}
                       </div>

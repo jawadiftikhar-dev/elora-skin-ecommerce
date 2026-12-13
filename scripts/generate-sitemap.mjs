@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
-const base = 'https://jawadiftikhar-dev.github.io/elora-skin-ecommerce-template';
+const base = 'https://jawadiftikhar-dev.github.io/elora-skin-ecommerce';
 
 const read = (path) => readFile(resolve(root, path), 'utf8');
 const [productsSrc, guidesSrc, categoriesSrc, brandsSrc, collectionsSrc] = await Promise.all([
@@ -48,10 +48,11 @@ const urls = [
 ];
 
 const escape = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const canonical = (path) => (path === '/' ? `${base}/` : `${base}${path}/`);
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls
-  .map(([path, priority]) => `  <url>\n    <loc>${escape(base + path)}</loc>\n    <lastmod>2026-12-13</lastmod>\n    <changefreq>${path === '/' ? 'weekly' : 'monthly'}</changefreq>\n    <priority>${priority}</priority>\n  </url>`)
+  .map(([path, priority]) => `  <url>\n    <loc>${escape(canonical(path))}</loc>\n    <lastmod>2026-12-13</lastmod>\n    <changefreq>${path === '/' ? 'weekly' : 'monthly'}</changefreq>\n    <priority>${priority}</priority>\n  </url>`)
   .join('\n')}
 </urlset>
 `;

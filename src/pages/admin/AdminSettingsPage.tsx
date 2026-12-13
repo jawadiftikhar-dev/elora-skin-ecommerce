@@ -65,13 +65,13 @@ export const AdminSettingsPage = () => {
           <AdminCard title="Business details" subtitle="Support contact and display values">
             <div className="admin-form-grid">
               <div className="admin-form-row">
-                <FormField label="Store name" htmlFor="settings-store" required><input id="settings-store" value={form.storeName} onChange={(event) => set('storeName', event.target.value)} /></FormField>
-                <FormField label="Currency" htmlFor="settings-currency" hint="Configured in brand.ts for display"><input id="settings-currency" value={form.currency} readOnly /></FormField>
+                <FormField label="Store name" htmlFor="settings-store" required><input id="settings-store" value={form.storeName} onChange={(event) => set('storeName', event.target.value)}  placeholder="?LORA SKIN"/></FormField>
+                <FormField label="Currency" htmlFor="settings-currency" hint="Configured in brand.ts for display"><input id="settings-currency" value={form.currency} readOnly  placeholder="PKR"/></FormField>
               </div>
               <div className="admin-form-row">
-                <FormField label="Support email" htmlFor="settings-email" required><input id="settings-email" type="email" value={form.supportEmail} onChange={(event) => set('supportEmail', event.target.value)} /></FormField>
-                <FormField label="Support phone" htmlFor="settings-phone" required><input id="settings-phone" value={form.supportPhone} onChange={(event) => set('supportPhone', event.target.value)} /></FormField>
-                <FormField label="Timezone" htmlFor="settings-timezone"><input id="settings-timezone" value={form.timezone} readOnly /></FormField>
+                <FormField label="Support email" htmlFor="settings-email" required><input id="settings-email" type="email" value={form.supportEmail} onChange={(event) => set('supportEmail', event.target.value)}  placeholder="care@elora.example"/></FormField>
+                <FormField label="Support phone" htmlFor="settings-phone" required><input id="settings-phone" value={form.supportPhone} onChange={(event) => set('supportPhone', event.target.value)}  placeholder="+92 300 000 0000"/></FormField>
+                <FormField label="Timezone" htmlFor="settings-timezone"><input id="settings-timezone" value={form.timezone} readOnly  placeholder="Asia/Karachi"/></FormField>
               </div>
               <p className="admin-note">Brand wordmark, social links, address and legal identity stay in <code>src/config/brand.ts</code>. They are not editable from this demo to keep the business configuration explicit.</p>
             </div>
@@ -80,9 +80,9 @@ export const AdminSettingsPage = () => {
           <AdminCard title="Shipping & thresholds" subtitle="PKR values used by the cart and checkout">
             <div className="admin-form-grid">
               <div className="admin-form-row">
-                <FormField label="Standard delivery (PKR)" htmlFor="settings-standard" required><input id="settings-standard" type="number" min={0} value={form.standardShipping} onChange={(event) => set('standardShipping', Number(event.target.value))} /></FormField>
-                <FormField label="Express delivery (PKR)" htmlFor="settings-express" required><input id="settings-express" type="number" min={0} value={form.expressShipping} onChange={(event) => set('expressShipping', Number(event.target.value))} /></FormField>
-                <FormField label="Free delivery threshold (PKR)" htmlFor="settings-threshold" required><input id="settings-threshold" type="number" min={0} value={form.freeShippingThreshold} onChange={(event) => set('freeShippingThreshold', Number(event.target.value))} /></FormField>
+                <FormField label="Standard delivery (PKR)" htmlFor="settings-standard" required><input id="settings-standard" type="number" min={0} value={form.standardShipping} onChange={(event) => set('standardShipping', Number(event.target.value))}  placeholder="350"/></FormField>
+                <FormField label="Express delivery (PKR)" htmlFor="settings-express" required><input id="settings-express" type="number" min={0} value={form.expressShipping} onChange={(event) => set('expressShipping', Number(event.target.value))}  placeholder="650"/></FormField>
+                <FormField label="Free delivery threshold (PKR)" htmlFor="settings-threshold" required><input id="settings-threshold" type="number" min={0} value={form.freeShippingThreshold} onChange={(event) => set('freeShippingThreshold', Number(event.target.value))}  placeholder="15000"/></FormField>
               </div>
               <p className="admin-note"><Truck size={13} /> Delivery estimates and courier coverage are descriptive only. A real integration would need serviceable postcodes, rate cards and webhooks.</p>
             </div>
@@ -92,14 +92,14 @@ export const AdminSettingsPage = () => {
             <Toggle label="Cash on delivery" description="Enables COD in checkout and adds the handling fee below. A real business must decide whether to offer COD." checked={form.codEnabled} onChange={(value) => set('codEnabled', value)} />
             <Toggle label="Bank transfer (manual confirmation)" description="Shows the manual bank transfer option. No account details or verification are implemented." checked={form.bankTransferEnabled} onChange={(value) => set('bankTransferEnabled', value)} />
             <div className="admin-form-grid" style={{ marginTop: '0.8rem' }}>
-              <FormField label="COD handling fee (PKR)" htmlFor="settings-cod-fee"><input id="settings-cod-fee" type="number" min={0} value={form.codFee} onChange={(event) => set('codFee', Number(event.target.value))} /></FormField>
+              <FormField label="COD handling fee (PKR)" htmlFor="settings-cod-fee"><input id="settings-cod-fee" type="number" min={0} value={form.codFee} onChange={(event) => set('codFee', Number(event.target.value))}  placeholder="100"/></FormField>
             </div>
             <AdminNote>Card payments remain unavailable. Do not paste provider keys into this frontend. Use server-side environment variables when an integration exists.</AdminNote>
           </AdminCard>
 
           <AdminCard title="Announcement bar" subtitle="One message per line; rotates in the storefront">
             <FormField label="Messages" htmlFor="settings-announcements" hint={`${announcements.split('\n').filter(Boolean).length} messages`}>
-              <textarea id="settings-announcements" rows={4} value={announcements} onChange={(event) => setAnnouncements(event.target.value)} />
+              <textarea id="settings-announcements" rows={4} value={announcements} onChange={(event) => setAnnouncements(event.target.value)}  placeholder="Add one announcement per line ? delivery, campaign or offer copy." />
             </FormField>
             <div className="admin-announcement-preview" style={{ marginTop: '0.8rem' }}>{announcements.split('\n').filter(Boolean)[0] ?? 'No announcement set'}</div>
           </AdminCard>

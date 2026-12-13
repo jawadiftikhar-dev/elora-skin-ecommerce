@@ -144,19 +144,19 @@ export const AdminCategoriesPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit category' : 'Create category'} eyebrow="Storefront taxonomy" size="lg">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Name" htmlFor="category-name" required><input id="category-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></FormField>
+            <FormField label="Name" htmlFor="category-name" required><input id="category-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="Creams"/></FormField>
             <FormField label="Slug" htmlFor="category-slug" hint="Used in /category/…"><input id="category-slug" value={form.slug} onChange={(event) => setForm({ ...form, slug: slugify(event.target.value) })} placeholder={slugify(form.name) || 'category-slug'} /></FormField>
           </div>
-          <FormField label="Tagline" htmlFor="category-tagline" required><input id="category-tagline" value={form.tagline} onChange={(event) => setForm({ ...form, tagline: event.target.value })} /></FormField>
-          <FormField label="Short description" htmlFor="category-description" required><textarea id="category-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} /></FormField>
-          <FormField label="Long description" htmlFor="category-long" required><textarea id="category-long" rows={4} value={form.longDescription} onChange={(event) => setForm({ ...form, longDescription: event.target.value })} /></FormField>
+          <FormField label="Tagline" htmlFor="category-tagline" required><input id="category-tagline" value={form.tagline} onChange={(event) => setForm({ ...form, tagline: event.target.value })}  placeholder="Cushion, seal, repeat."/></FormField>
+          <FormField label="Short description" htmlFor="category-description" required><textarea id="category-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })}  placeholder="Barrier-first moisturisers and balms in textures from cloud-light gel to rich overnight cushion." /></FormField>
+          <FormField label="Long description" htmlFor="category-long" required><textarea id="category-long" rows={4} value={form.longDescription} onChange={(event) => setForm({ ...form, longDescription: event.target.value })}  placeholder="A moisturiser is the architecture of comfortable skin. Choose a texture for your climate and skin behaviour." /></FormField>
           <div className="field-row">
-            <FormField label="Image path" htmlFor="category-image" required><input id="category-image" list="category-images" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })} /><datalist id="category-images">{imageOptions.map((image) => <option key={image} value={image} />)}</datalist></FormField>
-            <FormField label="Image alt text" htmlFor="category-image-alt" required><input id="category-image-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })} /></FormField>
+            <FormField label="Image path" htmlFor="category-image" required><input id="category-image" list="category-images" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/categories/creams.webp"/><datalist id="category-images">{imageOptions.map((image) => <option key={image} value={image} />)}</datalist></FormField>
+            <FormField label="Image alt text" htmlFor="category-image-alt" required><input id="category-image-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })}  placeholder="Three ceramic moisturiser jars on a travertine plinth"/></FormField>
           </div>
           <div className="field-row">
             <FormField label="Accent" htmlFor="category-accent"><select id="category-accent" value={form.accent} onChange={(event) => setForm({ ...form, accent: event.target.value as Category['accent'] })}><option value="sage">Sage</option><option value="blush">Blush</option><option value="sand">Sand</option><option value="forest">Forest</option><option value="paper">Paper</option></select></FormField>
-            <FormField label="Skin concerns" htmlFor="category-concerns" hint="Comma separated"><input id="category-concerns" value={form.concerns} onChange={(event) => setForm({ ...form, concerns: event.target.value })} /></FormField>
+            <FormField label="Skin concerns" htmlFor="category-concerns" hint="Comma separated"><input id="category-concerns" value={form.concerns} onChange={(event) => setForm({ ...form, concerns: event.target.value })}  placeholder="Barrier support, Dryness, Dehydration"/></FormField>
           </div>
           {error && <p className="field__error" role="alert">{error}</p>}
           <div className="form-actions"><button type="button" className="btn btn--outline" onClick={() => setOpen(false)}>Cancel</button><button type="submit" className="btn btn--solid">{editing ? 'Save changes' : 'Create category'}</button></div>
@@ -285,25 +285,25 @@ export const AdminBrandsPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit house' : 'Create house'} eyebrow="Brand directory" size="lg">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Name" htmlFor="brand-name" required><input id="brand-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })} /></FormField>
+            <FormField label="Name" htmlFor="brand-name" required><input id="brand-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="?lora Atelier"/></FormField>
             <FormField label="Slug" htmlFor="brand-slug" required><input id="brand-slug" value={form.slug} onChange={(event) => setForm({ ...form, slug: slugify(event.target.value) })} placeholder={slugify(form.name)} /></FormField>
           </div>
           <div className="field-row">
             <FormField label="Label" htmlFor="brand-label" required><input id="brand-label" value={form.label} onChange={(event) => setForm({ ...form, label: event.target.value.toUpperCase() })} placeholder="BARRIER ATELIER" /></FormField>
-            <FormField label="Tagline" htmlFor="brand-tagline" required><input id="brand-tagline" value={form.tagline} onChange={(event) => setForm({ ...form, tagline: event.target.value })} /></FormField>
+            <FormField label="Tagline" htmlFor="brand-tagline" required><input id="brand-tagline" value={form.tagline} onChange={(event) => setForm({ ...form, tagline: event.target.value })}  placeholder="Architecture for the skin you live in."/></FormField>
           </div>
-          <FormField label="Description" htmlFor="brand-description" required><textarea id="brand-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} /></FormField>
-          <FormField label="Story" htmlFor="brand-story" hint="Blank line between paragraphs"><textarea id="brand-story" rows={5} value={form.story} onChange={(event) => setForm({ ...form, story: event.target.value })} /></FormField>
+          <FormField label="Description" htmlFor="brand-description" required><textarea id="brand-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })}  placeholder="The founding house: creams and balms built around ceramides, cholesterol and plant lipids." /></FormField>
+          <FormField label="Story" htmlFor="brand-story" hint="Blank line between paragraphs"><textarea id="brand-story" rows={5} value={form.story} onChange={(event) => setForm({ ...form, story: event.target.value })}  placeholder="Write the brand story. Separate paragraphs with a blank line." /></FormField>
           <div className="field-row">
-            <FormField label="Image path" htmlFor="brand-image" required><input id="brand-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })} /></FormField>
-            <FormField label="Image alt" htmlFor="brand-image-alt" required><input id="brand-image-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })} /></FormField>
+            <FormField label="Image path" htmlFor="brand-image" required><input id="brand-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/brands/elora-atelier.webp"/></FormField>
+            <FormField label="Image alt" htmlFor="brand-image-alt" required><input id="brand-image-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })}  placeholder="Ivory ceramic cream jars on limestone"/></FormField>
           </div>
           <div className="field-row">
-            <FormField label="Category slugs" htmlFor="brand-categories" hint="Comma separated"><input id="brand-categories" value={form.categories} onChange={(event) => setForm({ ...form, categories: event.target.value })} /></FormField>
-            <FormField label="Signature ingredients" htmlFor="brand-ingredients" hint="Comma separated"><input id="brand-ingredients" value={form.ingredients} onChange={(event) => setForm({ ...form, ingredients: event.target.value })} /></FormField>
+            <FormField label="Category slugs" htmlFor="brand-categories" hint="Comma separated"><input id="brand-categories" value={form.categories} onChange={(event) => setForm({ ...form, categories: event.target.value })}  placeholder="creams, serums"/></FormField>
+            <FormField label="Signature ingredients" htmlFor="brand-ingredients" hint="Comma separated"><input id="brand-ingredients" value={form.ingredients} onChange={(event) => setForm({ ...form, ingredients: event.target.value })}  placeholder="Ceramide NP, Squalane, Panthenol"/></FormField>
           </div>
-          <FormField label="Philosophy" htmlFor="brand-philosophy" required><input id="brand-philosophy" value={form.philosophy} onChange={(event) => setForm({ ...form, philosophy: event.target.value })} /></FormField>
-          <FormField label="Featured product slugs" htmlFor="brand-featured" hint="Comma separated; used on brand detail"><input id="brand-featured" value={form.featured} onChange={(event) => setForm({ ...form, featured: event.target.value })} /></FormField>
+          <FormField label="Philosophy" htmlFor="brand-philosophy" required><input id="brand-philosophy" value={form.philosophy} onChange={(event) => setForm({ ...form, philosophy: event.target.value })}  placeholder="The best barrier care is the one you repeat twice a day."/></FormField>
+          <FormField label="Featured product slugs" htmlFor="brand-featured" hint="Comma separated; used on brand detail"><input id="brand-featured" value={form.featured} onChange={(event) => setForm({ ...form, featured: event.target.value })}  placeholder="barrier-restore-ceramide-cream, cloud-veil-peptide-night-cream"/></FormField>
           {error && <p className="field__error" role="alert">{error}</p>}
           <div className="form-actions"><button type="button" className="btn btn--outline" onClick={() => setOpen(false)}>Cancel</button><button type="submit" className="btn btn--solid">{editing ? 'Save house' : 'Create house'}</button></div>
         </form>

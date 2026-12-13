@@ -219,14 +219,14 @@ export const CheckoutPage = () => {
               <div className="checkout-form">
                 <div className="field-row">
                   <FormField label="Full name" htmlFor="checkout-name" error={errors.fullName?.message} required>
-                    <input id="checkout-name" autoComplete="name" aria-invalid={Boolean(errors.fullName)} {...register('fullName')} />
+                    <input id="checkout-name" autoComplete="name" aria-invalid={Boolean(errors.fullName)} {...register('fullName')}  placeholder="Ayesha Khan"/>
                   </FormField>
                   <FormField label="Email address" htmlFor="checkout-email" error={errors.email?.message} required>
-                    <input id="checkout-email" type="email" autoComplete="email" aria-invalid={Boolean(errors.email)} {...register('email')} />
+                    <input id="checkout-email" type="email" autoComplete="email" aria-invalid={Boolean(errors.email)} {...register('email')}  placeholder="you@example.com"/>
                   </FormField>
                 </div>
                 <FormField label="Mobile number" htmlFor="checkout-phone" hint="Pakistani mobile, e.g. 0300 1234567" error={errors.phone?.message} required>
-                  <input id="checkout-phone" type="tel" autoComplete="tel" inputMode="tel" aria-invalid={Boolean(errors.phone)} {...register('phone')} />
+                  <input id="checkout-phone" type="tel" autoComplete="tel" inputMode="tel" aria-invalid={Boolean(errors.phone)} {...register('phone')}  placeholder="0300 1234567"/>
                 </FormField>
               </div>
             </section>
@@ -258,7 +258,7 @@ export const CheckoutPage = () => {
                     </select>
                   </FormField>
                   <FormField label="Area / sector" htmlFor="checkout-area" error={errors.area?.message} required>
-                    <input id="checkout-area" list="area-options" autoComplete="address-level3" aria-invalid={Boolean(errors.area)} {...register('area')} />
+                    <input id="checkout-area" list="area-options" autoComplete="address-level3" aria-invalid={Boolean(errors.area)} {...register('area')}  placeholder="F-7"/>
                     <datalist id="area-options">
                       {areaOptions.map((option) => <option key={option} value={option} />)}
                     </datalist>
@@ -269,10 +269,10 @@ export const CheckoutPage = () => {
                 </FormField>
                 <div className="field-row">
                   <FormField label="Building / apartment" htmlFor="checkout-building" optional error={errors.building?.message}>
-                    <input id="checkout-building" autoComplete="address-line2" {...register('building')} />
+                    <input id="checkout-building" autoComplete="address-line2" {...register('building')}  placeholder="Apartment, floor, landmark"/>
                   </FormField>
                   <FormField label="Postal code" htmlFor="checkout-postal" optional error={errors.postalCode?.message}>
-                    <input id="checkout-postal" inputMode="numeric" autoComplete="postal-code" {...register('postalCode')} />
+                    <input id="checkout-postal" inputMode="numeric" autoComplete="postal-code" {...register('postalCode')}  placeholder="44000"/>
                   </FormField>
                 </div>
                 <FormField label="Delivery instructions" htmlFor="checkout-instructions" optional error={errors.instructions?.message}>
