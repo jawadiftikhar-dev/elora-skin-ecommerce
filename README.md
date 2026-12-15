@@ -1,5 +1,8 @@
 # Glowvia Skin — Free Premium eCommerce Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/glowvia-skincare-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/glowvia-skincare-template).
+
 **React 19 · TypeScript · React Router DOM · Vanilla CSS · MIT License**
 
 A complete, premium, single-brand skincare eCommerce frontend — built as a real product, not a homepage mockup. Free to download, fork and customise.
@@ -11,7 +14,7 @@ A complete, premium, single-brand skincare eCommerce frontend — built as a rea
 
 **Live demo:** https://glowvia.jawadiftikhar.com/  
 **Template guide:** https://glowvia.jawadiftikhar.com/free-ecommerce-website-template/  
-**Download ZIP:** https://github.com/jawadcraft/glowvia-skincare-template/archive/refs/heads/main.zip
+**Download ZIP:** https://github.com/jawadcraft/glowvia-skincare-template
 
 ![Glowvia Skin storefront](public/images/template/storefront-home.webp)
 
@@ -114,12 +117,11 @@ Use the one-click buttons on `/login`, or open `/admin` to be redirected to the 
 ```text
 src/
   components/        layout, navigation, products, forms, orders, admin, UI
-  config/            brand, site, payments, shipping, developer, image generation
+  config/            brand, site, payments, shipping, developer
   data/              44 products, categories, brands, collections, 21 guides, banners, seed
   hooks/             page metadata, UI behaviour, structured data
   pages/             storefront, account, admin
   routes/            React Router, protected routes and code-split boundaries
-  services/          image-generation interface
   stores/            Zustand shop, catalogue, account and UI stores
   styles/            variables, themes, global, components, pages, account, admin
   types/             shared domain models
@@ -141,13 +143,11 @@ the full source is free under the MIT license. The live template guide lives at 
 
 Ranking for highly competitive terms is never guaranteed, but the repo includes a keyword-focused title, meta description, Open Graph image, sitemap, robots.txt, canonical URLs, structured data, descriptive headings and crawlable template content.
 
-## Image generation
+## Visual assets
 
-All 130 visual assets were generated with **`openrouter/recraft/recraft-v4.1-flash-v2`** through the OpenRouter image service available in the development environment. They are stored locally under `public/images` and compressed to approximately 6.3 MB.
+All 130 visual assets in `public/images` were created by **Jawad Iftikhar** for Glowvia Skin. They are stored locally and compressed to approximately 6.3 MB.
 
-The browser never calls OpenRouter directly. A deploy-safe service boundary is provided at `src/services/image-generation/index.ts`; production regeneration requires a server endpoint and `OPENROUTER_API_KEY`.
-
-Read [docs/IMAGE-GENERATION.md](docs/IMAGE-GENERATION.md) for the full model, prompt strategy, placement map and limitations.
+The imagery is the property of Glowvia Skin and is licensed by Jawad Iftikhar: it is not covered by the MIT license and may not be reused without written permission.
 
 ## Deploy to GitHub Pages
 
@@ -178,3 +178,11 @@ This is a frontend demonstration, not a live store.
 ## License
 
 MIT © 2026 [Jawad Iftikhar](https://www.jawadiftikhar.com). See [LICENSE](LICENSE).
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Glowvia Skin and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

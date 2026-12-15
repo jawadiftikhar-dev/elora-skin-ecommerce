@@ -121,7 +121,7 @@ export const AboutPage = () => {
             <h2 style={{ maxWidth: '20ch' }}>A real interface, <em>not a live shop.</em></h2>
           </div>
           <p style={{ maxWidth: '46ch', fontSize: '0.82rem', lineHeight: 1.7, color: 'var(--ink-2)' }}>
-            All products, reviews, orders, customers and business details are sample content. Images were generated with Recraft for this build. Connect authentication, payments, a database and fulfilment partners before launch.
+            All products, reviews, orders, customers and business details are sample content. Imagery is original artwork created for this build by Jawad Iftikhar. Connect authentication, payments, a database and fulfilment partners before launch.
           </p>
         </div>
       </section>
@@ -341,7 +341,7 @@ const policyCopy = {
     sections: [
       { heading: 'What this demo stores', paragraphs: ['The site stores cart contents, wishlist, comparison list, theme preference, recently viewed products, a demonstration session flag, demo orders, demo reviews and admin changes in your browser’s localStorage. It does not store passwords, access tokens or card details.'] },
       { heading: 'What is not collected', paragraphs: ['There is no production backend, payment processor, email service or analytics service connected in this build. Contact and newsletter forms validate locally and do not transmit data. Generated images are static assets served from this site.'] },
-      { heading: 'Cookies and third parties', paragraphs: ['This demonstration does not set marketing cookies. Fonts are self-hosted. Image generation was performed at build time through the development environment, not from the browser.'] },
+      { heading: 'Cookies and third parties', paragraphs: ['This demonstration does not set marketing cookies. Fonts are self-hosted and no third-party requests are made.'] },
       { heading: 'Your choices', paragraphs: ['You can clear demo data from Account → Settings or Admin → Settings, or remove this site’s localStorage entries in your browser. Clearing data resets the demonstration.'] },
       { heading: 'Production requirements', paragraphs: ['A live business would need a lawful basis for processing, retention schedules, a data-subject request process, secure storage, access controls, processor agreements and a cookie-consent strategy. This page is sample content and not legal advice.'] },
     ],

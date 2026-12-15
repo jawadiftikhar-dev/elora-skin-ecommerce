@@ -2,7 +2,7 @@ import type { Banner } from '../types';
 
 /**
  * Ten distinct campaign concepts. All artwork is generated with
- * openrouter/recraft/recraft-v4.1-flash-v2. Copy is real HTML, never baked into images.
+ * Campaign banner copy. Copy is real HTML, never baked into images.
  */
 export const banners: Banner[] = [
   {

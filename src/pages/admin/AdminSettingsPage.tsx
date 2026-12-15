@@ -5,7 +5,6 @@ import { useAccountStore } from '../../stores/useAccountStore';
 import { useUIStore } from '../../stores/useUIStore';
 import { usePageMeta } from '../../hooks/usePageMeta';
 import { brand } from '../../config/brand';
-import { imageGenerationConfig } from '../../config/imageGeneration';
 import { FormField, Toggle } from '../../components/ui/FormBits';
 import { AdminCard, AdminChip, AdminNote, AdminPageHeader } from '../../components/admin/AdminUI';
 import { ConfirmDialog } from '../../components/ui/Overlay';
@@ -119,11 +118,10 @@ export const AdminSettingsPage = () => {
               <div><span className="is-off"><Database size={14} /></span><div><strong>Database & orders</strong><p>Browser localStorage; no persistence across devices.</p><AdminChip tone="gold">Not connected</AdminChip></div></div>
               <div><span className="is-off"><Mail size={14} /></span><div><strong>Email / SMS</strong><p>Newsletter and forms validate locally only.</p><AdminChip tone="gold">Not connected</AdminChip></div></div>
               <div><span className="is-off"><Truck size={14} /></span><div><strong>Courier & tracking</strong><p>Status timelines are simulated.</p><AdminChip tone="gold">Not connected</AdminChip></div></div>
-              <div><span className="is-on"><Image size={14} /></span><div><strong>Generated imagery</strong><p>Recraft V4.1 Flash V2 assets are included.</p><AdminChip tone="sage">Build-time</AdminChip></div></div>
+              <div><span className="is-on"><Image size={14} /></span><div><strong>Original imagery</strong><p>Photography and artwork created by Jawad Iftikhar.</p><AdminChip tone="sage">Included</AdminChip></div></div>
             </div>
             <div className="admin-note">
-              <strong>Image model:</strong> <code>{imageGenerationConfig.model}</code><br />
-              Generated images are static assets in <code>/public/images</code>. Runtime regeneration requires a server endpoint and <code>{imageGenerationConfig.envVar}</code>.
+              <strong>Imagery:</strong> static assets in <code>/public/images</code>, © 2026 Jawad Iftikhar. All rights reserved.
             </div>
           </AdminCard>
 
@@ -142,11 +140,10 @@ export const AdminSettingsPage = () => {
             <dl className="admin-detail-list">
               <div><dt>Currency</dt><dd>{brand.currency}</dd></div>
               <div><dt>Timezone</dt><dd>{brand.timezone}</dd></div>
-              <div><dt>Image model</dt><dd style={{ wordBreak: 'break-word' }}>{imageGenerationConfig.model}</dd></div>
-              <div><dt>API endpoint</dt><dd>{imageGenerationConfig.endpoint}</dd></div>
+              <div><dt>Imagery</dt><dd>© 2026 Jawad Iftikhar</dd></div>
               <div><dt>Build</dt><dd>Frontend demo</dd></div>
             </dl>
-            <p className="admin-note"><CheckCircle2 size={13} /> To go live: connect secure auth, a database, payment and courier providers, transactional email, media storage, analytics with consent, and server-side image generation.</p>
+            <p className="admin-note"><CheckCircle2 size={13} /> To go live: connect secure auth, a database, payment and courier providers, transactional email, media storage and analytics with consent.</p>
           </AdminCard>
         </aside>
       </form>
