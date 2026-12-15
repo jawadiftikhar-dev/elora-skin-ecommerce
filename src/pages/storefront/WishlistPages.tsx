@@ -11,7 +11,7 @@ import { formatPrice } from '../../utils/format';
 import { Badge } from '../../components/ui/ProductBits';
 
 export const WishlistPage = () => {
-  usePageMeta({ title: 'Wishlist | Élora Skin', description: 'Your saved Élora Skin formulas, kept in this browser for the demonstration.', path: '/wishlist' });
+  usePageMeta({ title: 'Wishlist | Glowvia Skin', description: 'Your saved Glowvia Skin formulas, kept in this browser for the demonstration.', path: '/wishlist' });
   const products = useCatalogStore((state) => state.products);
   const wishlist = useShopStore((state) => state.wishlist);
   const addToCart = useShopStore((state) => state.addToCart);
@@ -66,7 +66,7 @@ export const WishlistPage = () => {
 };
 
 export const ComparePage = () => {
-  usePageMeta({ title: 'Compare Products | Élora Skin', description: 'Compare up to four Élora Skin formulas side by side by price, house, texture, skin type and availability.', path: '/compare' });
+  usePageMeta({ title: 'Compare Products | Glowvia Skin', description: 'Compare up to four Glowvia Skin formulas side by side by price, house, texture, skin type and availability.', path: '/compare' });
   const products = useCatalogStore((state) => state.products);
   const brands = useCatalogStore((state) => state.brands);
   const compare = useShopStore((state) => state.compare);
@@ -103,7 +103,7 @@ export const ComparePage = () => {
             </div>
             <div className="compare-table-wrap">
               <table className="compare-table">
-                <caption className="sr-only">Comparison of selected Élora Skin products</caption>
+                <caption className="sr-only">Comparison of selected Glowvia Skin products</caption>
                 <tbody>
                   <tr>
                     <th scope="row">Formula</th>
@@ -124,7 +124,7 @@ export const ComparePage = () => {
                   </tr>
                   <tr>
                     <th scope="row">House</th>
-                    {selected.map((product) => <td key={product.id}>{brands.find((brand) => brand.slug === product.brandSlug)?.name ?? 'Élora'}</td>)}
+                    {selected.map((product) => <td key={product.id}>{brands.find((brand) => brand.slug === product.brandSlug)?.name ?? 'Glowvia'}</td>)}
                   </tr>
                   <tr>
                     <th scope="row">Texture</th>
@@ -167,7 +167,7 @@ export const ComparePage = () => {
 };
 
 export const RecentlyViewedPage = () => {
-  usePageMeta({ title: 'Recently Viewed | Élora Skin', description: 'Return to the Élora Skin formulas you viewed most recently in this browser.', path: '/recently-viewed' });
+  usePageMeta({ title: 'Recently Viewed | Glowvia Skin', description: 'Return to the Glowvia Skin formulas you viewed most recently in this browser.', path: '/recently-viewed' });
   const products = useCatalogStore((state) => state.products);
   const recentlyViewed = useShopStore((state) => state.recentlyViewed);
   const clear = useShopStore((state) => state.clearRecentlyViewed);

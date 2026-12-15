@@ -13,7 +13,7 @@ import type {
 export const coupons: Coupon[] = [
   {
     id: 'coupon-1',
-    code: 'ELORA10',
+    code: 'GLOWVIA10',
     description: '10% off your order',
     type: 'percent',
     value: 10,
@@ -98,7 +98,7 @@ export const seedCustomers: Customer[] = [
   {
     id: 'customer-1',
     name: 'Ayesha Khan',
-    email: 'customer@elora.example',
+    email: 'customer@glowvia.example',
     phone: '+92 300 1234567',
     city: 'Islamabad',
     joinedAt: '2025-03-12',
@@ -170,8 +170,8 @@ export const seedCustomers: Customer[] = [
   },
   {
     id: 'customer-admin',
-    name: 'Élora Studio Admin',
-    email: 'admin@elora.example',
+    name: 'Glowvia Studio Admin',
+    email: 'admin@glowvia.example',
     phone: '+92 300 0000000',
     city: 'Islamabad',
     joinedAt: '2025-01-01',
@@ -232,10 +232,10 @@ const address = (overrides: Partial<Address>): Address => ({
 export const seedOrders: Order[] = [
   {
     id: 'order-1',
-    reference: 'ELR-261209-4821',
+    reference: 'GLV-261209-4821',
     customerId: 'customer-1',
     customerName: 'Ayesha Khan',
-    customerEmail: 'customer@elora.example',
+    customerEmail: 'customer@glowvia.example',
     customerPhone: '+92 300 1234567',
     items: [
       {
@@ -279,10 +279,10 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-2',
-    reference: 'ELR-261202-1937',
+    reference: 'GLV-261202-1937',
     customerId: 'customer-1',
     customerName: 'Ayesha Khan',
-    customerEmail: 'customer@elora.example',
+    customerEmail: 'customer@glowvia.example',
     customerPhone: '+92 300 1234567',
     items: [
       {
@@ -300,7 +300,7 @@ export const seedOrders: Order[] = [
     shipping: 0,
     codFee: 0,
     total: 11_250,
-    couponCode: 'ELORA10',
+    couponCode: 'GLOWVIA10',
     paymentMethod: 'Bank transfer (manual confirmation)',
     paymentStatus: 'paid-demo',
     status: 'delivered',
@@ -318,10 +318,10 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-3',
-    reference: 'ELR-261118-7729',
+    reference: 'GLV-261118-7729',
     customerId: 'customer-1',
     customerName: 'Ayesha Khan',
-    customerEmail: 'customer@elora.example',
+    customerEmail: 'customer@glowvia.example',
     customerPhone: '+92 300 1234567',
     items: [
       {
@@ -364,7 +364,7 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-4',
-    reference: 'ELR-261207-5504',
+    reference: 'GLV-261207-5504',
     customerId: 'customer-2',
     customerName: 'Hamza Raza',
     customerEmail: 'hamza.raza@example.com',
@@ -409,7 +409,7 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-5',
-    reference: 'ELR-261205-9081',
+    reference: 'GLV-261205-9081',
     customerId: 'customer-3',
     customerName: 'Zara Siddiqui',
     customerEmail: 'zara.siddiqui@example.com',
@@ -456,7 +456,7 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-6',
-    reference: 'ELR-261210-3348',
+    reference: 'GLV-261210-3348',
     customerId: 'customer-4',
     customerName: 'Bilal Ahmed',
     customerEmail: 'bilal.ahmed@example.com',
@@ -488,7 +488,7 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-7',
-    reference: 'ELR-261208-6690',
+    reference: 'GLV-261208-6690',
     customerId: 'customer-5',
     customerName: 'Marium Sheikh',
     customerEmail: 'marium.sheikh@example.com',
@@ -532,7 +532,7 @@ export const seedOrders: Order[] = [
   },
   {
     id: 'order-8',
-    reference: 'ELR-261201-1276',
+    reference: 'GLV-261201-1276',
     customerId: 'customer-2',
     customerName: 'Hamza Raza',
     customerEmail: 'hamza.raza@example.com',
@@ -698,22 +698,22 @@ const extraOrderSpecs: Array<{
   city: string;
   area: string;
 }> = [
-  { reference: 'ELR-261112-4021', customerId: 'customer-2', daysAgo: 31, hour: 11, status: 'delivered', productSlugs: ['gentle-amino-acid-cleansing-gel', 'barrier-restore-ceramide-cream'], payment: 'bank', city: 'Lahore', area: 'Gulberg' },
-  { reference: 'ELR-261116-7742', customerId: 'customer-3', daysAgo: 27, hour: 15, status: 'delivered', productSlugs: ['vitamin-c-radiance-serum'], coupon: 'ELORA10', payment: 'cod', city: 'Karachi', area: 'Clifton' },
-  { reference: 'ELR-261119-1184', customerId: 'customer-5', daysAgo: 24, hour: 9, status: 'delivered', productSlugs: ['rose-clay-purifying-mask', 'botanical-calm-hydrating-mask'], payment: 'bank', city: 'Faisalabad', area: 'Canal Road' },
-  { reference: 'ELR-261121-6620', customerId: 'customer-4', daysAgo: 22, hour: 20, status: 'delivered', productSlugs: ['ceramide-cholesterol-barrier-balm', 'milky-oat-cleansing-lotion'], payment: 'cod', city: 'Rawalpindi', area: 'Bahria Town' },
-  { reference: 'ELR-261123-9053', customerId: 'customer-1', daysAgo: 20, hour: 13, status: 'delivered', productSlugs: ['niacinamide-clarity-serum', 'rose-quartz-gel-cream'], payment: 'bank', city: 'Islamabad', area: 'F-7' },
-  { reference: 'ELR-261125-3374', customerId: 'customer-3', daysAgo: 18, hour: 17, status: 'delivered', productSlugs: ['midnight-oud-eau-de-parfum'], coupon: 'FIRSTRITUAL', payment: 'bank', city: 'Karachi', area: 'DHA' },
-  { reference: 'ELR-261127-5096', customerId: 'customer-2', daysAgo: 16, hour: 12, status: 'delivered', productSlugs: ['honey-propolis-glow-mask', 'hyaluronic-plump-serum'], payment: 'cod', city: 'Lahore', area: 'Model Town' },
-  { reference: 'ELR-261130-2248', customerId: 'customer-5', daysAgo: 13, hour: 10, status: 'delivered', productSlugs: ['daybright-vitamin-c-cream', 'vitamin-c-brightening-jelly-mask'], coupon: 'ELORA10', payment: 'bank', city: 'Faisalabad', area: 'Gulberg' },
-  { reference: 'ELR-261202-7180', customerId: 'customer-3', daysAgo: 11, hour: 18, status: 'delivered', productSlugs: ['velvet-bloom-eau-de-parfum'], payment: 'cod', city: 'Karachi', area: 'PECHS' },
-  { reference: 'ELR-261204-4419', customerId: 'customer-4', daysAgo: 9, hour: 14, status: 'shipped', productSlugs: ['green-clay-clarifying-cleanser', 'charcoal-willow-bark-detox-wash'], payment: 'cod', city: 'Rawalpindi', area: 'Saddar' },
-  { reference: 'ELR-261206-8863', customerId: 'customer-1', daysAgo: 7, hour: 16, status: 'processing', productSlugs: ['retinal-night-repair-serum', 'oat-milk-rescue-cream'], payment: 'bank', city: 'Islamabad', area: 'G-9' },
-  { reference: 'ELR-261208-9127', customerId: 'customer-6', daysAgo: 5, hour: 11, status: 'cancelled', productSlugs: ['green-mandarin-cologne'], payment: 'cod', city: 'Peshawar', area: 'Hayatabad' },
-  { reference: 'ELR-261209-6031', customerId: 'customer-5', daysAgo: 4, hour: 19, status: 'shipped', productSlugs: ['velvet-bloom-eau-de-parfum', 'cashmere-musk-eau-de-parfum'], coupon: 'FIRSTRITUAL', payment: 'bank', city: 'Faisalabad', area: 'Peoples Colony' },
-  { reference: 'ELR-261211-2574', customerId: 'customer-2', daysAgo: 2, hour: 12, status: 'packed', productSlugs: ['fermented-rice-glow-serum'], payment: 'cod', city: 'Lahore', area: 'Johar Town' },
-  { reference: 'ELR-261212-3308', customerId: 'customer-3', daysAgo: 1, hour: 21, status: 'confirmed', productSlugs: ['blue-tansy-cooling-gel-mask', 'hydra-calm-cream-to-foam-cleanser'], payment: 'bank', city: 'Karachi', area: 'Gulshan-e-Iqbal' },
-  { reference: 'ELR-261212-7756', customerId: 'customer-1', daysAgo: 1, hour: 9, status: 'pending', productSlugs: ['ceramide-barrier-ampoule', 'peptide-lift-firming-serum'], payment: 'cod', city: 'Islamabad', area: 'F-11' },
+  { reference: 'GLV-261112-4021', customerId: 'customer-2', daysAgo: 31, hour: 11, status: 'delivered', productSlugs: ['gentle-amino-acid-cleansing-gel', 'barrier-restore-ceramide-cream'], payment: 'bank', city: 'Lahore', area: 'Gulberg' },
+  { reference: 'GLV-261116-7742', customerId: 'customer-3', daysAgo: 27, hour: 15, status: 'delivered', productSlugs: ['vitamin-c-radiance-serum'], coupon: 'GLOWVIA10', payment: 'cod', city: 'Karachi', area: 'Clifton' },
+  { reference: 'GLV-261119-1184', customerId: 'customer-5', daysAgo: 24, hour: 9, status: 'delivered', productSlugs: ['rose-clay-purifying-mask', 'botanical-calm-hydrating-mask'], payment: 'bank', city: 'Faisalabad', area: 'Canal Road' },
+  { reference: 'GLV-261121-6620', customerId: 'customer-4', daysAgo: 22, hour: 20, status: 'delivered', productSlugs: ['ceramide-cholesterol-barrier-balm', 'milky-oat-cleansing-lotion'], payment: 'cod', city: 'Rawalpindi', area: 'Bahria Town' },
+  { reference: 'GLV-261123-9053', customerId: 'customer-1', daysAgo: 20, hour: 13, status: 'delivered', productSlugs: ['niacinamide-clarity-serum', 'rose-quartz-gel-cream'], payment: 'bank', city: 'Islamabad', area: 'F-7' },
+  { reference: 'GLV-261125-3374', customerId: 'customer-3', daysAgo: 18, hour: 17, status: 'delivered', productSlugs: ['midnight-oud-eau-de-parfum'], coupon: 'FIRSTRITUAL', payment: 'bank', city: 'Karachi', area: 'DHA' },
+  { reference: 'GLV-261127-5096', customerId: 'customer-2', daysAgo: 16, hour: 12, status: 'delivered', productSlugs: ['honey-propolis-glow-mask', 'hyaluronic-plump-serum'], payment: 'cod', city: 'Lahore', area: 'Model Town' },
+  { reference: 'GLV-261130-2248', customerId: 'customer-5', daysAgo: 13, hour: 10, status: 'delivered', productSlugs: ['daybright-vitamin-c-cream', 'vitamin-c-brightening-jelly-mask'], coupon: 'GLOWVIA10', payment: 'bank', city: 'Faisalabad', area: 'Gulberg' },
+  { reference: 'GLV-261202-7180', customerId: 'customer-3', daysAgo: 11, hour: 18, status: 'delivered', productSlugs: ['velvet-bloom-eau-de-parfum'], payment: 'cod', city: 'Karachi', area: 'PECHS' },
+  { reference: 'GLV-261204-4419', customerId: 'customer-4', daysAgo: 9, hour: 14, status: 'shipped', productSlugs: ['green-clay-clarifying-cleanser', 'charcoal-willow-bark-detox-wash'], payment: 'cod', city: 'Rawalpindi', area: 'Saddar' },
+  { reference: 'GLV-261206-8863', customerId: 'customer-1', daysAgo: 7, hour: 16, status: 'processing', productSlugs: ['retinal-night-repair-serum', 'oat-milk-rescue-cream'], payment: 'bank', city: 'Islamabad', area: 'G-9' },
+  { reference: 'GLV-261208-9127', customerId: 'customer-6', daysAgo: 5, hour: 11, status: 'cancelled', productSlugs: ['green-mandarin-cologne'], payment: 'cod', city: 'Peshawar', area: 'Hayatabad' },
+  { reference: 'GLV-261209-6031', customerId: 'customer-5', daysAgo: 4, hour: 19, status: 'shipped', productSlugs: ['velvet-bloom-eau-de-parfum', 'cashmere-musk-eau-de-parfum'], coupon: 'FIRSTRITUAL', payment: 'bank', city: 'Faisalabad', area: 'Peoples Colony' },
+  { reference: 'GLV-261211-2574', customerId: 'customer-2', daysAgo: 2, hour: 12, status: 'packed', productSlugs: ['fermented-rice-glow-serum'], payment: 'cod', city: 'Lahore', area: 'Johar Town' },
+  { reference: 'GLV-261212-3308', customerId: 'customer-3', daysAgo: 1, hour: 21, status: 'confirmed', productSlugs: ['blue-tansy-cooling-gel-mask', 'hydra-calm-cream-to-foam-cleanser'], payment: 'bank', city: 'Karachi', area: 'Gulshan-e-Iqbal' },
+  { reference: 'GLV-261212-7756', customerId: 'customer-1', daysAgo: 1, hour: 9, status: 'pending', productSlugs: ['ceramide-barrier-ampoule', 'peptide-lift-firming-serum'], payment: 'cod', city: 'Islamabad', area: 'F-11' },
 ];
 
 const demoIso = (daysAgo: number, hour: number) => {
@@ -752,7 +752,7 @@ for (const spec of extraOrderSpecs) {
     }));
   if (items.length === 0) continue;
   const subtotal = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
-  const discount = spec.coupon === 'ELORA10' ? Math.round(subtotal * 0.1) : spec.coupon === 'FIRSTRITUAL' ? Math.round(subtotal * 0.15) : 0;
+  const discount = spec.coupon === 'GLOWVIA10' ? Math.round(subtotal * 0.1) : spec.coupon === 'FIRSTRITUAL' ? Math.round(subtotal * 0.15) : 0;
   const afterDiscount = subtotal - discount;
   const shipping = afterDiscount >= 15000 ? 0 : 350;
   const codFee = spec.payment === 'cod' ? 100 : 0;
@@ -815,8 +815,8 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const seedSettings = {
-  storeName: 'ÉLORA SKIN',
-  supportEmail: 'care@elora.example',
+  storeName: 'GLOWVIA SKIN',
+  supportEmail: 'care@glowvia.example',
   supportPhone: '+92 300 000 0000',
   freeShippingThreshold: 15_000,
   standardShipping: 350,
@@ -827,7 +827,7 @@ export const seedSettings = {
   announcementMessages: [
     'Complimentary delivery across Pakistan on orders over Rs. 15,000',
     'The Monsoon Reset edit has arrived — barrier care for humid days',
-    'Use code ELORA10 for 10% off your first completed ritual',
+    'Use code GLOWVIA10 for 10% off your first completed ritual',
   ],
   maintenanceMode: false,
   currency: 'PKR',

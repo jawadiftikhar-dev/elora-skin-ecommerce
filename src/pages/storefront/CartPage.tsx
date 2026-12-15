@@ -15,7 +15,7 @@ import { SHIPPING_METHODS } from '../../config/site';
 import { validateCoupon } from '../../utils/commerce';
 
 export const CartPage = () => {
-  usePageMeta({ title: 'Shopping Bag | Élora Skin', description: 'Review your Élora Skin demonstration bag, apply a sample coupon and choose a delivery method.', path: '/cart' });
+  usePageMeta({ title: 'Shopping Bag | Glowvia Skin', description: 'Review your Glowvia Skin demonstration bag, apply a sample coupon and choose a delivery method.', path: '/cart' });
   const navigate = useNavigate();
   const cart = useShopStore((state) => state.cart);
   const updateQuantity = useShopStore((state) => state.updateQuantity);
@@ -193,7 +193,7 @@ export const CartPage = () => {
               )}
               {couponError && <p className="field__error" role="alert">{couponError}</p>}
               {couponCode && totals.couponError && <p className="field__error" role="alert">{totals.couponError}</p>}
-              <p className="coupon-hint">Try <strong>ELORA10</strong> for 10% off in this demonstration.</p>
+              <p className="coupon-hint">Try <strong>GLOWVIA10</strong> for 10% off in this demonstration.</p>
 
               <button type="button" className="btn btn--solid" onClick={() => navigate('/checkout')}>
                 <Lock size={14} /> Proceed to checkout <ArrowRight size={14} />

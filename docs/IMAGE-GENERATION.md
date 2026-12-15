@@ -1,4 +1,4 @@
-# Image generation — Élora Skin
+# Image generation — Glowvia Skin
 
 ## Model
 
@@ -72,7 +72,7 @@ The slug mapping is centralized in `src/data/products.ts`.
 ### Categories and houses
 
 - `categories/creams.webp`, `face-wash.webp`, `face-masks.webp`, `perfumes.webp`, `serums.webp`
-- `brands/elora-atelier.webp`, `verdant-study.webp`, `serein-rituals.webp`, `nocturne-maison.webp`, `ruh-botanica.webp`, `meridien.webp`
+- `brands/glowvia-atelier.webp`, `verdant-study.webp`, `serein-rituals.webp`, `nocturne-maison.webp`, `ruh-botanica.webp`, `meridien.webp`
 
 ### Guides
 

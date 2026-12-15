@@ -90,7 +90,7 @@ export const AdminSearch = ({ value, onChange, placeholder = 'Search…', label 
 
 export const AdminEmpty = ({ title, description, action }: { title: string; description: string; action?: ReactNode }) => (
   <div className="admin-empty">
-    <span className="admin-empty__mark" aria-hidden="true">É</span>
+    <span className="admin-empty__mark" aria-hidden="true">G</span>
     <h3>{title}</h3>
     <p>{description}</p>
     {action}

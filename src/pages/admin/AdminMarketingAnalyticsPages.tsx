@@ -25,7 +25,7 @@ import { AdminCard, AdminChip, AdminNote, AdminPageHeader, AdminStat } from '../
 import { FormField } from '../../components/ui/FormBits';
 
 export const AdminMarketingPage = () => {
-  usePageMeta({ title: 'Marketing | Élora Admin', description: 'Manage demonstration campaign content.', noIndex: true, path: '/admin/marketing' });
+  usePageMeta({ title: 'Marketing | Glowvia Admin', description: 'Manage demonstration campaign content.', noIndex: true, path: '/admin/marketing' });
   const banners = useCatalogStore((state) => state.banners);
   const settings = useCatalogStore((state) => state.settings);
   const collections = useCatalogStore((state) => state.collections);
@@ -116,7 +116,7 @@ export const AdminMarketingPage = () => {
 
 /* ------------------------------------------------------------------ analytics */
 export const AdminAnalyticsPage = () => {
-  usePageMeta({ title: 'Analytics | Élora Admin', description: 'Demonstration store analytics.', noIndex: true, path: '/admin/analytics' });
+  usePageMeta({ title: 'Analytics | Glowvia Admin', description: 'Demonstration store analytics.', noIndex: true, path: '/admin/analytics' });
   const orders = useAccountStore((state) => state.orders);
   const customers = useAccountStore((state) => state.customers);
   const products = useCatalogStore((state) => state.products);
@@ -245,7 +245,7 @@ const downloadCsv = (filename: string, rows: Array<Array<string | number>>) => {
 };
 
 export const AdminReportsPage = () => {
-  usePageMeta({ title: 'Reports | Élora Admin', description: 'Export demonstration reports.', noIndex: true, path: '/admin/reports' });
+  usePageMeta({ title: 'Reports | Glowvia Admin', description: 'Export demonstration reports.', noIndex: true, path: '/admin/reports' });
   const orders = useAccountStore((state) => state.orders);
   const products = useCatalogStore((state) => state.products);
   const coupons = useCatalogStore((state) => state.coupons);
@@ -254,7 +254,7 @@ export const AdminReportsPage = () => {
   const categoryLabels: Record<string, string> = Object.fromEntries(useCatalogStore.getState().categories.map((category) => [category.slug, category.name]));
 
   const exportOrders = () => {
-    downloadCsv('elora-demo-orders.csv', [
+    downloadCsv('glowvia-demo-orders.csv', [
       ['Reference', 'Date', 'Customer', 'Email', 'City', 'Items', 'Subtotal', 'Discount', 'Shipping', 'Total', 'Payment', 'Status'],
       ...orders.map((order) => [order.reference, order.createdAt.slice(0, 10), order.customerName, order.customerEmail, order.shippingAddress.city, order.items.reduce((sum, item) => sum + item.quantity, 0), order.subtotal, order.discount, order.shipping + order.codFee, order.total, order.paymentMethod, order.status]),
     ]);
@@ -262,7 +262,7 @@ export const AdminReportsPage = () => {
   };
 
   const exportInventory = () => {
-    downloadCsv('elora-demo-inventory.csv', [
+    downloadCsv('glowvia-demo-inventory.csv', [
       ['SKU', 'Product', 'Category', 'House', 'Size', 'Price', 'Inventory', 'Status'],
       ...products.map((product) => [product.sku, product.name, product.category, product.brandSlug, product.size, product.price, product.inventory, product.status]),
     ]);
@@ -270,7 +270,7 @@ export const AdminReportsPage = () => {
   };
 
   const exportCoupons = () => {
-    downloadCsv('elora-demo-coupons.csv', [
+    downloadCsv('glowvia-demo-coupons.csv', [
       ['Code', 'Description', 'Type', 'Value', 'Minimum', 'Active', 'Expires', 'Used', 'Limit'],
       ...coupons.map((coupon) => [coupon.code, coupon.description, coupon.type, coupon.value, coupon.minimumSubtotal, coupon.active ? 'yes' : 'no', coupon.expiresAt, coupon.used, coupon.usageLimit]),
     ]);

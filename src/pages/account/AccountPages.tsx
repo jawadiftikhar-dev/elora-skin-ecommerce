@@ -48,7 +48,7 @@ const addressSchema = z.object({
 type AddressValues = z.infer<typeof addressSchema>;
 
 export const AddressesPage = () => {
-  usePageMeta({ title: 'Addresses | Élora Skin', description: 'Manage demonstration delivery addresses.', noIndex: true, path: '/account/addresses' });
+  usePageMeta({ title: 'Addresses | Glowvia Skin', description: 'Manage demonstration delivery addresses.', noIndex: true, path: '/account/addresses' });
   const session = useAccountStore((state) => state.session)!;
   const addresses = useAccountStore((state) => state.addresses);
   const addAddress = useAccountStore((state) => state.addAddress);
@@ -178,7 +178,7 @@ export const AddressesPage = () => {
 
 /* ------------------------------------------------------------- payment options */
 export const AccountPaymentMethodsPage = () => {
-  usePageMeta({ title: 'Payment Methods | Élora Skin', description: 'Demonstration payment preferences. No card details are stored.', noIndex: true, path: '/account/payment-methods' });
+  usePageMeta({ title: 'Payment Methods | Glowvia Skin', description: 'Demonstration payment preferences. No card details are stored.', noIndex: true, path: '/account/payment-methods' });
   const preference = useAccountStore((state) => state.paymentPreference);
   const setPreference = useAccountStore((state) => state.setPaymentPreference);
   const addToast = useUIStore((state) => state.addToast);
@@ -227,7 +227,7 @@ export const AccountPaymentMethodsPage = () => {
 
 /* ------------------------------------------------------------------ wishlist */
 export const AccountWishlistPage = () => {
-  usePageMeta({ title: 'My Wishlist | Élora Skin', description: 'Your saved Élora Skin formulas.', noIndex: true, path: '/account/wishlist' });
+  usePageMeta({ title: 'My Wishlist | Glowvia Skin', description: 'Your saved Glowvia Skin formulas.', noIndex: true, path: '/account/wishlist' });
   const products = useCatalogStore((state) => state.products);
   const wishlist = useShopStore((state) => state.wishlist);
   const addToCart = useShopStore((state) => state.addToCart);
@@ -265,7 +265,7 @@ export const AccountWishlistPage = () => {
 
 /* ------------------------------------------------------------------- reviews */
 export const AccountReviewsPage = () => {
-  usePageMeta({ title: 'My Reviews | Élora Skin', description: 'Your demonstration product reviews.', noIndex: true, path: '/account/reviews' });
+  usePageMeta({ title: 'My Reviews | Glowvia Skin', description: 'Your demonstration product reviews.', noIndex: true, path: '/account/reviews' });
   const session = useAccountStore((state) => state.session)!;
   const reviews = useAccountStore((state) => state.reviews);
   const myReviews = reviews.filter((review) => review.customerName === session.name);
@@ -318,7 +318,7 @@ const profileSchema = z.object({
 type ProfileValues = z.infer<typeof profileSchema>;
 
 export const AccountProfilePage = () => {
-  usePageMeta({ title: 'Profile | Élora Skin', description: 'Edit your demonstration profile.', noIndex: true, path: '/account/profile' });
+  usePageMeta({ title: 'Profile | Glowvia Skin', description: 'Edit your demonstration profile.', noIndex: true, path: '/account/profile' });
   const session = useAccountStore((state) => state.session)!;
   const customers = useAccountStore((state) => state.customers);
   const updateProfile = useAccountStore((state) => state.updateProfile);
@@ -388,7 +388,7 @@ const passwordSchema = z.object({
 type PasswordValues = z.infer<typeof passwordSchema>;
 
 export const AccountSecurityPage = () => {
-  usePageMeta({ title: 'Security | Élora Skin', description: 'Demonstration security settings and session information.', noIndex: true, path: '/account/security' });
+  usePageMeta({ title: 'Security | Glowvia Skin', description: 'Demonstration security settings and session information.', noIndex: true, path: '/account/security' });
   const session = useAccountStore((state) => state.session)!;
   const changePassword = useAccountStore((state) => state.changePasswordDemo);
   const logout = useAccountStore((state) => state.logout);
@@ -450,7 +450,7 @@ export const AccountSecurityPage = () => {
 
 /* ------------------------------------------------------------------- returns */
 export const AccountReturnsPage = () => {
-  usePageMeta({ title: 'Returns | Élora Skin', description: 'Demonstration return requests.', noIndex: true, path: '/account/returns' });
+  usePageMeta({ title: 'Returns | Glowvia Skin', description: 'Demonstration return requests.', noIndex: true, path: '/account/returns' });
   const session = useAccountStore((state) => state.session)!;
   const returns = useAccountStore((state) => state.returns);
   const orders = useAccountStore((state) => state.orders);
@@ -500,7 +500,7 @@ const supportSchema = z.object({
 type SupportValues = z.infer<typeof supportSchema>;
 
 export const AccountSupportPage = () => {
-  usePageMeta({ title: 'Support | Élora Skin', description: 'Contact the demo care team.', noIndex: true, path: '/account/support' });
+  usePageMeta({ title: 'Support | Glowvia Skin', description: 'Contact the demo care team.', noIndex: true, path: '/account/support' });
   const session = useAccountStore((state) => state.session)!;
   const addToast = useUIStore((state) => state.addToast);
   const [sent, setSent] = useState(false);
@@ -552,7 +552,7 @@ export const AccountSupportPage = () => {
 
 /* ------------------------------------------------------------------- settings */
 export const AccountSettingsPage = () => {
-  usePageMeta({ title: 'Settings | Élora Skin', description: 'Theme, notification and demo data settings.', noIndex: true, path: '/account/settings' });
+  usePageMeta({ title: 'Settings | Glowvia Skin', description: 'Theme, notification and demo data settings.', noIndex: true, path: '/account/settings' });
   const session = useAccountStore((state) => state.session)!;
   const preferences = useAccountStore((state) => state.notificationPreferences);
   const updatePreferences = useAccountStore((state) => state.updatePreferences);
@@ -566,7 +566,7 @@ export const AccountSettingsPage = () => {
   const exportData = () => {
     const payload = {
       exportedAt: new Date().toISOString(),
-      note: 'Élora Skin demonstration customer data. No passwords or payment details are included.',
+      note: 'Glowvia Skin demonstration customer data. No passwords or payment details are included.',
       customer: session,
       orders: myOrders,
       preferences,
@@ -575,14 +575,14 @@ export const AccountSettingsPage = () => {
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
     anchor.href = url;
-    anchor.download = 'elora-demo-account.json';
+    anchor.download = 'glowvia-demo-account.json';
     anchor.click();
     URL.revokeObjectURL(url);
     addToast({ tone: 'success', title: 'Demo data exported', description: 'A JSON file was downloaded locally.' });
   };
 
   const resetDemo = () => {
-    ['elora-shop-v1', 'elora-account-v2', 'elora-catalog-v3', 'elora-recent-searches', 'elora-announcement-closed'].forEach((key) => {
+    ['glowvia-shop-v1', 'glowvia-account-v2', 'glowvia-catalog-v3', 'glowvia-recent-searches', 'glowvia-announcement-closed'].forEach((key) => {
       try { window.localStorage.removeItem(key); } catch { /* ignore */ }
     });
     window.location.href = '/';
@@ -666,7 +666,7 @@ export const AccountSettingsPage = () => {
 };
 
 export const AccountTrackOrderPage = () => {
-  usePageMeta({ title: 'Track an Order | Élora Skin', description: 'Track your demonstration orders.', noIndex: true, path: '/account/track-order' });
+  usePageMeta({ title: 'Track an Order | Glowvia Skin', description: 'Track your demonstration orders.', noIndex: true, path: '/account/track-order' });
   return (
     <div className="account-page">
       <header className="account-page-head">

@@ -51,7 +51,7 @@ export const categories: Category[] = [
     description:
       'A study of eight wearable extraits, eaux de parfum and a cologne — from fig and cedar to rose and oud.',
     longDescription:
-      'Élora fragrance is composed in restrained concentrations for the Pakistani climate: enough presence to sit close to the skin, enough softness to be worn in the heat. Explore white tea and neroli for daytime, fig and cedar for the office, rose absolue for evenings, and oud or tobacco for cooler months. All fragrances are proposed catalogue compositions for this demonstration and require perfumer approval before commercial release.',
+      'Glowvia fragrance is composed in restrained concentrations for the Pakistani climate: enough presence to sit close to the skin, enough softness to be worn in the heat. Explore white tea and neroli for daytime, fig and cedar for the office, rose absolue for evenings, and oud or tobacco for cooler months. All fragrances are proposed catalogue compositions for this demonstration and require perfumer approval before commercial release.',
     image: '/images/categories/perfumes.webp',
     imageAlt: 'Three luxury perfume flacons on walnut and travertine with a dried rose',
     accent: 'forest',

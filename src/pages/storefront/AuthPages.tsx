@@ -25,7 +25,7 @@ const AuthShell = ({ children, image, imageAlt }: { children: React.ReactNode; i
       <div className="auth-shell__quote">
         <Logo tone="light" />
         <p>“Skin behaves best when it is supported, not stripped.”</p>
-        <span>Élora Skin Studio · demonstration</span>
+        <span>Glowvia Skin Studio · demonstration</span>
       </div>
     </div>
     <div className="auth-shell__panel">
@@ -42,7 +42,7 @@ const AuthShell = ({ children, image, imageAlt }: { children: React.ReactNode; i
 );
 
 export const LoginPage = () => {
-  usePageMeta({ title: 'Sign In (Demo) | Élora Skin', description: 'Sign in to the Élora Skin demonstration with a demo customer or admin account.', noIndex: true, path: '/login' });
+  usePageMeta({ title: 'Sign In (Demo) | Glowvia Skin', description: 'Sign in to the Glowvia Skin demonstration with a demo customer or admin account.', noIndex: true, path: '/login' });
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const session = useAccountStore((state) => state.session);
@@ -80,10 +80,10 @@ export const LoginPage = () => {
   if (session) return <Navigate to={session.role === 'admin' ? '/admin' : '/account'} replace />;
 
   return (
-    <AuthShell image="/images/brands/elora-atelier.webp" imageAlt="Élora Atelier cream jars on raw limestone">
+    <AuthShell image="/images/brands/glowvia-atelier.webp" imageAlt="Glowvia Atelier cream jars on raw limestone">
       <div className="auth-card">
         <p className="eyebrow">Welcome back</p>
-        <h1>Sign in to <em>Élora.</em></h1>
+        <h1>Sign in to <em>Glowvia.</em></h1>
         <p className="auth-card__intro">Access your demo orders, addresses, wishlist and preferences.</p>
 
         <div className="demo-accounts">
@@ -107,7 +107,7 @@ export const LoginPage = () => {
 
         <form onSubmit={submit} noValidate className="form-grid">
           <FormField label="Email address" htmlFor="login-email" required error={errors.email?.message}>
-            <input id="login-email" type="email" autoComplete="email" {...register('email')}  placeholder="customer@elora.example"/>
+            <input id="login-email" type="email" autoComplete="email" {...register('email')}  placeholder="customer@glowvia.example"/>
           </FormField>
           <FormField label="Password" htmlFor="login-password" required error={errors.password?.message}>
             <input id="login-password" type="password" autoComplete="current-password" {...register('password')}  placeholder="demo1234"/>
@@ -140,7 +140,7 @@ const registerSchema = z.object({
 type RegisterValues = z.infer<typeof registerSchema>;
 
 export const RegisterPage = () => {
-  usePageMeta({ title: 'Create a Demo Account | Élora Skin', description: 'Create a local demonstration account for the Élora Skin storefront. No password is stored.', noIndex: true, path: '/register' });
+  usePageMeta({ title: 'Create a Demo Account | Glowvia Skin', description: 'Create a local demonstration account for the Glowvia Skin storefront. No password is stored.', noIndex: true, path: '/register' });
   const navigate = useNavigate();
   const session = useAccountStore((state) => state.session);
   const registerAccount = useAccountStore((state) => state.register);

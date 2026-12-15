@@ -36,10 +36,10 @@ const seeds: Seed[] = [
     name: 'Barrier Restore Ceramide Moisturizing Cream',
     subtitle: 'A cushioning ceramide cream for dry, tight or reactive skin',
     category: 'creams',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 6200,
     compareAtPrice: 6800,
-    sku: 'ELR-CR-101',
+    sku: 'GLV-CR-101',
     inventory: 84,
     size: '50 ml',
     description: [
@@ -57,7 +57,7 @@ const seeds: Seed[] = [
     createdAt: '2025-02-14',
     featured: true,
     bestseller: true,
-    seoTitle: 'Barrier Restore Ceramide Moisturizing Cream | Élora Skin',
+    seoTitle: 'Barrier Restore Ceramide Moisturizing Cream | Glowvia Skin',
     seoDescription: 'A cushioning ceramide, squalane and oat cream for dry, tight or reactive skin. Fragrance-free, layer-friendly and made for daily barrier support.',
   },
   {
@@ -65,9 +65,9 @@ const seeds: Seed[] = [
     name: 'Cloud Veil Peptide Night Cream',
     subtitle: 'A weightless peptide night cream for tired, thin-looking skin',
     category: 'creams',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 6800,
-    sku: 'ELR-CR-102',
+    sku: 'GLV-CR-102',
     inventory: 41,
     size: '50 ml',
     description: [
@@ -90,9 +90,9 @@ const seeds: Seed[] = [
     name: 'Squalane Comfort Rich Cream',
     subtitle: 'An olive-derived squalane cream for very dry, flaky skin',
     category: 'creams',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 6400,
-    sku: 'ELR-CR-103',
+    sku: 'GLV-CR-103',
     inventory: 27,
     size: '60 ml',
     description: [
@@ -118,7 +118,7 @@ const seeds: Seed[] = [
     brandSlug: 'meridien',
     price: 5800,
     compareAtPrice: 6500,
-    sku: 'ELR-CR-104',
+    sku: 'GLV-CR-104',
     inventory: 63,
     size: '50 ml',
     description: [
@@ -141,9 +141,9 @@ const seeds: Seed[] = [
     name: 'Oat Milk Rescue Cream',
     subtitle: 'A milky emergency cream for irritated, wind-stressed skin',
     category: 'creams',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 4600,
-    sku: 'ELR-CR-105',
+    sku: 'GLV-CR-105',
     inventory: 58,
     size: '50 ml',
     description: [
@@ -165,9 +165,9 @@ const seeds: Seed[] = [
     name: 'Ceramide + Cholesterol Barrier Balm',
     subtitle: 'A concentrated balm for lips, cuticles and dry patches',
     category: 'creams',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 4200,
-    sku: 'ELR-CR-106',
+    sku: 'GLV-CR-106',
     inventory: 112,
     size: '15 g',
     description: [
@@ -194,7 +194,7 @@ const seeds: Seed[] = [
     brandSlug: 'meridien',
     price: 6200,
     compareAtPrice: 7400,
-    sku: 'ELR-CR-107',
+    sku: 'GLV-CR-107',
     inventory: 38,
     size: '50 ml',
     description: [
@@ -219,7 +219,7 @@ const seeds: Seed[] = [
     category: 'creams',
     brandSlug: 'verdant-study',
     price: 7200,
-    sku: 'ELR-CR-108',
+    sku: 'GLV-CR-108',
     inventory: 22,
     size: '50 ml',
     description: [
@@ -246,7 +246,7 @@ const seeds: Seed[] = [
     category: 'face-wash',
     brandSlug: 'ruh-botanica',
     price: 3200,
-    sku: 'ELR-FW-201',
+    sku: 'GLV-FW-201',
     inventory: 156,
     size: '150 ml',
     description: [
@@ -270,9 +270,9 @@ const seeds: Seed[] = [
     name: 'Milky Oat Cleansing Lotion',
     subtitle: 'A no-foam milky cleanser for dry, reactive mornings',
     category: 'face-wash',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 3450,
-    sku: 'ELR-FW-202',
+    sku: 'GLV-FW-202',
     inventory: 63,
     size: '150 ml',
     description: [
@@ -297,7 +297,7 @@ const seeds: Seed[] = [
     category: 'face-wash',
     brandSlug: 'ruh-botanica',
     price: 3100,
-    sku: 'ELR-FW-203',
+    sku: 'GLV-FW-203',
     inventory: 74,
     size: '120 ml',
     description: [
@@ -321,7 +321,7 @@ const seeds: Seed[] = [
     category: 'face-wash',
     brandSlug: 'ruh-botanica',
     price: 3800,
-    sku: 'ELR-FW-204',
+    sku: 'GLV-FW-204',
     inventory: 18,
     size: '75 g',
     description: [
@@ -346,7 +346,7 @@ const seeds: Seed[] = [
     category: 'face-wash',
     brandSlug: 'ruh-botanica',
     price: 3300,
-    sku: 'ELR-FW-205',
+    sku: 'GLV-FW-205',
     inventory: 92,
     size: '150 ml',
     description: [
@@ -370,7 +370,7 @@ const seeds: Seed[] = [
     category: 'face-wash',
     brandSlug: 'ruh-botanica',
     price: 3150,
-    sku: 'ELR-FW-206',
+    sku: 'GLV-FW-206',
     inventory: 44,
     size: '150 ml',
     description: [
@@ -394,7 +394,7 @@ const seeds: Seed[] = [
     category: 'face-wash',
     brandSlug: 'meridien',
     price: 3600,
-    sku: 'ELR-FW-207',
+    sku: 'GLV-FW-207',
     inventory: 49,
     size: '150 ml',
     description: [
@@ -421,7 +421,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'serein-rituals',
     price: 4200,
-    sku: 'ELR-FM-301',
+    sku: 'GLV-FM-301',
     inventory: 65,
     size: '75 ml',
     description: [
@@ -448,7 +448,7 @@ const seeds: Seed[] = [
     brandSlug: 'serein-rituals',
     price: 3950,
     compareAtPrice: 4600,
-    sku: 'ELR-FM-302',
+    sku: 'GLV-FM-302',
     inventory: 31,
     size: '75 ml',
     description: [
@@ -473,7 +473,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'serein-rituals',
     price: 5200,
-    sku: 'ELR-FM-303',
+    sku: 'GLV-FM-303',
     inventory: 36,
     size: '75 ml',
     description: [
@@ -499,7 +499,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'verdant-study',
     price: 4500,
-    sku: 'ELR-FM-304',
+    sku: 'GLV-FM-304',
     inventory: 14,
     size: '60 ml',
     description: [
@@ -524,7 +524,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'serein-rituals',
     price: 4800,
-    sku: 'ELR-FM-305',
+    sku: 'GLV-FM-305',
     inventory: 55,
     size: '75 ml',
     description: [
@@ -549,7 +549,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'serein-rituals',
     price: 4600,
-    sku: 'ELR-FM-306',
+    sku: 'GLV-FM-306',
     inventory: 47,
     size: '75 ml',
     description: [
@@ -574,7 +574,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'ruh-botanica',
     price: 3850,
-    sku: 'ELR-FM-307',
+    sku: 'GLV-FM-307',
     inventory: 85,
     size: '75 ml',
     description: [
@@ -598,7 +598,7 @@ const seeds: Seed[] = [
     category: 'face-masks',
     brandSlug: 'meridien',
     price: 4400,
-    sku: 'ELR-FM-308',
+    sku: 'GLV-FM-308',
     inventory: 39,
     size: '75 ml',
     description: [
@@ -625,7 +625,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 12500,
-    sku: 'ELR-PF-401',
+    sku: 'GLV-PF-401',
     inventory: 34,
     size: '50 ml',
     description: [
@@ -652,7 +652,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 13800,
-    sku: 'ELR-PF-402',
+    sku: 'GLV-PF-402',
     inventory: 21,
     size: '50 ml',
     description: [
@@ -678,7 +678,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'meridien',
     price: 11200,
-    sku: 'ELR-PF-403',
+    sku: 'GLV-PF-403',
     inventory: 48,
     size: '50 ml',
     description: [
@@ -704,7 +704,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 16500,
-    sku: 'ELR-PF-404',
+    sku: 'GLV-PF-404',
     inventory: 12,
     size: '50 ml',
     description: [
@@ -731,7 +731,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 14900,
-    sku: 'ELR-PF-405',
+    sku: 'GLV-PF-405',
     inventory: 29,
     size: '50 ml',
     description: [
@@ -757,7 +757,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'meridien',
     price: 12900,
-    sku: 'ELR-PF-406',
+    sku: 'GLV-PF-406',
     inventory: 37,
     size: '50 ml',
     description: [
@@ -783,7 +783,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 18500,
-    sku: 'ELR-PF-407',
+    sku: 'GLV-PF-407',
     inventory: 8,
     size: '50 ml',
     description: [
@@ -810,7 +810,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'meridien',
     price: 11800,
-    sku: 'ELR-PF-408',
+    sku: 'GLV-PF-408',
     inventory: 54,
     size: '50 ml',
     description: [
@@ -836,7 +836,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 17200,
-    sku: 'ELR-PF-409',
+    sku: 'GLV-PF-409',
     inventory: 16,
     size: '50 ml',
     description: [
@@ -863,7 +863,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 13200,
-    sku: 'ELR-PF-410',
+    sku: 'GLV-PF-410',
     inventory: 42,
     size: '50 ml',
     description: [
@@ -889,7 +889,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'meridien',
     price: 9800,
-    sku: 'ELR-PF-411',
+    sku: 'GLV-PF-411',
     inventory: 60,
     size: '100 ml',
     description: [
@@ -915,7 +915,7 @@ const seeds: Seed[] = [
     category: 'perfumes',
     brandSlug: 'nocturne-maison',
     price: 15500,
-    sku: 'ELR-PF-412',
+    sku: 'GLV-PF-412',
     inventory: 19,
     size: '50 ml',
     description: [
@@ -943,7 +943,7 @@ const seeds: Seed[] = [
     category: 'serums',
     brandSlug: 'verdant-study',
     price: 7800,
-    sku: 'ELR-SR-501',
+    sku: 'GLV-SR-501',
     inventory: 52,
     size: '30 ml',
     description: [
@@ -969,7 +969,7 @@ const seeds: Seed[] = [
     category: 'serums',
     brandSlug: 'verdant-study',
     price: 6200,
-    sku: 'ELR-SR-502',
+    sku: 'GLV-SR-502',
     inventory: 78,
     size: '30 ml',
     description: [
@@ -992,9 +992,9 @@ const seeds: Seed[] = [
     name: 'Hyaluronic Plump Hydration Serum',
     subtitle: 'A multi-weight hyaluronic serum for dehydrated skin',
     category: 'serums',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 5600,
-    sku: 'ELR-SR-503',
+    sku: 'GLV-SR-503',
     inventory: 120,
     size: '30 ml',
     description: [
@@ -1020,7 +1020,7 @@ const seeds: Seed[] = [
     category: 'serums',
     brandSlug: 'verdant-study',
     price: 8900,
-    sku: 'ELR-SR-504',
+    sku: 'GLV-SR-504',
     inventory: 11,
     size: '30 ml',
     description: [
@@ -1044,9 +1044,9 @@ const seeds: Seed[] = [
     name: 'Peptide Lift Firming Serum',
     subtitle: 'A peptide serum for supple, bouncy-looking skin',
     category: 'serums',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 8400,
-    sku: 'ELR-SR-505',
+    sku: 'GLV-SR-505',
     inventory: 26,
     size: '30 ml',
     description: [
@@ -1071,7 +1071,7 @@ const seeds: Seed[] = [
     category: 'serums',
     brandSlug: 'verdant-study',
     price: 6800,
-    sku: 'ELR-SR-506',
+    sku: 'GLV-SR-506',
     inventory: 33,
     size: '30 ml',
     description: [
@@ -1095,7 +1095,7 @@ const seeds: Seed[] = [
     category: 'serums',
     brandSlug: 'ruh-botanica',
     price: 7200,
-    sku: 'ELR-SR-507',
+    sku: 'GLV-SR-507',
     inventory: 67,
     size: '30 ml',
     description: [
@@ -1121,7 +1121,7 @@ const seeds: Seed[] = [
     category: 'serums',
     brandSlug: 'verdant-study',
     price: 7600,
-    sku: 'ELR-SR-508',
+    sku: 'GLV-SR-508',
     inventory: 39,
     size: '30 ml',
     description: [
@@ -1144,9 +1144,9 @@ const seeds: Seed[] = [
     name: 'Ceramide Barrier Ampoule',
     subtitle: 'A concentrated ceramide ampoule for compromised skin',
     category: 'serums',
-    brandSlug: 'elora-atelier',
+    brandSlug: 'glowvia-atelier',
     price: 7400,
-    sku: 'ELR-SR-509',
+    sku: 'GLV-SR-509',
     inventory: 24,
     size: '7 × 1.5 ml',
     description: [
@@ -1226,10 +1226,10 @@ function buildProduct(seed: Seed, index: number, all: Seed[]): Product {
     newArrival: Boolean(seed.newArrival),
     status: 'published',
     seo: {
-      title: seed.seoTitle ?? `${seed.name} | Élora Skin`,
+      title: seed.seoTitle ?? `${seed.name} | Glowvia Skin`,
       description:
         seed.seoDescription ??
-        `${seed.subtitle}. ${seed.size}, ${categoryCode[seed.category]}-series. Shop Élora Skin — proposed catalogue content for demonstration.`,
+        `${seed.subtitle}. ${seed.size}, ${categoryCode[seed.category]}-series. Shop Glowvia Skin — proposed catalogue content for demonstration.`,
     },
     relatedProducts: related,
     notes: seed.notes,

@@ -14,15 +14,15 @@ export const developer = {
 } as const;
 
 export const templateConfig = {
-  name: 'Élora Skin eCommerce Template',
-  repoName: 'elora-skin-ecommerce',
-  repoUrl: `https://github.com/${developer.githubUser}/elora-skin-ecommerce`,
-  liveUrl: `https://${developer.githubUser}.github.io/elora-skin-ecommerce`,
-  downloadUrl: `https://github.com/${developer.githubUser}/elora-skin-ecommerce/archive/refs/heads/main.zip`,
+  name: 'Glowvia Skin eCommerce Template',
+  repoName: 'glowvia-skincare-template',
+  repoUrl: `https://github.com/${developer.githubUser}/glowvia-skincare-template`,
+  liveUrl: 'https://glowvia.jawadiftikhar.com',
+  downloadUrl: `https://github.com/${developer.githubUser}/glowvia-skincare-template/archive/refs/heads/main.zip`,
   license: 'MIT',
   licenseUrl: 'https://opensource.org/licenses/MIT',
-  installCommands: `git clone https://github.com/${developer.githubUser}/elora-skin-ecommerce.git
-cd elora-skin-ecommerce
+  installCommands: `git clone https://github.com/${developer.githubUser}/glowvia-skincare-template.git
+cd glowvia-skincare-template
 npm install
 npm run dev`,
 } as const;

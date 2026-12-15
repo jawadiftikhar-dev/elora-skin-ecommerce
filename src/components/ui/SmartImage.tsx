@@ -54,7 +54,7 @@ export const SmartImage = ({
       {status === 'loading' && <span className="smart-image__skeleton" aria-hidden="true" />}
       {status === 'error' && (
         <div className="smart-image__fallback" role="img" aria-label={`${alt} — image could not be loaded`}>
-          <span className="smart-image__fallback-mark" aria-hidden="true">É</span>
+          <span className="smart-image__fallback-mark" aria-hidden="true">G</span>
           <ImageOff size={18} aria-hidden="true" />
           <p>Image unavailable</p>
           <button type="button" className="text-link" onClick={retry}>

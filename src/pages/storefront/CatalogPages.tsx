@@ -18,7 +18,7 @@ export const ShopPage = () => {
       products={products}
       banner={activeBanner(banners, 'new-arrivals-edit')}
       breadcrumbs={[{ label: 'Shop' }]}
-      meta={{ title: 'Shop All Skincare & Fragrance | Élora Skin', description: 'Explore 44 Élora Skin formulas across creams, face wash, masks, perfumes and serums. Filter by house, skin type and price.' }}
+      meta={{ title: 'Shop All Skincare & Fragrance | Glowvia Skin', description: 'Explore 44 Glowvia Skin formulas across creams, face wash, masks, perfumes and serums. Filter by house, skin type and price.' }}
       extraMeta="Every product page includes texture, use guidance and proposed ingredient content."
     />
   );
@@ -53,7 +53,7 @@ export const CategoryPage = () => {
       imageAlt={category.imageAlt}
       breadcrumbs={[{ label: 'Shop', to: '/shop' }, { label: category.name }]}
       hideCategoryFilter
-      meta={{ title: `${category.name} | Élora Skin`, description: category.description }}
+      meta={{ title: `${category.name} | Glowvia Skin`, description: category.description }}
       extraMeta={`${category.skinConcerns.join(' · ')} — demo catalogue content.`}
       emptyTitle={`No ${category.name.toLowerCase()} match those filters.`}
       emptyDescription="Clear a filter or browse the full category. All products are demonstration catalogue entries."

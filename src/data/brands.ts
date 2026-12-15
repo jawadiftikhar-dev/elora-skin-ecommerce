@@ -1,24 +1,24 @@
 import type { Brand } from '../types';
 
 /**
- * The six "houses" are Élora product lines, not third-party companies.
+ * The six "houses" are Glowvia product lines, not third-party companies.
  * They are fully fictional and editable in this demonstration.
  */
 export const brands: Brand[] = [
   {
-    slug: 'elora-atelier',
-    name: 'Élora Atelier',
+    slug: 'glowvia-atelier',
+    name: 'Glowvia Atelier',
     label: 'BARRIER ATELIER',
     number: 'House 01',
     tagline: 'Architecture for the skin you live in.',
     description:
       'The founding house. Creams and balms built around ceramides, cholesterol, peptides and plant lipids for skin that feels tight, reactive or easily overwhelmed.',
     story: [
-      'Élora Atelier began with a single question: why does comfort disappear from so many routines? The first answer was a ceramide cream, formulated slowly around the three lipids skin already makes — ceramides, cholesterol and fatty acids — with squalane and oat to soften the finish.',
+      'Glowvia Atelier began with a single question: why does comfort disappear from so many routines? The first answer was a ceramide cream, formulated slowly around the three lipids skin already makes — ceramides, cholesterol and fatty acids — with squalane and oat to soften the finish.',
       'The Atelier range is deliberately small. Each moisturiser has a distinct place: a barrier cream for recovery, a peptide night cream for long evenings, a gel cream for humid mornings, a balm for exposed days. Textures are tested across dry, combination and sensitive skin profiles, and fragrances are kept low or absent.',
       'This is the house we recommend starting with if your skin has forgotten how to feel calm. Begin with a gentle cleanser and one moisturiser; add actives only when the barrier is ready.',
     ],
-    image: '/images/brands/elora-atelier.webp',
+    image: '/images/brands/glowvia-atelier.webp',
     imageAlt: 'Sculptural stack of ivory ceramic cream jars on raw limestone',
     categories: ['creams', 'serums'],
     signatureIngredients: ['Ceramide NP', 'Squalane', 'Oat lipids', 'Panthenol', 'Peptides'],
@@ -87,7 +87,7 @@ export const brands: Brand[] = [
     number: 'House 04',
     tagline: 'Composed for the hours after sundown.',
     description:
-      'The fragrance wardrobe of Élora: ten compositions spanning white tea, fig, rose, oud, saffron and soft musk.',
+      'The fragrance wardrobe of Glowvia: ten compositions spanning white tea, fig, rose, oud, saffron and soft musk.',
     story: [
       'Nocturne began as a small collection of scent studies shared with friends — a fig leaf, a rose petal, a trace of oud on the wrist. It grew into a complete wardrobe built for the way fragrance is actually worn in Pakistan: in the heat, in air-conditioned rooms, at weddings, at work, alone.',
       'The compositions favour clarity over spectacle. Each opens with a recognisable top note, settles into a wearable heart, and leaves a quiet base on skin and fabric. Concentrations range from eau de cologne for daylight to extrait for evening, with enough structure to last without overwhelming a room.',

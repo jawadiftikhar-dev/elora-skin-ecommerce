@@ -1,5 +1,5 @@
 {
-  "name": "elora-skin-ecommerce",
+  "name": "glowvia-skincare-template",
   "private": false,
   "version": "1.0.0",
   "type": "module",
@@ -39,13 +39,13 @@
     "vite": "^8.4.0"
   },
   "description": "Free premium single-brand skincare eCommerce template built with React, TypeScript and vanilla CSS. Storefront, customer account and admin dashboard included.",
-  "homepage": "https://jawadiftikhar-dev.github.io/elora-skin-ecommerce/",
+  "homepage": "https://glowvia.jawadiftikhar.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jawadiftikhar-dev/elora-skin-ecommerce.git"
+    "url": "git+https://github.com/jawadiftikhar-dev/glowvia-skincare-template.git"
   },
   "bugs": {
-    "url": "https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/issues"
+    "url": "https://github.com/jawadiftikhar-dev/glowvia-skincare-template/issues"
   },
   "author": {
     "name": "Jawad Iftikhar",

@@ -1,19 +1,19 @@
-# Élora Skin — Free Premium eCommerce Website Template
+# Glowvia Skin — Free Premium eCommerce Website Template
 
 **React 19 · TypeScript · React Router DOM · Vanilla CSS · MIT License**
 
 A complete, premium, single-brand skincare eCommerce frontend — built as a real product, not a homepage mockup. Free to download, fork and customise.
 
-[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/glowvia-skincare-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/glowvia-skincare-template/actions/workflows/deploy.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-20302a.svg)](LICENSE)
 [![React](https://img.shields.io/badge/React-19-a6b49c.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-252725.svg)](https://www.typescriptlang.org/)
 
-**Live demo:** https://jawadiftikhar-dev.github.io/elora-skin-ecommerce/  
-**Template guide:** https://jawadiftikhar-dev.github.io/elora-skin-ecommerce/free-ecommerce-website-template/  
-**Download ZIP:** https://github.com/jawadiftikhar-dev/elora-skin-ecommerce/archive/refs/heads/main.zip
+**Live demo:** https://glowvia.jawadiftikhar.com/  
+**Template guide:** https://glowvia.jawadiftikhar.com/free-ecommerce-website-template/  
+**Download ZIP:** https://github.com/jawadiftikhar-dev/glowvia-skincare-template/archive/refs/heads/main.zip
 
-![Élora Skin storefront](public/images/template/storefront-home.webp)
+![Glowvia Skin storefront](public/images/template/storefront-home.webp)
 
 ## Hire the developer
 
@@ -86,8 +86,8 @@ No Tailwind, Bootstrap, Material UI, Chakra UI or utility-first framework is use
 ## Quick start
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/elora-skin-ecommerce.git
-cd elora-skin-ecommerce
+git clone https://github.com/jawadiftikhar-dev/glowvia-skincare-template.git
+cd glowvia-skincare-template
 npm install
 npm run dev
 ```
@@ -104,8 +104,8 @@ npm run sitemap    # regenerate public/sitemap.xml
 
 | Role | Email | Password |
 |---|---|---|
-| Customer | `customer@elora.example` | `demo1234` |
-| Admin | `admin@elora.example` | `demo1234` |
+| Customer | `customer@glowvia.example` | `demo1234` |
+| Admin | `admin@glowvia.example` | `demo1234` |
 
 Use the one-click buttons on `/login`, or open `/admin` to be redirected to the demo sign-in. Passwords are never stored; only a demonstration session flag is kept in localStorage.
 
@@ -154,12 +154,14 @@ Read [docs/IMAGE-GENERATION.md](docs/IMAGE-GENERATION.md) for the full model, pr
 The repo includes `.github/workflows/deploy.yml`. On every push to `main`:
 
 1. Dependencies are installed with `npm ci`.
-2. The project is built with the repository base path.
+2. The project is built with `VITE_BASE_PATH=/` and `VITE_SITE_URL=https://glowvia.jawadiftikhar.com`, then the sitemap routes are pre-rendered as static HTML shells.
 3. The `dist` folder is uploaded and deployed to GitHub Pages.
 
 The app uses BrowserRouter with a SPA `404.html` fallback for deep links. Enable **Settings → Pages → Source: GitHub Actions** if it is not enabled automatically.
 
-For a custom domain, update `VITE_SITE_URL`, `vite.config.ts` base if needed, canonical URLs and the sitemap generation script.
+The production site is served from the custom domain `https://glowvia.jawadiftikhar.com/` (root base path). `public/CNAME` contains `glowvia.jawadiftikhar.com`, the DNS record is `glowvia` CNAME → `jawadiftikhar-dev.github.io`, and `public/404.html` keeps zero path segments so deep links resolve at the domain root.
+
+For a fork on a different host or project subpath, update `VITE_BASE_PATH`, `VITE_SITE_URL`, `SITE_URL` fallback in `src/config/site.ts`, `scripts/generate-sitemap.mjs`, `public/CNAME`, `public/robots.txt` and `public/404.html`.
 
 ## Demo boundaries
 

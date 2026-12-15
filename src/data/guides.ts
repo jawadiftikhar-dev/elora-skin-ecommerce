@@ -1,7 +1,7 @@
 import type { SkincareGuide } from '../types';
 
 const demoSeo = (title: string, description: string) => ({
-  title: `${title} | Élora Skin Studies`,
+  title: `${title} | Glowvia Skin Studies`,
   description,
 });
 
@@ -95,7 +95,7 @@ export const guides: SkincareGuide[] = [
     ],
     relatedProductSlugs: ['vitamin-c-radiance-serum', 'daybright-vitamin-c-cream', 'gentle-amino-acid-cleansing-gel'],
     relatedGuideSlugs: ['sunscreen-application-basics', 'evening-skincare-routine', 'how-to-layer-skincare'],
-    seo: demoSeo('Building a Morning Skincare Routine', 'A clear, climate-aware morning routine with cleanser, treatment, moisturiser and sunscreen. Practical guidance from Élora Skin Studies.'),
+    seo: demoSeo('Building a Morning Skincare Routine', 'A clear, climate-aware morning routine with cleanser, treatment, moisturiser and sunscreen. Practical guidance from Glowvia Skin Studies.'),
   },
   {
     slug: 'evening-skincare-routine',
@@ -310,7 +310,7 @@ export const guides: SkincareGuide[] = [
       {
         heading: 'A note on claims',
         paragraphs: [
-          'SPF numbers are measured under controlled conditions and do not reflect how much you apply in real life. Choose a broad-spectrum sunscreen you enjoy wearing, then wear it consistently. Élora does not currently sell sunscreen in this demonstration catalogue; this guide is educational only.',
+          'SPF numbers are measured under controlled conditions and do not reflect how much you apply in real life. Choose a broad-spectrum sunscreen you enjoy wearing, then wear it consistently. Glowvia does not currently sell sunscreen in this demonstration catalogue; this guide is educational only.',
         ],
       },
     ],

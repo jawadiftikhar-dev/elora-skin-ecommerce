@@ -12,7 +12,7 @@ import { ConfirmDialog } from '../../components/ui/Overlay';
 import type { AdminSettings } from '../../types';
 
 export const AdminSettingsPage = () => {
-  usePageMeta({ title: 'Settings | Élora Admin', description: 'Demonstration store settings.', noIndex: true, path: '/admin/settings' });
+  usePageMeta({ title: 'Settings | Glowvia Admin', description: 'Demonstration store settings.', noIndex: true, path: '/admin/settings' });
   const settings = useCatalogStore((state) => state.settings);
   const updateSettings = useCatalogStore((state) => state.updateSettings);
   const resetCatalog = useCatalogStore((state) => state.resetCatalog);
@@ -44,7 +44,7 @@ export const AdminSettingsPage = () => {
   };
 
   const resetAll = () => {
-    ['elora-shop-v1', 'elora-account-v2', 'elora-catalog-v3', 'elora-recent-searches', 'elora-announcement-closed'].forEach((key) => {
+    ['glowvia-shop-v1', 'glowvia-account-v2', 'glowvia-catalog-v3', 'glowvia-recent-searches', 'glowvia-announcement-closed'].forEach((key) => {
       try { window.localStorage.removeItem(key); } catch { /* ignore */ }
     });
     window.location.href = '/admin';
@@ -65,11 +65,11 @@ export const AdminSettingsPage = () => {
           <AdminCard title="Business details" subtitle="Support contact and display values">
             <div className="admin-form-grid">
               <div className="admin-form-row">
-                <FormField label="Store name" htmlFor="settings-store" required><input id="settings-store" value={form.storeName} onChange={(event) => set('storeName', event.target.value)}  placeholder="?LORA SKIN"/></FormField>
+                <FormField label="Store name" htmlFor="settings-store" required><input id="settings-store" value={form.storeName} onChange={(event) => set('storeName', event.target.value)}  placeholder="GLOWVIA SKIN"/></FormField>
                 <FormField label="Currency" htmlFor="settings-currency" hint="Configured in brand.ts for display"><input id="settings-currency" value={form.currency} readOnly  placeholder="PKR"/></FormField>
               </div>
               <div className="admin-form-row">
-                <FormField label="Support email" htmlFor="settings-email" required><input id="settings-email" type="email" value={form.supportEmail} onChange={(event) => set('supportEmail', event.target.value)}  placeholder="care@elora.example"/></FormField>
+                <FormField label="Support email" htmlFor="settings-email" required><input id="settings-email" type="email" value={form.supportEmail} onChange={(event) => set('supportEmail', event.target.value)}  placeholder="care@glowvia.example"/></FormField>
                 <FormField label="Support phone" htmlFor="settings-phone" required><input id="settings-phone" value={form.supportPhone} onChange={(event) => set('supportPhone', event.target.value)}  placeholder="+92 300 000 0000"/></FormField>
                 <FormField label="Timezone" htmlFor="settings-timezone"><input id="settings-timezone" value={form.timezone} readOnly  placeholder="Asia/Karachi"/></FormField>
               </div>

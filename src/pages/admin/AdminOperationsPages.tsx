@@ -16,7 +16,7 @@ import type { Customer } from '../../types';
 
 /* ------------------------------------------------------------------ customers */
 export const AdminCustomersPage = () => {
-  usePageMeta({ title: 'Customers | Élora Admin', description: 'Manage demonstration customer records.', noIndex: true, path: '/admin/customers' });
+  usePageMeta({ title: 'Customers | Glowvia Admin', description: 'Manage demonstration customer records.', noIndex: true, path: '/admin/customers' });
   const customers = useAccountStore((state) => state.customers);
   const orders = useAccountStore((state) => state.orders);
   const addresses = useAccountStore((state) => state.addresses);
@@ -147,7 +147,7 @@ export const AdminCustomersPage = () => {
 
 /* ------------------------------------------------------------------ inventory */
 export const AdminInventoryPage = () => {
-  usePageMeta({ title: 'Inventory | Élora Admin', description: 'Manage demonstration stock levels.', noIndex: true, path: '/admin/inventory' });
+  usePageMeta({ title: 'Inventory | Glowvia Admin', description: 'Manage demonstration stock levels.', noIndex: true, path: '/admin/inventory' });
   const products = useCatalogStore((state) => state.products);
   const updateStock = useCatalogStore((state) => state.updateStock);
   const addToast = useUIStore((state) => state.addToast);
@@ -239,7 +239,7 @@ export const AdminInventoryPage = () => {
 
 /* -------------------------------------------------------------------- reviews */
 export const AdminReviewsPage = () => {
-  usePageMeta({ title: 'Reviews | Élora Admin', description: 'Moderate demonstration reviews.', noIndex: true, path: '/admin/reviews' });
+  usePageMeta({ title: 'Reviews | Glowvia Admin', description: 'Moderate demonstration reviews.', noIndex: true, path: '/admin/reviews' });
   const reviews = useAccountStore((state) => state.reviews);
   const updateReviewStatus = useAccountStore((state) => state.updateReviewStatus);
   const deleteReview = useAccountStore((state) => state.deleteReview);

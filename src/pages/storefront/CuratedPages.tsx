@@ -12,12 +12,12 @@ export const NewArrivalsPage = () => {
     <ListingPage
       title="New Arrivals"
       eyebrow="The New Edit · Recently added"
-      description="The most recent additions to the Élora shelf, across every house. A fermented rice serum, a blue tansy cooling mask, a saffron extrait and more."
+      description="The most recent additions to the Glowvia shelf, across every house. A fermented rice serum, a blue tansy cooling mask, a saffron extrait and more."
       products={sorted}
       banner={activeBanner(banners, 'new-arrivals-edit')}
       breadcrumbs={[{ label: 'New arrivals' }]}
       defaultSort="newest"
-      meta={{ title: 'New Skincare & Fragrance Arrivals | Élora Skin', description: 'Shop the newest Élora Skin formulas — including fermented rice serum, blue tansy gel mask, saffron extrait and a new peptide night cream.' }}
+      meta={{ title: 'New Skincare & Fragrance Arrivals | Glowvia Skin', description: 'Shop the newest Glowvia Skin formulas — including fermented rice serum, blue tansy gel mask, saffron extrait and a new peptide night cream.' }}
     />
   );
 };
@@ -33,7 +33,7 @@ export const BestSellersPage = () => {
       products={products}
       breadcrumbs={[{ label: 'Bestsellers' }]}
       defaultSort="popularity"
-      meta={{ title: 'Best Selling Skincare & Fragrance | Élora Skin', description: 'Explore Élora’s most-loved formulas, from the Barrier Restore cream and amino-acid cleanser to Velvet Bloom and Midnight Oud.' }}
+      meta={{ title: 'Best Selling Skincare & Fragrance | Glowvia Skin', description: 'Explore Glowvia’s most-loved formulas, from the Barrier Restore cream and amino-acid cleanser to Velvet Bloom and Midnight Oud.' }}
     />
   );
 };
@@ -50,7 +50,7 @@ export const TrendingPage = () => {
       products={trending}
       breadcrumbs={[{ label: 'Trending' }]}
       defaultSort="popularity"
-      meta={{ title: 'Trending Skincare & Fragrance | Élora Skin', description: 'The most-selected Élora formulas in the demonstration store right now, from barrier creams to the Nocturne fragrance wardrobe.' }}
+      meta={{ title: 'Trending Skincare & Fragrance | Glowvia Skin', description: 'The most-selected Glowvia formulas in the demonstration store right now, from barrier creams to the Nocturne fragrance wardrobe.' }}
     />
   );
 };
@@ -68,7 +68,7 @@ export const SalePage = () => {
       banner={activeBanner(banners, 'gifting-edit')}
       breadcrumbs={[{ label: 'Sale & offers' }]}
       presetFilters={{ onSaleOnly: true }}
-      meta={{ title: 'Sale & Offers | Élora Skin', description: 'A small edit of Élora Skin formulas with temporary price adjustments. No countdowns or invented urgency.' }}
+      meta={{ title: 'Sale & Offers | Glowvia Skin', description: 'A small edit of Glowvia Skin formulas with temporary price adjustments. No countdowns or invented urgency.' }}
     />
   );
 };

@@ -108,7 +108,7 @@ export const TemplatePage = () => {
     title: 'Free eCommerce Website Template — React + TypeScript Download',
     description:
       'Download a free premium eCommerce website template built with React, TypeScript and vanilla CSS. 44 products, customer dashboard, admin dashboard, search, cart, checkout, dark mode and GitHub Pages deployment.',
-    image: '/og-ecommerce-template.jpg',
+    image: '/og-glowvia-skincare-template.jpg',
     path: '/free-ecommerce-website-template',
     keywords:
       'free ecommerce website, free ecommerce website template, download ecommerce website, react ecommerce template, typescript ecommerce, skincare ecommerce website, free admin dashboard template, github pages ecommerce, open source ecommerce frontend',
@@ -183,7 +183,7 @@ export const TemplatePage = () => {
           </div>
           <div className="template-hero__visual">
             <div className="template-hero__shot template-hero__shot--main">
-              <SmartImage src="/images/template/storefront-home.webp" alt="Screenshot of the Élora Skin premium eCommerce storefront homepage" aspect="16 / 10" priority />
+              <SmartImage src="/images/template/storefront-home.webp" alt="Screenshot of the Glowvia Skin premium eCommerce storefront homepage" aspect="16 / 10" priority />
               <span>Storefront</span>
             </div>
             <div className="template-hero__shot template-hero__shot--float">
@@ -263,8 +263,8 @@ export const TemplatePage = () => {
           <aside className="template-side">
             <div className="template-side__card">
               <p className="eyebrow">Demo accounts</p>
-              <div><span>Customer</span><code>customer@elora.example</code><span>Password</span><code>demo1234</code></div>
-              <div><span>Admin</span><code>admin@elora.example</code><span>Password</span><code>demo1234</code></div>
+              <div><span>Customer</span><code>customer@glowvia.example</code><span>Password</span><code>demo1234</code></div>
+              <div><span>Admin</span><code>admin@glowvia.example</code><span>Password</span><code>demo1234</code></div>
               <p>Demo sessions are frontend-only. No password or card data is stored.</p>
             </div>
             <div className="template-side__card">
@@ -303,7 +303,7 @@ export const TemplatePage = () => {
             <p className="eyebrow">MIT license</p>
             <h3>Use it, change it, ship it.</h3>
             <p>
-              The source is free for personal and commercial projects. The Élora name, skincare content, reviews and business details are demonstration placeholders and should be replaced with your own approved content.
+              The source is free for personal and commercial projects. The Glowvia name, skincare content, reviews and business details are demonstration placeholders and should be replaced with your own approved content.
             </p>
             <a href={templateConfig.licenseUrl} target="_blank" rel="noreferrer" className="text-link">Read the MIT license <ExternalLink size={13} /></a>
           </div>
@@ -348,7 +348,7 @@ export const TemplatePage = () => {
             </div>
           </div>
           <div className="template-hire__stamp">
-            <span className="template-hire__mark">É</span>
+            <span className="template-hire__mark">G</span>
             <p>Designed and developed by</p>
             <a href={developer.portfolio} target="_blank" rel="noreferrer">{developer.name} <ArrowUpRight size={13} /></a>
             <span>Premium websites · full-stack integrations · product design</span>

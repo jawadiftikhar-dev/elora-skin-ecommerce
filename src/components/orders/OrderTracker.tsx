@@ -34,7 +34,7 @@ export const OrderTracker = () => {
   };
 
   const useDemoOrder = () => {
-    const demo = orders.find((entry) => entry.reference === 'ELR-261209-4821') ?? orders[0];
+    const demo = orders.find((entry) => entry.reference === 'GLV-261209-4821') ?? orders[0];
     if (!demo) return;
     setReference(demo.reference);
     setEmail(demo.customerEmail);
@@ -50,11 +50,11 @@ export const OrderTracker = () => {
       <div className="tracking-form">
         <form onSubmit={submit} noValidate>
           <div className="form-grid">
-            <FormField label="Order reference" htmlFor="track-ref" hint="Format: ELR-YYMMDD-XXXX" required>
-              <input id="track-ref" value={reference} onChange={(event) => setReference(event.target.value)} placeholder="ELR-261209-4821" autoComplete="off" />
+            <FormField label="Order reference" htmlFor="track-ref" hint="Format: GLV-YYMMDD-XXXX" required>
+              <input id="track-ref" value={reference} onChange={(event) => setReference(event.target.value)} placeholder="GLV-261209-4821" autoComplete="off" />
             </FormField>
             <FormField label="Email used on the order" htmlFor="track-email" required>
-              <input id="track-email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email"  placeholder="customer@elora.example"/>
+              <input id="track-email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email"  placeholder="customer@glowvia.example"/>
             </FormField>
             {error && <p className="field__error" role="alert">{error}</p>}
             <button type="submit" className="btn btn--solid">Track demonstration order <ArrowRight size={15} /></button>

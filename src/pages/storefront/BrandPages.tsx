@@ -9,9 +9,9 @@ import { Badge } from '../../components/ui/ProductBits';
 
 export const BrandsPage = () => {
   usePageMeta({
-    title: 'The Six Houses | Élora Skin',
-    description: 'Explore the six internal Élora Skin houses: Atelier, Verdant Study, Serein Rituals, Nocturne Maison, Ruh Botanica and Méridien.',
-    image: '/images/brands/elora-atelier.webp',
+    title: 'The Six Houses | Glowvia Skin',
+    description: 'Explore the six internal Glowvia Skin houses: Atelier, Verdant Study, Serein Rituals, Nocturne Maison, Ruh Botanica and Méridien.',
+    image: '/images/brands/glowvia-atelier.webp',
     path: '/brands',
   });
   const brands = useCatalogStore((state) => state.brands);
@@ -28,7 +28,7 @@ export const BrandsPage = () => {
               <p className="eyebrow">One brand · six internal houses</p>
               <h1>The Six <em>Houses.</em></h1>
               <p className="page-hero__description">
-                Élora is a single-brand house, not a marketplace. These six lines are our own formulation studies, each with a distinct point of view. They share a bench, a standard and a shelf.
+                Glowvia is a single-brand house, not a marketplace. These six lines are our own formulation studies, each with a distinct point of view. They share a bench, a standard and a shelf.
               </p>
             </div>
             <div className="page-hero__aside">
@@ -85,7 +85,7 @@ export const BrandsPage = () => {
             eyebrow="A note on structure"
             title={<>Curated, not <em>crowded.</em></>}
             description="These houses are fictional product lines created for this demonstration. They are not third-party brand affiliations. Every name, story and formula description requires business approval before launch."
-            action={{ label: 'Read about Élora', to: '/about' }}
+            action={{ label: 'Read about Glowvia', to: '/about' }}
           />
         </div>
       </section>
@@ -99,7 +99,7 @@ export const BrandDetailPage = () => {
   const products = useCatalogStore((state) => state.products);
   const categories = useCatalogStore((state) => state.categories);
   usePageMeta({
-    title: brand ? `${brand.name} | Élora Skin` : 'House not found | Élora Skin',
+    title: brand ? `${brand.name} | Glowvia Skin` : 'House not found | Glowvia Skin',
     description: brand?.description ?? 'This house could not be found.',
     image: brand?.image,
     path: `/brands/${slug}`,

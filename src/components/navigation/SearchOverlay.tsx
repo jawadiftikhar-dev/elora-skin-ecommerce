@@ -20,7 +20,7 @@ export const SearchOverlay = () => {
   const [query, setQuery] = useState('');
   const [recent, setRecent] = useState<string[]>(() => {
     try {
-      return JSON.parse(window.localStorage.getItem('elora-recent-searches') ?? '[]') as string[];
+      return JSON.parse(window.localStorage.getItem('glowvia-recent-searches') ?? '[]') as string[];
     } catch {
       return [];
     }
@@ -62,7 +62,7 @@ export const SearchOverlay = () => {
     const next = [term, ...recent.filter((entry) => entry !== term)].slice(0, MAX_RECENT);
     setRecent(next);
     try {
-      window.localStorage.setItem('elora-recent-searches', JSON.stringify(next));
+      window.localStorage.setItem('glowvia-recent-searches', JSON.stringify(next));
     } catch {
       /* ignore */
     }
@@ -86,7 +86,7 @@ export const SearchOverlay = () => {
           className="search-overlay"
           role="dialog"
           aria-modal="true"
-          aria-label="Search Élora Skin"
+          aria-label="Search Glowvia Skin"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}

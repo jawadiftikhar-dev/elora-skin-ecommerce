@@ -96,7 +96,7 @@ export const useShopStore = create<ShopState>()(
       setShippingMethod: (method) => set({ lastShippingMethod: method }),
     }),
     {
-      name: 'elora-shop-v1',
+      name: 'glowvia-shop-v1',
       partialize: (state) => ({
         cart: state.cart,
         wishlist: state.wishlist,

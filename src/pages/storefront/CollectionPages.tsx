@@ -8,8 +8,8 @@ import { ProductGrid } from '../../components/products/ProductCard';
 
 export const CollectionsPage = () => {
   usePageMeta({
-    title: 'Collections | Élora Skin',
-    description: 'Curated Élora Skin collections for barrier care, humid weather, brightening, fragrance and gifting.',
+    title: 'Collections | Glowvia Skin',
+    description: 'Curated Glowvia Skin collections for barrier care, humid weather, brightening, fragrance and gifting.',
     image: '/images/campaign/barrier-ritual.webp',
     path: '/collections',
   });
@@ -85,7 +85,7 @@ export const CollectionDetailPage = () => {
   const brands = useCatalogStore((state) => state.brands);
   const collection = collections.find((entry) => entry.slug === slug);
   usePageMeta({
-    title: collection ? `${collection.name} | Élora Skin` : 'Collection not found | Élora Skin',
+    title: collection ? `${collection.name} | Glowvia Skin` : 'Collection not found | Glowvia Skin',
     description: collection?.description ?? 'This collection could not be found.',
     image: collection?.image,
     path: `/collections/${slug}`,

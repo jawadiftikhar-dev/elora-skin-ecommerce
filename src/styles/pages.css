@@ -22,7 +22,7 @@
 }
 
 .hero__copy::after {
-  content: 'É / 01';
+  content: 'G / 01';
   position: absolute;
   bottom: 1.5rem;
   right: 1.8rem;

@@ -436,7 +436,7 @@ export const useAccountStore = create<AccountState>()(
       }),
     }),
     {
-      name: 'elora-account-v2',
+      name: 'glowvia-account-v2',
       partialize: (state) => ({
         session: state.session,
         customers: state.customers,

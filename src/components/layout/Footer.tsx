@@ -82,7 +82,7 @@ export const Footer = () => {
       </div>
 
       <div className="site-footer__bottom container">
-        <p>© {new Date().getFullYear()} Élora Skin. Demonstration storefront. Not a live shop.</p>
+        <p>© {new Date().getFullYear()} Glowvia Skin. Demonstration storefront. Not a live shop.</p>
         <div className="site-footer__legal">
           <Link to="/privacy-policy">Privacy</Link>
           <Link to="/terms">Terms</Link>

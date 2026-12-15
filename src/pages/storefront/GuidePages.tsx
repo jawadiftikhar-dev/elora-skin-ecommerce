@@ -13,7 +13,7 @@ const PAGE_SIZE = 9;
 
 export const GuidesPage = () => {
   usePageMeta({
-    title: 'Skin Studies | Élora Skin',
+    title: 'Skin Studies | Glowvia Skin',
     description: 'Twenty-one practical skincare guides on skin types, routines, layering, active ingredients, barrier care and seasonal climate.',
     image: '/images/campaign/skin-guides.webp',
     path: '/skincare-guides',
@@ -34,7 +34,7 @@ export const GuidesPage = () => {
           <Breadcrumbs items={[{ label: 'Skin Studies' }]} />
           <div className="page-hero__grid">
             <div>
-              <p className="eyebrow">Élora Skin Studies · Education, not diagnosis</p>
+              <p className="eyebrow">Glowvia Skin Studies · Education, not diagnosis</p>
               <h1>Better skin begins with <em>better questions.</em></h1>
               <p className="page-hero__description">
                 Twenty-one practical guides on understanding skin, building a routine, layering ingredients and adjusting for Pakistan's climate. No promises of transformation, no medical claims.
@@ -107,7 +107,7 @@ export const GuideDetailPage = () => {
   const guide = guides.find((entry) => entry.slug === slug);
 
   usePageMeta({
-    title: guide ? guide.seo.title : 'Guide not found | Élora Skin',
+    title: guide ? guide.seo.title : 'Guide not found | Glowvia Skin',
     description: guide?.seo.description ?? 'This skin study could not be found.',
     image: guide?.image,
     type: 'article',
@@ -123,8 +123,8 @@ export const GuideDetailPage = () => {
           description: guide.seo.description,
           image: `${SITE_URL}${guide.image}`,
           datePublished: guide.publishedAt,
-          author: { '@type': 'Organization', name: 'Élora Skin Studio' },
-          publisher: { '@type': 'Organization', name: 'Élora Skin' },
+          author: { '@type': 'Organization', name: 'Glowvia Skin Studio' },
+          publisher: { '@type': 'Organization', name: 'Glowvia Skin' },
           mainEntityOfPage: `${SITE_URL}/skincare-guides/${guide.slug}`,
         }
       : null,
@@ -161,7 +161,7 @@ export const GuideDetailPage = () => {
             <div className="guide-detail__meta">
               <span>{new Date(guide.publishedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
               <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}><Clock size={12} /> {guide.readTime} min read</span>
-              <span>Élora Skin Studio</span>
+              <span>Glowvia Skin Studio</span>
             </div>
           </div>
           <div className="guide-detail__image">

@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
-const base = 'https://jawadiftikhar-dev.github.io/elora-skin-ecommerce';
+const base = 'https://glowvia.jawadiftikhar.com';
 
 const read = (path) => readFile(resolve(root, path), 'utf8');
 const [productsSrc, guidesSrc, categoriesSrc, brandsSrc, collectionsSrc] = await Promise.all([

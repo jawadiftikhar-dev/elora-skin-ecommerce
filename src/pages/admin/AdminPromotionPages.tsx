@@ -32,7 +32,7 @@ const emptyCoupon: CouponForm = {
 };
 
 export const AdminCouponsPage = () => {
-  usePageMeta({ title: 'Coupons | Élora Admin', description: 'Manage demonstration coupon codes.', noIndex: true, path: '/admin/coupons' });
+  usePageMeta({ title: 'Coupons | Glowvia Admin', description: 'Manage demonstration coupon codes.', noIndex: true, path: '/admin/coupons' });
   const coupons = useCatalogStore((state) => state.coupons);
   const createCoupon = useCatalogStore((state) => state.createCoupon);
   const updateCoupon = useCatalogStore((state) => state.updateCoupon);
@@ -109,7 +109,7 @@ export const AdminCouponsPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit coupon' : 'Create coupon'} eyebrow="Demonstration discount" size="md">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Code" htmlFor="coupon-code" required><input id="coupon-code" value={form.code} onChange={(event) => setForm({ ...form, code: event.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, '') })}  placeholder="ELORA10"/></FormField>
+            <FormField label="Code" htmlFor="coupon-code" required><input id="coupon-code" value={form.code} onChange={(event) => setForm({ ...form, code: event.target.value.toUpperCase().replace(/[^A-Z0-9-]/g, '') })}  placeholder="GLOWVIA10"/></FormField>
             <FormField label="Type" htmlFor="coupon-type" required><select id="coupon-type" value={form.type} onChange={(event) => setForm({ ...form, type: event.target.value as Coupon['type'] })}><option value="percent">Percentage</option><option value="fixed">Fixed amount</option><option value="shipping">Free delivery</option></select></FormField>
           </div>
           <FormField label="Description" htmlFor="coupon-description" required><input id="coupon-description" value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })} placeholder="10% off your order" /></FormField>
@@ -145,7 +145,7 @@ type DiscountForm = {
 const emptyDiscount: DiscountForm = { name: '', type: 'category', target: 'creams', percentage: 10, active: true, startsAt: '2026-12-01', endsAt: '2026-12-31' };
 
 export const AdminDiscountsPage = () => {
-  usePageMeta({ title: 'Discounts | Élora Admin', description: 'Manage demonstration discount rules.', noIndex: true, path: '/admin/discounts' });
+  usePageMeta({ title: 'Discounts | Glowvia Admin', description: 'Manage demonstration discount rules.', noIndex: true, path: '/admin/discounts' });
   const discounts = useCatalogStore((state) => state.discounts);
   const categories = useCatalogStore((state) => state.categories);
   const brands = useCatalogStore((state) => state.brands);

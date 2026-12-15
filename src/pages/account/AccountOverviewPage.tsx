@@ -9,7 +9,7 @@ import { Badge } from '../../components/ui/ProductBits';
 import { EmptyState } from '../../components/ui/Editorial';
 
 export const AccountOverviewPage = () => {
-  usePageMeta({ title: 'My Account | Élora Skin', description: 'Your Élora Skin demonstration account overview.', noIndex: true, path: '/account' });
+  usePageMeta({ title: 'My Account | Glowvia Skin', description: 'Your Glowvia Skin demonstration account overview.', noIndex: true, path: '/account' });
   const session = useAccountStore((state) => state.session)!;
   const customers = useAccountStore((state) => state.customers);
   const orders = useAccountStore((state) => state.orders);

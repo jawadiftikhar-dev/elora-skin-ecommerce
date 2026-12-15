@@ -14,7 +14,7 @@ import type { ProductStatus } from '../../types';
 const PAGE_SIZE = 10;
 
 export const AdminProductsPage = () => {
-  usePageMeta({ title: 'Products | Élora Admin', description: 'Manage the Élora demonstration catalogue.', noIndex: true, path: '/admin/products' });
+  usePageMeta({ title: 'Products | Glowvia Admin', description: 'Manage the Glowvia demonstration catalogue.', noIndex: true, path: '/admin/products' });
   const products = useCatalogStore((state) => state.products);
   const categories = useCatalogStore((state) => state.categories);
   const brands = useCatalogStore((state) => state.brands);
@@ -210,7 +210,7 @@ export const AdminProductFormPage = () => {
   const updateProduct = useCatalogStore((state) => state.updateProduct);
   const addToast = useUIStore((state) => state.addToast);
   const product = products.find((entry) => entry.id === id);
-  usePageMeta({ title: isEdit ? 'Edit Product | Élora Admin' : 'Create Product | Élora Admin', description: 'Demonstration product editor.', noIndex: true, path: isEdit ? `/admin/products/${id}/edit` : '/admin/products/create' });
+  usePageMeta({ title: isEdit ? 'Edit Product | Glowvia Admin' : 'Create Product | Glowvia Admin', description: 'Demonstration product editor.', noIndex: true, path: isEdit ? `/admin/products/${id}/edit` : '/admin/products/create' });
 
   const existingImages = products.flatMap((entry) => entry.gallery.map((image) => image.src));
 
@@ -244,7 +244,7 @@ export const AdminProductFormPage = () => {
         name: '',
         subtitle: '',
         category: categories[0]?.slug ?? 'creams',
-        brandSlug: brands[0]?.slug ?? 'elora-atelier',
+        brandSlug: brands[0]?.slug ?? 'glowvia-atelier',
         price: 0,
         compareAtPrice: undefined,
         sku: '',
@@ -373,7 +373,7 @@ export const AdminProductFormPage = () => {
               </div>
               <div className="admin-form-row">
                 <FormField label="Size / volume" htmlFor="product-size" required error={errors.size?.message}><input id="product-size" {...register('size')} placeholder="50 ml" /></FormField>
-                <FormField label="SKU" htmlFor="product-sku" required error={errors.sku?.message}><input id="product-sku" {...register('sku')} placeholder="ELR-CR-101" /></FormField>
+                <FormField label="SKU" htmlFor="product-sku" required error={errors.sku?.message}><input id="product-sku" {...register('sku')} placeholder="GLV-CR-101" /></FormField>
                 <FormField label="Texture / form" htmlFor="product-texture" required error={errors.texture?.message}><input id="product-texture" {...register('texture')} placeholder="Rich cream, satin finish" /></FormField>
               </div>
               <div>
@@ -403,11 +403,11 @@ export const AdminProductFormPage = () => {
           <AdminCard title="Images" subtitle="Use generated asset paths or a valid URL">
             <div className="admin-form-grid">
               <FormField label="Primary packshot" htmlFor="product-image1" required error={errors.image1?.message}>
-                <input id="product-image1" list="generated-product-images" {...register('image1')}  placeholder="/images/products/serum-01.webp"/>
+                <input id="product-image1" list="generated-product-images" {...register('image1')}  placeholder="/images/products/barrier-restore-ceramide-cream-01.webp"/>
                 <datalist id="generated-product-images">{Array.from(new Set(existingImages)).map((src) => <option key={src} value={src} />)}</datalist>
               </FormField>
               <FormField label="Gallery detail image" htmlFor="product-image2" optional error={errors.image2?.message}>
-                <input id="product-image2" list="generated-product-images-2" {...register('image2')}  placeholder="/images/products/serum-02.webp"/>
+                <input id="product-image2" list="generated-product-images-2" {...register('image2')}  placeholder="/images/products/barrier-restore-ceramide-cream-02.webp"/>
                 <datalist id="generated-product-images-2">{Array.from(new Set(existingImages)).map((src) => <option key={src} value={src} />)}</datalist>
               </FormField>
               <p className="admin-note">In this demo, image paths are stored as strings. A production CMS should use object storage, image optimisation and explicit alt text fields.</p>
@@ -416,7 +416,7 @@ export const AdminProductFormPage = () => {
 
           <AdminCard title="Search metadata" subtitle="Unique page title and description">
             <div className="admin-form-grid">
-              <FormField label="SEO title" htmlFor="product-seo-title" required error={errors.seoTitle?.message} hint={`${watch('seoTitle')?.length ?? 0}/70`}><input id="product-seo-title" {...register('seoTitle')}  placeholder="Product Name | ?lora Skin"/></FormField>
+              <FormField label="SEO title" htmlFor="product-seo-title" required error={errors.seoTitle?.message} hint={`${watch('seoTitle')?.length ?? 0}/70`}><input id="product-seo-title" {...register('seoTitle')}  placeholder="Product Name | Glowvia Skin"/></FormField>
               <FormField label="Meta description" htmlFor="product-seo-description" required error={errors.seoDescription?.message} hint={`${watch('seoDescription')?.length ?? 0}/180`}><textarea id="product-seo-description" rows={3} {...register('seoDescription')} placeholder="A specific description of the product, its intended use and what makes it useful in a routine." /></FormField>
             </div>
           </AdminCard>

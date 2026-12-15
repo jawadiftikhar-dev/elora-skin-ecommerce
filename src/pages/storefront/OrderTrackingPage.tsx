@@ -6,7 +6,7 @@ import { Breadcrumbs } from '../../components/ui/Editorial';
 export const OrderTrackingPage = () => {
   const [params] = useSearchParams();
   const reference = params.get('ref') ?? '';
-  usePageMeta({ title: 'Track an Order | Élora Skin', description: 'Track a demonstration Élora Skin order using its reference and email. Tracking is simulated from demo order statuses.', path: '/order-tracking' });
+  usePageMeta({ title: 'Track an Order | Glowvia Skin', description: 'Track a demonstration Glowvia Skin order using its reference and email. Tracking is simulated from demo order statuses.', path: '/order-tracking' });
   return (
     <div className="tracking-page">
       <div className="container">

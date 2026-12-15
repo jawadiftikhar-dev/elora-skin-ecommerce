@@ -22,7 +22,7 @@ export const SearchPage = () => {
   return (
     <ListingPage
       key={query}
-      title={query ? `Search results` : 'Search Élora'}
+      title={query ? `Search results` : 'Search Glowvia'}
       eyebrow={query ? `Looking for “${query}”` : 'The catalogue, indexed'}
       description={
         query
@@ -35,7 +35,7 @@ export const SearchPage = () => {
       breadcrumbs={[{ label: 'Search' }]}
       emptyTitle="No formulas match that search yet."
       emptyDescription="Try a broader term such as “barrier”, “vitamin C”, “rose” or “oud”, or browse the full catalogue."
-      meta={{ title: query ? `Search: ${query} | Élora Skin` : 'Search | Élora Skin', description: 'Search Élora Skin products, categories and skincare guides.' }}
+      meta={{ title: query ? `Search: ${query} | Glowvia Skin` : 'Search | Glowvia Skin', description: 'Search Glowvia Skin products, categories and skincare guides.' }}
       headerExtra={
         <form className="search-page-form" onSubmit={submit} role="search">
           <label htmlFor="search-page-input" className="sr-only">Search the catalogue</label>

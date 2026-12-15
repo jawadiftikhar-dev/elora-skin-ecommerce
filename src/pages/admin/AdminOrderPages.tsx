@@ -15,7 +15,7 @@ const PAGE_SIZE = 10;
 const statuses: OrderStatus[] = ['pending', 'confirmed', 'processing', 'packed', 'shipped', 'delivered', 'cancelled', 'return-requested', 'returned'];
 
 export const AdminOrdersPage = () => {
-  usePageMeta({ title: 'Orders | Élora Admin', description: 'Manage demonstration orders.', noIndex: true, path: '/admin/orders' });
+  usePageMeta({ title: 'Orders | Glowvia Admin', description: 'Manage demonstration orders.', noIndex: true, path: '/admin/orders' });
   const orders = useAccountStore((state) => state.orders);
   const customers = useAccountStore((state) => state.customers);
   const [query, setQuery] = useState('');
@@ -108,7 +108,7 @@ export const AdminOrderDetailPage = () => {
   const [nextPayment, setNextPayment] = useState<PaymentStatus>(order?.paymentStatus ?? 'unpaid');
   const [cancelOpen, setCancelOpen] = useState(false);
 
-  usePageMeta({ title: order ? `${order.reference} | Élora Admin` : 'Order | Élora Admin', description: 'Demonstration order detail.', noIndex: true, path: `/admin/orders/${id}` });
+  usePageMeta({ title: order ? `${order.reference} | Glowvia Admin` : 'Order | Glowvia Admin', description: 'Demonstration order detail.', noIndex: true, path: `/admin/orders/${id}` });
 
   if (!order) {
     return (

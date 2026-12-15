@@ -27,14 +27,14 @@ import { Logo } from '../navigation/Logo';
 const announcements = [
   'Complimentary delivery across Pakistan on orders over Rs. 15,000',
   'The Monsoon Reset edit has arrived — barrier care for humid days',
-  'Use code ELORA10 for 10% off your first completed ritual',
+  'Use code GLOWVIA10 for 10% off your first completed ritual',
 ];
 
 export const AnnouncementBar = () => {
   const [index, setIndex] = useState(0);
   const [closed, setClosed] = useState(() => {
     try {
-      return window.localStorage.getItem('elora-announcement-closed') === 'true';
+      return window.localStorage.getItem('glowvia-announcement-closed') === 'true';
     } catch {
       return false;
     }
@@ -57,7 +57,7 @@ export const AnnouncementBar = () => {
   const close = () => {
     setClosed(true);
     try {
-      window.localStorage.setItem('elora-announcement-closed', 'true');
+      window.localStorage.setItem('glowvia-announcement-closed', 'true');
     } catch {
       /* storage may be unavailable */
     }

@@ -24,10 +24,10 @@ const socialTiles = [
 
 export const HomePage = () => {
   usePageMeta({
-    title: 'Élora Skin — Free eCommerce Website Template & Skincare Demo',
+    title: 'Glowvia Skin — Free eCommerce Website Template & Skincare Demo',
     description:
       'Explore a free premium eCommerce website template built with React and TypeScript. A complete skincare storefront with 44 products, customer and admin dashboards, cart, checkout and dark mode. Download the MIT-licensed source from GitHub.',
-    image: '/og-ecommerce-template.jpg',
+    image: '/og-glowvia-skincare-template.jpg',
     path: '/',
     keywords:
       'free ecommerce website, free ecommerce website template, react ecommerce template, typescript ecommerce, premium skincare storefront, free admin dashboard, download ecommerce frontend, github pages ecommerce',
@@ -102,7 +102,7 @@ export const HomePage = () => {
               transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             >
               <SmartImage src={hero.image} alt={hero.imageAlt} priority containerClassName="hero__image" />
-              <span className="hero__vertical">ÉLORA / SKIN STUDIES / ISLAMABAD</span>
+              <span className="hero__vertical">GLOWVIA / SKIN STUDIES / ISLAMABAD</span>
               <Link to="/product/barrier-restore-ceramide-cream" className="hero__product-tag">
                 <span className="hero__product-tag-label">Formula No. 01</span>
                 <strong>{featuredProduct?.name ?? 'Barrier Restore Ceramide Cream'}</strong>
@@ -252,7 +252,7 @@ export const HomePage = () => {
                   product ? (
                     <Link key={product.id} to={`/product/${product.slug}`}>
                       <SmartImage src={product.gallery[0].src} alt="" aspect="1 / 1" />
-                      <span>{product.name.replace('Élora ', '')}</span>
+                      <span>{product.name.replace('Glowvia ', '')}</span>
                       <em>{formatPrice(product.price)}</em>
                     </Link>
                   ) : null,
@@ -337,7 +337,7 @@ export const HomePage = () => {
                   </blockquote>
                   <figcaption>
                     <span>The studio · A note on reading</span>
-                    <Link to="/about" className="text-link">About Élora</Link>
+                    <Link to="/about" className="text-link">About Glowvia</Link>
                   </figcaption>
                 </figure>
               </div>
@@ -363,7 +363,7 @@ export const HomePage = () => {
                   <div className="studies__preview-meta">
                     <span>{activeGuide.topic}</span>
                     <span>{activeGuide.readTime} min read</span>
-                    <span>Élora Skin Studio</span>
+                    <span>Glowvia Skin Studio</span>
                   </div>
                   <h3>{activeGuide.title}</h3>
                   <p>{activeGuide.intro}</p>
@@ -484,7 +484,7 @@ export const HomePage = () => {
         <div className="container">
           <div className="social-strip__head">
             <div>
-              <p className="eyebrow">In the wild · @elora.example</p>
+              <p className="eyebrow">In the wild · @glowvia.example</p>
               <h2>Small rituals, <em>shared.</em></h2>
             </div>
             <a href="https://instagram.com/" target="_blank" rel="noreferrer" className="text-link">

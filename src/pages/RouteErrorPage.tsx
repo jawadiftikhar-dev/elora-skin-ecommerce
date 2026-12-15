@@ -6,7 +6,7 @@ export const RouteErrorPage = () => {
   const error = useRouteError();
   const status = isRouteErrorResponse(error) ? error.status : null;
   usePageMeta({
-    title: 'Something went wrong | Élora Skin',
+    title: 'Something went wrong | Glowvia Skin',
     description: 'An unexpected client-side error occurred in this demonstration storefront.',
     noIndex: true,
   });

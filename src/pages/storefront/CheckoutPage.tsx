@@ -39,7 +39,7 @@ const schema = z.object({
 type FormValues = z.infer<typeof schema>;
 
 export const CheckoutPage = () => {
-  usePageMeta({ title: 'Checkout | Élora Skin', description: 'A validated demonstration checkout for Élora Skin. No payment is processed and no delivery is scheduled.', path: '/checkout' });
+  usePageMeta({ title: 'Checkout | Glowvia Skin', description: 'A validated demonstration checkout for Glowvia Skin. No payment is processed and no delivery is scheduled.', path: '/checkout' });
   const navigate = useNavigate();
   const cart = useShopStore((state) => state.cart);
   const couponCode = useShopStore((state) => state.couponCode);

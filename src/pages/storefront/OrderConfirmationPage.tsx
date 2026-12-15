@@ -14,8 +14,8 @@ export const OrderConfirmationPage = () => {
   const order = orders.find((entry) => entry.reference.toLowerCase() === reference.toLowerCase());
 
   usePageMeta({
-    title: order ? `Order ${order.reference} confirmed | Élora Skin` : 'Order confirmation | Élora Skin',
-    description: 'A demonstration Élora Skin order confirmation. No payment has been collected and no delivery has been scheduled.',
+    title: order ? `Order ${order.reference} confirmed | Glowvia Skin` : 'Order confirmation | Glowvia Skin',
+    description: 'A demonstration Glowvia Skin order confirmation. No payment has been collected and no delivery has been scheduled.',
     noIndex: true,
     path: `/order-confirmation/${reference}`,
   });

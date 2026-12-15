@@ -46,7 +46,7 @@ export const ProductPage = () => {
   const [lightbox, setLightbox] = useState(false);
 
   usePageMeta({
-    title: product ? product.seo.title : 'Product not found | Élora Skin',
+    title: product ? product.seo.title : 'Product not found | Glowvia Skin',
     description: product?.seo.description ?? 'This product could not be found.',
     image: product?.gallery[0]?.src,
     type: 'product',
@@ -63,7 +63,7 @@ export const ProductPage = () => {
             image: product.gallery.map((image) => `${SITE_URL}${image.src}`),
             description: product.description.join(' '),
             sku: product.sku,
-            brand: { '@type': 'Brand', name: 'Élora Skin' },
+            brand: { '@type': 'Brand', name: 'Glowvia Skin' },
             category: categories.find((entry) => entry.slug === product.category)?.name,
             offers: {
               '@type': 'Offer',
@@ -186,7 +186,7 @@ export const ProductPage = () => {
 
         <div className="product-detail">
           <div className="product-detail__eyebrow">
-            <Link to={`/brands/${house?.slug ?? ''}`} className="eyebrow">{house?.name ?? 'Élora'} · {house?.number}</Link>
+            <Link to={`/brands/${house?.slug ?? ''}`} className="eyebrow">{house?.name ?? 'Glowvia'} · {house?.number}</Link>
             <button type="button" onClick={share} className="text-link" style={{ fontSize: '0.55rem' }}>
               <Copy size={12} /> Share
             </button>
@@ -412,7 +412,7 @@ export const ProductPage = () => {
         </section>
       )}
 
-      <Modal open={lightbox} onClose={() => setLightbox(false)} title={product.name} eyebrow={`${house?.name ?? 'Élora'} · Image detail`} size="xl">
+      <Modal open={lightbox} onClose={() => setLightbox(false)} title={product.name} eyebrow={`${house?.name ?? 'Glowvia'} · Image detail`} size="xl">
         <div style={{ display: 'grid', gap: '0.7rem' }}>
           <SmartImage src={product.gallery[imageIndex]?.src ?? product.gallery[0].src} alt={product.gallery[imageIndex]?.alt ?? product.name} aspect="4 / 5" className="lightbox-image" />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>

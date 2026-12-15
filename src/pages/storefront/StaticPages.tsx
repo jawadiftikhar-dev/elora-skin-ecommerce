@@ -17,8 +17,8 @@ import { isValidPakistaniPhone } from '../../utils/format';
 
 export const AboutPage = () => {
   usePageMeta({
-    title: 'About Élora Skin',
-    description: 'Élora Skin is a single-brand skincare house from Islamabad built around barrier health, botanical actives and quiet daily ritual. This is a demonstration storefront.',
+    title: 'About Glowvia Skin',
+    description: 'Glowvia Skin is a single-brand skincare house from Islamabad built around barrier health, botanical actives and quiet daily ritual. This is a demonstration storefront.',
     image: '/images/campaign/founders-note.webp',
     path: '/about',
   });
@@ -37,7 +37,7 @@ export const AboutPage = () => {
               <p className="eyebrow">The studio · Islamabad</p>
               <h1>Skincare for real <em>mornings.</em></h1>
               <p className="page-hero__description">
-                Élora is a single-brand skincare house built on a simple belief: skin behaves best when it is supported, not stripped. We formulate in small ranges for humidity, air-conditioning, commutes and the rest of an actual day.
+                Glowvia is a single-brand skincare house built on a simple belief: skin behaves best when it is supported, not stripped. We formulate in small ranges for humidity, air-conditioning, commutes and the rest of an actual day.
               </p>
             </div>
             <div className="page-hero__aside">
@@ -58,7 +58,7 @@ export const AboutPage = () => {
       <section className="section">
         <div className="container about-intro">
           <div className="about-intro__media">
-            <SmartImage src="/images/brands/elora-atelier.webp" alt="Ivory ceramic cream jars on limestone in soft light" aspect="4 / 5" />
+            <SmartImage src="/images/brands/glowvia-atelier.webp" alt="Ivory ceramic cream jars on limestone in soft light" aspect="4 / 5" />
             <span className="about-intro__stamp">The Atelier shelf · demo visual</span>
           </div>
           <div>
@@ -143,7 +143,7 @@ type ContactValues = z.infer<typeof contactSchema>;
 export const ContactPage = () => {
   const [params] = useSearchParams();
   const product = params.get('product');
-  usePageMeta({ title: 'Contact the Studio | Élora Skin', description: 'Contact the demonstration Élora Skin care team with a product question, order query or feedback.', path: '/contact' });
+  usePageMeta({ title: 'Contact the Studio | Glowvia Skin', description: 'Contact the demonstration Glowvia Skin care team with a product question, order query or feedback.', path: '/contact' });
   const addToast = useUIStore((state) => state.addToast);
   const [sent, setSent] = useState(false);
   const { register, handleSubmit, reset, formState: { errors, isSubmitting } } = useForm<ContactValues>({
@@ -224,7 +224,7 @@ export const ContactPage = () => {
                   </div>
                   <div className="field-row">
                     <FormField label="Mobile (optional)" htmlFor="contact-phone" error={errors.phone?.message}><input id="contact-phone" type="tel" autoComplete="tel" {...register('phone')}  placeholder="0300 1234567"/></FormField>
-                    <FormField label="Reference (optional)" htmlFor="contact-order" error={errors.order?.message}><input id="contact-order" placeholder="ELR-…" {...register('order')} /></FormField>
+                    <FormField label="Reference (optional)" htmlFor="contact-order" error={errors.order?.message}><input id="contact-order" placeholder="GLV-…" {...register('order')} /></FormField>
                   </div>
                   <FormField label="Subject" htmlFor="contact-subject" required error={errors.subject?.message}>
                     <select id="contact-subject" {...register('subject')}>
@@ -252,7 +252,7 @@ export const ContactPage = () => {
 };
 
 const faqs = [
-  ['Is Élora Skin a real shop?', 'No. This is a complete frontend demonstration of a single-brand skincare storefront. It is not taking real orders or payments. Products, reviews, orders and customers are seeded sample content.'],
+  ['Is Glowvia Skin a real shop?', 'No. This is a complete frontend demonstration of a single-brand skincare storefront. It is not taking real orders or payments. Products, reviews, orders and customers are seeded sample content.'],
   ['Which cities do you deliver to?', `The demo checkout currently supports ${CITIES.slice(0, 9).map((city) => city.name).join(', ')} and an “Other city” option. Production delivery coverage would depend on a courier integration.`],
   ['How much is delivery?', 'In this demo, standard delivery is Rs. 350 and express is Rs. 650. Orders over Rs. 15,000 receive complimentary standard delivery. These values are editable in Admin → Settings.'],
   ['Is cash on delivery available?', 'COD is enabled in the demo configuration and adds a Rs. 100 handling fee. No courier is booked and no cash is collected. COD must be explicitly enabled by the business before launch.'],
@@ -267,7 +267,7 @@ const faqs = [
 ];
 
 export const FAQPage = () => {
-  usePageMeta({ title: 'FAQs | Élora Skin', description: 'Answers about the Élora Skin demonstration, delivery, COD, ingredients, reviews, returns and demo data.', path: '/faqs' });
+  usePageMeta({ title: 'FAQs | Glowvia Skin', description: 'Answers about the Glowvia Skin demonstration, delivery, COD, ingredients, reviews, returns and demo data.', path: '/faqs' });
   const [open, setOpen] = useState(0);
   return (
     <div className="page-shell">
@@ -355,7 +355,7 @@ const policyCopy = {
       { heading: 'Product information', paragraphs: ['Products, formulations, sizes, SKUs, prices, benefits and ingredient lists are proposed catalogue content. They are not approved formulations, medical advice or a substitute for clinical care. Ingredient and suitability content requires formulation and regulatory review.'] },
       { heading: 'Pricing and availability', paragraphs: ['Prices shown in PKR are sample values. Inventory is local demonstration data. Prices, taxes, delivery and promotions would need to be verified by a production backend before any purchase.'] },
       { heading: 'Reviews and testimonials', paragraphs: ['All reviews, ratings and testimonials are clearly labelled sample content. They must not be represented as verified customer feedback.'] },
-      { heading: 'Intellectual property', paragraphs: ['The Élora name, copy, visual direction and generated imagery are original demonstration content. Replace the brand and obtain appropriate licenses before commercial use.'] },
+      { heading: 'Intellectual property', paragraphs: ['The Glowvia name, copy, visual direction and generated imagery are original demonstration content. Replace the brand and obtain appropriate licenses before commercial use.'] },
       { heading: 'Limitation', paragraphs: ['To the extent permitted by law, this demonstration is provided without warranties. A production agreement would need proper legal drafting.'] },
     ],
   },
@@ -365,7 +365,7 @@ export type PolicyKey = keyof typeof policyCopy;
 
 export const PolicyPage = ({ policy }: { policy: PolicyKey }) => {
   const copy = policyCopy[policy];
-  usePageMeta({ title: `${copy.title} | Élora Skin`, description: copy.description, path: `/${policy === 'returns' ? 'return-policy' : policy === 'privacy' ? 'privacy-policy' : policy === 'terms' ? 'terms' : 'shipping-policy'}` });
+  usePageMeta({ title: `${copy.title} | Glowvia Skin`, description: copy.description, path: `/${policy === 'returns' ? 'return-policy' : policy === 'privacy' ? 'privacy-policy' : policy === 'terms' ? 'terms' : 'shipping-policy'}` });
   const links: Array<{ key: PolicyKey; label: string; to: string }> = [
     { key: 'shipping', label: 'Shipping policy', to: '/shipping-policy' },
     { key: 'returns', label: 'Returns & refunds', to: '/return-policy' },
@@ -405,12 +405,12 @@ export const PolicyPage = ({ policy }: { policy: PolicyKey }) => {
 };
 
 export const NotFoundPage = () => {
-  usePageMeta({ title: 'Page not found | Élora Skin', description: 'The page you were looking for could not be found.', noIndex: true });
+  usePageMeta({ title: 'Page not found | Glowvia Skin', description: 'The page you were looking for could not be found.', noIndex: true });
   return (
     <div className="not-found">
       <div>
         <p className="eyebrow">404 · Not found</p>
-        <div className="not-found__mark" aria-hidden="true">É</div>
+        <div className="not-found__mark" aria-hidden="true">G</div>
         <h1>This page is not on the shelf.</h1>
         <p>The address may have changed, or the product or guide may have been edited in the demo admin. The catalogue is a good place to start again.</p>
         <div className="not-found__actions">

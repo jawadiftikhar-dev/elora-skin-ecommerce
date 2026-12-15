@@ -53,7 +53,7 @@ const statusColors: Record<string, string> = {
 };
 
 export const AdminDashboardPage = () => {
-  usePageMeta({ title: 'Admin Dashboard | Élora Studio', description: 'Demonstration admin dashboard for Élora Skin.', noIndex: true, path: '/admin' });
+  usePageMeta({ title: 'Admin Dashboard | Glowvia Studio', description: 'Demonstration admin dashboard for Glowvia Skin.', noIndex: true, path: '/admin' });
   const orders = useAccountStore((state) => state.orders);
   const customers = useAccountStore((state) => state.customers);
   const reviews = useAccountStore((state) => state.reviews);

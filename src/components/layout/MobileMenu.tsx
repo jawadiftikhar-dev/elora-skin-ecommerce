@@ -34,7 +34,7 @@ export const MobileMenu = () => {
           <Link to="/skincare-guides" onClick={close}><span>07</span> Skin Studies <ArrowRight size={16} /></Link>
           <Link to="/brands" onClick={close}><span>08</span> The Houses <ArrowRight size={16} /></Link>
           <Link to="/collections" onClick={close}><span>09</span> Collections <ArrowRight size={16} /></Link>
-          <Link to="/about" onClick={close}><span>10</span> About Élora <ArrowRight size={16} /></Link>
+          <Link to="/about" onClick={close}><span>10</span> About Glowvia <ArrowRight size={16} /></Link>
         </nav>
 
         <div className="mobile-menu__utilities">

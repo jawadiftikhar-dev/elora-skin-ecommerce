@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Redirecting… | Élora Skin eCommerce Template</title>
+    <title>Redirecting… | Glowvia Skin eCommerce Template</title>
     <meta name="robots" content="noindex" />
     <script>
-      // GitHub Pages project-site fallback. One path segment is the repository name.
-      // Unknown routes are redirected to /<repo>/?/<route> and restored by index.html.
+      // GitHub Pages SPA fallback for the custom domain root.
+      // Unknown routes are redirected to /?/<route> and restored by index.html.
       (function () {
-        var pathSegmentsToKeep = 1;
+        var pathSegmentsToKeep = 0;
         var location = window.location;
         location.replace(
           location.protocol +

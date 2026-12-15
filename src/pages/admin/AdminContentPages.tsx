@@ -44,7 +44,7 @@ const emptyBanner = {
 };
 
 export const AdminBannersPage = () => {
-  usePageMeta({ title: 'Banners | Élora Admin', description: 'Manage ten campaign visual concepts.', noIndex: true, path: '/admin/banners' });
+  usePageMeta({ title: 'Banners | Glowvia Admin', description: 'Manage ten campaign visual concepts.', noIndex: true, path: '/admin/banners' });
   const banners = useCatalogStore((state) => state.banners);
   const updateBanner = useCatalogStore((state) => state.updateBanner);
   const createBanner = useCatalogStore((state) => state.createBanner);
@@ -190,7 +190,7 @@ const emptyCollection = {
 };
 
 export const AdminCollectionsPage = () => {
-  usePageMeta({ title: 'Collections | Élora Admin', description: 'Manage editorial collections.', noIndex: true, path: '/admin/collections' });
+  usePageMeta({ title: 'Collections | Glowvia Admin', description: 'Manage editorial collections.', noIndex: true, path: '/admin/collections' });
   const collections = useCatalogStore((state) => state.collections);
   const products = useCatalogStore((state) => state.products);
   const banners = useCatalogStore((state) => state.banners);
@@ -349,7 +349,7 @@ const emptyGuide = {
 };
 
 export const AdminGuidesPage = () => {
-  usePageMeta({ title: 'Skincare Guides | Élora Admin', description: 'Manage educational guides.', noIndex: true, path: '/admin/skincare-guides' });
+  usePageMeta({ title: 'Skincare Guides | Glowvia Admin', description: 'Manage educational guides.', noIndex: true, path: '/admin/skincare-guides' });
   const guides = useCatalogStore((state) => state.guides);
   const products = useCatalogStore((state) => state.products);
   const createGuide = useCatalogStore((state) => state.createGuide);
@@ -401,7 +401,7 @@ export const AdminGuidesPage = () => {
       relatedProductSlugs: form.products,
       relatedGuideSlugs: editingGuide?.relatedGuideSlugs ?? guides.filter((guide) => guide.slug !== slug).slice(0, 3).map((guide) => guide.slug),
       seo: {
-        title: form.seoTitle.trim() || `${form.title} | Élora Skin Studies`,
+        title: form.seoTitle.trim() || `${form.title} | Glowvia Skin Studies`,
         description: form.seoDescription.trim() || form.intro.slice(0, 150),
       },
     };
@@ -461,7 +461,7 @@ export const AdminGuidesPage = () => {
             <textarea id="guide-body" rows={12} value={form.body} onChange={(event) => setForm({ ...form, body: event.target.value })} placeholder={'## Start with a clean slate\nWrite a paragraph of guidance.\n\n- A practical bullet\n- Another practical bullet\n\n## Next section\nMore content.'} />
           </FormField>
           <div className="field-row">
-            <FormField label="SEO title" htmlFor="guide-seo-title" required><input id="guide-seo-title" value={form.seoTitle} onChange={(event) => setForm({ ...form, seoTitle: event.target.value })}  placeholder="Understanding Your Skin Type | ?lora Skin Studies"/></FormField>
+            <FormField label="SEO title" htmlFor="guide-seo-title" required><input id="guide-seo-title" value={form.seoTitle} onChange={(event) => setForm({ ...form, seoTitle: event.target.value })}  placeholder="Understanding Your Skin Type | Glowvia Skin Studies"/></FormField>
             <FormField label="SEO description" htmlFor="guide-seo-description" required><textarea id="guide-seo-description" rows={2} value={form.seoDescription} onChange={(event) => setForm({ ...form, seoDescription: event.target.value })}  placeholder="A practical guide to observing dry, oily, combination and sensitive skin, choosing textures and re-evaluating your routine each season." /></FormField>
           </div>
           <div>

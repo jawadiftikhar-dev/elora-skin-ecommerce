@@ -29,7 +29,7 @@ export const QuickView = () => {
   const soldOut = product.inventory <= 0;
 
   return (
-    <Modal open={Boolean(id)} onClose={close} title={product.name} eyebrow={`${brand?.name ?? 'Élora'} · Quick view`} size="lg">
+    <Modal open={Boolean(id)} onClose={close} title={product.name} eyebrow={`${brand?.name ?? 'Glowvia'} · Quick view`} size="lg">
       <div className="quick-view">
         <div className="quick-view__gallery">
           <SmartImage

@@ -24,7 +24,7 @@ const emptyCategory = {
 };
 
 export const AdminCategoriesPage = () => {
-  usePageMeta({ title: 'Categories | Élora Admin', description: 'Manage storefront categories.', noIndex: true, path: '/admin/categories' });
+  usePageMeta({ title: 'Categories | Glowvia Admin', description: 'Manage storefront categories.', noIndex: true, path: '/admin/categories' });
   const categories = useCatalogStore((state) => state.categories);
   const products = useCatalogStore((state) => state.products);
   const createCategory = useCatalogStore((state) => state.createCategory);
@@ -184,7 +184,7 @@ const emptyBrand = {
   tagline: '',
   description: '',
   story: '',
-  image: '/images/brands/elora-atelier.webp',
+  image: '/images/brands/glowvia-atelier.webp',
   imageAlt: '',
   categories: 'creams',
   ingredients: '',
@@ -194,7 +194,7 @@ const emptyBrand = {
 };
 
 export const AdminBrandsPage = () => {
-  usePageMeta({ title: 'Brands | Élora Admin', description: 'Manage the six internal houses.', noIndex: true, path: '/admin/brands' });
+  usePageMeta({ title: 'Brands | Glowvia Admin', description: 'Manage the six internal houses.', noIndex: true, path: '/admin/brands' });
   const brands = useCatalogStore((state) => state.brands);
   const products = useCatalogStore((state) => state.products);
   const createBrand = useCatalogStore((state) => state.createBrand);
@@ -249,7 +249,7 @@ export const AdminBrandsPage = () => {
       <AdminPageHeader
         eyebrow="Brand architecture"
         title={<>The six <em>houses.</em></>}
-        description="These are internal Élora product lines, not third-party brands. Editing them updates the brand directory, mega menu and product associations."
+        description="These are internal Glowvia product lines, not third-party brands. Editing them updates the brand directory, mega menu and product associations."
         actions={<button type="button" className="admin-btn admin-btn--primary" onClick={startNew}><Plus size={15} /> New house</button>}
       />
       <AdminCard>
@@ -285,7 +285,7 @@ export const AdminBrandsPage = () => {
       <Modal open={open} onClose={() => setOpen(false)} title={editing ? 'Edit house' : 'Create house'} eyebrow="Brand directory" size="lg">
         <form onSubmit={submit} className="form-grid">
           <div className="field-row">
-            <FormField label="Name" htmlFor="brand-name" required><input id="brand-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="?lora Atelier"/></FormField>
+            <FormField label="Name" htmlFor="brand-name" required><input id="brand-name" value={form.name} onChange={(event) => setForm({ ...form, name: event.target.value })}  placeholder="Glowvia Atelier"/></FormField>
             <FormField label="Slug" htmlFor="brand-slug" required><input id="brand-slug" value={form.slug} onChange={(event) => setForm({ ...form, slug: slugify(event.target.value) })} placeholder={slugify(form.name)} /></FormField>
           </div>
           <div className="field-row">
@@ -295,7 +295,7 @@ export const AdminBrandsPage = () => {
           <FormField label="Description" htmlFor="brand-description" required><textarea id="brand-description" rows={2} value={form.description} onChange={(event) => setForm({ ...form, description: event.target.value })}  placeholder="The founding house: creams and balms built around ceramides, cholesterol and plant lipids." /></FormField>
           <FormField label="Story" htmlFor="brand-story" hint="Blank line between paragraphs"><textarea id="brand-story" rows={5} value={form.story} onChange={(event) => setForm({ ...form, story: event.target.value })}  placeholder="Write the brand story. Separate paragraphs with a blank line." /></FormField>
           <div className="field-row">
-            <FormField label="Image path" htmlFor="brand-image" required><input id="brand-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/brands/elora-atelier.webp"/></FormField>
+            <FormField label="Image path" htmlFor="brand-image" required><input id="brand-image" value={form.image} onChange={(event) => setForm({ ...form, image: event.target.value })}  placeholder="/images/brands/glowvia-atelier.webp"/></FormField>
             <FormField label="Image alt" htmlFor="brand-image-alt" required><input id="brand-image-alt" value={form.imageAlt} onChange={(event) => setForm({ ...form, imageAlt: event.target.value })}  placeholder="Ivory ceramic cream jars on limestone"/></FormField>
           </div>
           <div className="field-row">

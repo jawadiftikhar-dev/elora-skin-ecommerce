@@ -35,6 +35,6 @@ export const CampaignBanner = ({
         )}
       </div>
     </div>
-    <span className="campaign__index" aria-hidden="true">É / {banner.id.slice(0, 2).toUpperCase()}</span>
+    <span className="campaign__index" aria-hidden="true">G / {banner.id.slice(0, 2).toUpperCase()}</span>
   </section>
 );

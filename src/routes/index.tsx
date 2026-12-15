@@ -63,7 +63,7 @@ const AdminSettingsPage = lazy(() => import('../pages/admin/AdminSettingsPage').
 
 const Loader = ({ admin = false }: { admin?: boolean }) => (
   <div className={admin ? 'admin-loading' : 'page-loading'} role="status" aria-live="polite">
-    <span className="page-loading__mark" aria-hidden="true">É</span>
+    <span className="page-loading__mark" aria-hidden="true">G</span>
     <p>Preparing the page…</p>
   </div>
 );

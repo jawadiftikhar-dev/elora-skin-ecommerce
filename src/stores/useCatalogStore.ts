@@ -128,7 +128,7 @@ export const useCatalogStore = create<CatalogState>()(
           brandSlug: input.brandSlug,
           price: input.price,
           compareAtPrice: input.compareAtPrice,
-          sku: input.sku || `ELR-${Date.now().toString().slice(-6)}`,
+          sku: input.sku || `GLV-${Date.now().toString().slice(-6)}`,
           inventory: input.inventory,
           size: input.size,
           description: input.description,
@@ -261,7 +261,7 @@ export const useCatalogStore = create<CatalogState>()(
         }),
     }),
     {
-      name: 'elora-catalog-v3',
+      name: 'glowvia-catalog-v3',
       version: 3,
     },
   ),

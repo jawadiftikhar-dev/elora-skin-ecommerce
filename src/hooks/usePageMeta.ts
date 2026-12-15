@@ -37,7 +37,7 @@ const setLink = (rel: string, href: string) => {
 
 export const usePageMeta = ({ title, description, image, type = 'website', noIndex, path, keywords }: MetaOptions) => {
   useEffect(() => {
-    const fullTitle = title.includes('Élora') ? title : `${title} | Élora Skin`;
+    const fullTitle = title.includes('Glowvia') ? title : `${title} | Glowvia Skin`;
     document.title = fullTitle;
 
     // Turn the browser path into a site-root-relative path before combining with SITE_URL.
@@ -46,10 +46,10 @@ export const usePageMeta = ({ title, description, image, type = 'website', noInd
       ? currentPath.slice(BASE_PATH.length) || '/'
       : currentPath;
     const url = `${SITE_URL}${path ?? relativePath}`;
-    const ogImage = image ? (image.startsWith('http') ? image : `${SITE_URL}${image}`) : `${SITE_URL}/og-ecommerce-template.jpg`;
+    const ogImage = image ? (image.startsWith('http') ? image : `${SITE_URL}${image}`) : `${SITE_URL}/og-glowvia-skincare-template.jpg`;
 
     setMeta('description', description);
-    setMeta('keywords', keywords ?? 'Élora Skin, premium skincare, free ecommerce website, free ecommerce template, React ecommerce template, TypeScript ecommerce, skincare website, GitHub Pages demo');
+    setMeta('keywords', keywords ?? 'Glowvia Skin, premium skincare, free ecommerce website, free ecommerce template, React ecommerce template, TypeScript ecommerce, skincare website, GitHub Pages demo');
     setMeta('robots', noIndex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large');
     setMeta('og:title', fullTitle, true);
     setMeta('og:description', description, true);
@@ -71,7 +71,7 @@ export const usePageMeta = ({ title, description, image, type = 'website', noInd
 
 export const useStructuredData = (data: Record<string, unknown> | null) => {
   useEffect(() => {
-    const id = 'elora-structured-data';
+    const id = 'glowvia-structured-data';
     document.getElementById(id)?.remove();
     if (!data) return;
     const script = document.createElement('script');

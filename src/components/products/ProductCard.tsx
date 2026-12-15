@@ -91,7 +91,7 @@ export const ProductCard = ({ product, index = 0, priority = false }: { product:
       </div>
       <div className="product-card__body">
         <div className="product-card__meta">
-          <span>{brand?.name ?? 'Élora'}</span>
+          <span>{brand?.name ?? 'Glowvia'}</span>
           <span aria-hidden="true">/</span>
           <span>{category?.name ?? product.category}</span>
           <span className="product-card__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>

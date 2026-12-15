@@ -9,7 +9,7 @@ export const collections: Collection[] = [
     description:
       'Three essentials and two optional layers for rebuilding comfort: a gentle cleanse, a hydrating serum, a ceramide cream, and an overnight mask for the nights that need more.',
     editorial:
-      'This is where most Élora routines begin. Not because barrier care is fashionable, but because almost everything else is easier when skin is comfortable. The ritual is deliberately short: cleanse without stripping, add water, seal it in. Use the ampoule for a week when skin feels fragile; add the sleeping mask on the nights when the air-conditioning wins.',
+      'This is where most Glowvia routines begin. Not because barrier care is fashionable, but because almost everything else is easier when skin is comfortable. The ritual is deliberately short: cleanse without stripping, add water, seal it in. Use the ampoule for a week when skin feels fragile; add the sleeping mask on the nights when the air-conditioning wins.',
     image: '/images/campaign/barrier-ritual.webp',
     productSlugs: [
       'gentle-amino-acid-cleansing-gel',

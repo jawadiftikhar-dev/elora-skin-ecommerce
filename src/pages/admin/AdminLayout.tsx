@@ -84,7 +84,7 @@ export const AdminLayout = () => {
   const sidebar = (
     <div className="admin-sidebar__inner">
       <div className="admin-sidebar__brand">
-        <div aria-label="Élora admin dashboard"><Logo tone="light" /></div>
+        <div aria-label="Glowvia admin dashboard"><Logo tone="light" /></div>
         <span className="admin-sidebar__badge">STUDIO / DEMO</span>
       </div>
       <nav className="admin-nav" aria-label="Admin navigation">

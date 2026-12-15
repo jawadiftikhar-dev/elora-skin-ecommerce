@@ -28,7 +28,7 @@ import { FormField } from '../../components/ui/FormBits';
 const statusOptions = ['all', 'pending', 'confirmed', 'processing', 'packed', 'shipped', 'delivered', 'cancelled', 'return-requested'] as const;
 
 export const AccountOrdersPage = () => {
-  usePageMeta({ title: 'My Orders | Élora Skin', description: 'Your Élora Skin demonstration order history.', noIndex: true, path: '/account/orders' });
+  usePageMeta({ title: 'My Orders | Glowvia Skin', description: 'Your Glowvia Skin demonstration order history.', noIndex: true, path: '/account/orders' });
   const session = useAccountStore((state) => state.session)!;
   const orders = useAccountStore((state) => state.orders);
   const [status, setStatus] = useState<(typeof statusOptions)[number]>('all');
@@ -123,8 +123,8 @@ export const AccountOrderDetailPage = () => {
   const [cancelConfirm, setCancelConfirm] = useState(false);
 
   usePageMeta({
-    title: order ? `${order.reference} | Élora Skin` : 'Order | Élora Skin',
-    description: 'Élora Skin demonstration order details.',
+    title: order ? `${order.reference} | Glowvia Skin` : 'Order | Glowvia Skin',
+    description: 'Glowvia Skin demonstration order details.',
     noIndex: true,
     path: `/account/orders/${id}`,
   });

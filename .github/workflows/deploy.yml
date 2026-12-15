@@ -33,8 +33,8 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-          VITE_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          VITE_BASE_PATH: /
+          VITE_SITE_URL: https://glowvia.jawadiftikhar.com
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

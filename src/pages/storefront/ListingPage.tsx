@@ -58,7 +58,7 @@ export const ListingPage = ({
   headerExtra,
 }: ListingPageProps) => {
   usePageMeta({
-    title: meta?.title ?? `${title} | Élora Skin`,
+    title: meta?.title ?? `${title} | Glowvia Skin`,
     description: meta?.description ?? description,
     image: banner?.image ?? image,
     path: window.location.pathname,

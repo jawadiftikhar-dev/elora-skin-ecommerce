@@ -25,7 +25,7 @@ const adminRoutes = [
 ];
 
 export const SitemapPage = () => {
-  usePageMeta({ title: 'Sitemap | Élora Skin', description: 'A complete index of storefront, account and demonstration admin routes.', path: '/sitemap' });
+  usePageMeta({ title: 'Sitemap | Glowvia Skin', description: 'A complete index of storefront, account and demonstration admin routes.', path: '/sitemap' });
   const categories = useCatalogStore((state) => state.categories);
   const brands = useCatalogStore((state) => state.brands);
   const collections = useCatalogStore((state) => state.collections);
