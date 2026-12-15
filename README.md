@@ -4,14 +4,14 @@
 
 A complete, premium, single-brand skincare eCommerce frontend — built as a real product, not a homepage mockup. Free to download, fork and customise.
 
-[![Deploy to GitHub Pages](https://github.com/jawadiftikhar-dev/glowvia-skincare-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadiftikhar-dev/glowvia-skincare-template/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/jawadcraft/glowvia-skincare-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/jawadcraft/glowvia-skincare-template/actions/workflows/deploy.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-20302a.svg)](LICENSE)
 [![React](https://img.shields.io/badge/React-19-a6b49c.svg)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-252725.svg)](https://www.typescriptlang.org/)
 
 **Live demo:** https://glowvia.jawadiftikhar.com/  
 **Template guide:** https://glowvia.jawadiftikhar.com/free-ecommerce-website-template/  
-**Download ZIP:** https://github.com/jawadiftikhar-dev/glowvia-skincare-template/archive/refs/heads/main.zip
+**Download ZIP:** https://github.com/jawadcraft/glowvia-skincare-template/archive/refs/heads/main.zip
 
 ![Glowvia Skin storefront](public/images/template/storefront-home.webp)
 
@@ -86,7 +86,7 @@ No Tailwind, Bootstrap, Material UI, Chakra UI or utility-first framework is use
 ## Quick start
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/glowvia-skincare-template.git
+git clone https://github.com/jawadcraft/glowvia-skincare-template.git
 cd glowvia-skincare-template
 npm install
 npm run dev
@@ -159,7 +159,7 @@ The repo includes `.github/workflows/deploy.yml`. On every push to `main`:
 
 The app uses BrowserRouter with a SPA `404.html` fallback for deep links. Enable **Settings → Pages → Source: GitHub Actions** if it is not enabled automatically.
 
-The production site is served from the custom domain `https://glowvia.jawadiftikhar.com/` (root base path). `public/CNAME` contains `glowvia.jawadiftikhar.com`, the DNS record is `glowvia` CNAME → `jawadiftikhar-dev.github.io`, and `public/404.html` keeps zero path segments so deep links resolve at the domain root.
+The production site is served from the custom domain `https://glowvia.jawadiftikhar.com/` (root base path). `public/CNAME` contains `glowvia.jawadiftikhar.com`, the DNS record is `glowvia` CNAME → `jawadcraft.github.io`, and `public/404.html` keeps zero path segments so deep links resolve at the domain root.
 
 For a fork on a different host or project subpath, update `VITE_BASE_PATH`, `VITE_SITE_URL`, `SITE_URL` fallback in `src/config/site.ts`, `scripts/generate-sitemap.mjs`, `public/CNAME`, `public/robots.txt` and `public/404.html`.
 

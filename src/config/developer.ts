@@ -10,7 +10,7 @@ export const developer = {
   email: 'hello@jawadiftikhar.com',
   whatsapp: 'https://wa.me/923076987496',
   whatsappDisplay: '+92 307 6987496',
-  githubUser: 'jawadiftikhar-dev',
+  githubUser: 'jawadcraft',
 } as const;
 
 export const templateConfig = {

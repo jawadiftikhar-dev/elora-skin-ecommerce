@@ -42,10 +42,10 @@
   "homepage": "https://glowvia.jawadiftikhar.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jawadiftikhar-dev/glowvia-skincare-template.git"
+    "url": "git+https://github.com/jawadcraft/glowvia-skincare-template.git"
   },
   "bugs": {
-    "url": "https://github.com/jawadiftikhar-dev/glowvia-skincare-template/issues"
+    "url": "https://github.com/jawadcraft/glowvia-skincare-template/issues"
   },
   "author": {
     "name": "Jawad Iftikhar",
