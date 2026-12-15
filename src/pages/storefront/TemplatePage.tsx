@@ -168,7 +168,7 @@ export const TemplatePage = () => {
             </p>
             <div className="template-hero__actions">
               <a href={templateConfig.downloadUrl} className="btn btn--solid" target="_blank" rel="noreferrer">
-                <Download size={15} /> Download free template
+                <Download size={15} /> View source code
               </a>
               <a href={templateConfig.repoUrl} className="btn btn--outline" target="_blank" rel="noreferrer">
                 <FolderGit2 size={15} /> View on GitHub <ArrowUpRight size={13} />
@@ -256,7 +256,7 @@ export const TemplatePage = () => {
               <pre><code>{templateConfig.installCommands}</code></pre>
             </div>
             <div className="template-hero__actions">
-              <a href={templateConfig.downloadUrl} className="btn btn--solid" target="_blank" rel="noreferrer"><Download size={15} /> Download ZIP</a>
+              <a href={templateConfig.downloadUrl} className="btn btn--solid" target="_blank" rel="noreferrer"><Download size={15} /> View source code</a>
               <a href={templateConfig.repoUrl} className="btn btn--outline" target="_blank" rel="noreferrer"><FolderGit2 size={15} /> Clone repository</a>
             </div>
           </div>
@@ -362,7 +362,7 @@ export const TemplatePage = () => {
           <h2>Start with a <em>finished</em> interface.</h2>
           <p>Download the full source, explore the live demo, or get in touch about a custom build.</p>
           <div className="template-final__actions">
-            <a href={templateConfig.downloadUrl} className="btn btn--solid" target="_blank" rel="noreferrer"><Download size={15} /> Download free template</a>
+            <a href={templateConfig.downloadUrl} className="btn btn--solid" target="_blank" rel="noreferrer"><Download size={15} /> View source code</a>
             <a href={templateConfig.repoUrl} className="btn btn--outline" target="_blank" rel="noreferrer"><FolderGit2 size={15} /> GitHub repository</a>
             <Link to="/" className="btn btn--ghost">Explore the demo <ArrowRight size={14} /></Link>
           </div>

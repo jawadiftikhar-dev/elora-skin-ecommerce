@@ -18,7 +18,7 @@ export const templateConfig = {
   repoName: 'glowvia-skincare-template',
   repoUrl: `https://github.com/${developer.githubUser}/glowvia-skincare-template`,
   liveUrl: 'https://glowvia.jawadiftikhar.com',
-  downloadUrl: `https://github.com/${developer.githubUser}/glowvia-skincare-template/archive/refs/heads/main.zip`,
+  downloadUrl: `https://github.com/${developer.githubUser}/glowvia-skincare-template`,
   license: 'MIT',
   licenseUrl: 'https://opensource.org/licenses/MIT',
   installCommands: `git clone https://github.com/${developer.githubUser}/glowvia-skincare-template.git
