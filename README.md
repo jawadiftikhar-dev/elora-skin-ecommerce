@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/glowvia-skincare-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/glowvia-skincare-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/glowvia.html](https://docs.jawadiftikhar.com/docs/glowvia.html) - setup, customisation, deployment and connecting real data.
 
 **React 19 · TypeScript · React Router DOM · Vanilla CSS · MIT License**
 

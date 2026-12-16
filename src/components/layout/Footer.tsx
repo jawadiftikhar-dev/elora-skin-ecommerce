@@ -76,6 +76,7 @@ export const Footer = () => {
           <p className="site-footer__heading">Contact</p>
           <a href={`mailto:${brand.businessEmail}`}>{brand.businessEmail}</a>
           <a href={`tel:${brand.businessPhone.replace(/\s/g, '')}`}>{brand.businessPhone}</a>
+                <a href="https://docs.jawadiftikhar.com/docs/glowvia.html">Documentation</a>
           <p>{brand.supportHours}</p>
           <p className="site-footer__address">{brand.address}</p>
         </div>
