@@ -14,7 +14,7 @@ A complete, premium, single-brand skincare eCommerce frontend — built as a rea
 
 **Live demo:** https://glowvia.jawadiftikhar.com/  
 **Template guide:** https://glowvia.jawadiftikhar.com/free-ecommerce-website-template/  
-**Download ZIP:** https://github.com/jawadcraft/glowvia-skincare-template
+**Source code:** https://github.com/jawadcraft/glowvia-skincare-template
 
 ![Glowvia Skin storefront](public/images/template/storefront-home.webp)
 
